@@ -1,13 +1,28 @@
 ---
 title: "Chapter 14: Money, the Federal Reserve, and Interest Rates"
 subtitle: "Practice Problems"
+format:
+  html: default
+  pdf:
+    documentclass: article
+    pdf-engine: xelatex
+    mainfont: "Avenir Next"
+    fontsize: 11pt
+    geometry: margin=0.75in
+    linestretch: 1.1
+    header-includes: |
+      \usepackage{etoolbox}
+      \apptocmd{\maketitle}{\vspace*{-1.1in}}{}{}
+filters:
+  - practice-filter.lua
 ---
 
 ## Warm-Up: Quick Concept and Calculation Checks
 
-a. For each situation, name which function of money is being described: (i) using dollars to
-   compare the price of a laptop to the price of a used car; (ii) accepting a paycheck knowing you
-   can spend it on groceries next week; (iii) using cash to buy a cup of coffee.
+a. For each situation, name which function of money is being described: 
+   (i) using dollars to compare the price of a laptop to the price of a used car; 
+   (ii) accepting a paycheck knowing you can spend it on groceries next week;
+   (iii) using cash to buy a cup of coffee.
 b. Is a checking account balance part of M1, part of M2 (but not M1), or neither?
 c. Is a savings account balance part of M1, part of M2 (but not M1), or neither?
 d. What backs the value of a U.S. dollar today? Is it gold, or something else?
@@ -16,8 +31,7 @@ f. If bond prices rise, do interest rates (yields) rise or fall?
 g. Inflation runs at 7 percent per year. Using the Rule of 70, about how many years until a
    dollar's purchasing power is cut in half?
 
-<details>
-<summary>Show Answer</summary>
+::: {.solution-only}
 
 a. (i) *Unit of account*. (ii) *Store of value*. (iii) *Medium of exchange*.
 b. *Part of M1* (checkable deposits are counted directly in M1).
@@ -30,7 +44,7 @@ e. Because banks hold only a *fraction* of deposits as reserves and lend out the
 f. *Fall.* Bond prices and interest rates (yields) move inversely.
 g. $70 / 7 = 10$ years.
 
-</details>
+:::
 
 ## Problem 1: Money Market Equilibrium
 
@@ -44,8 +58,7 @@ c. Find the equilibrium interest rate.
 d. Nominal GDP rises to $2,400 billion. Find the new transactions demand and the new equilibrium
    interest rate. Does the equilibrium *quantity* of money change? Why or why not?
 
-<details>
-<summary>Show Answer</summary>
+::: {.solution-only}
 
 ```{python}
 #| echo: false
@@ -69,9 +82,9 @@ fig.add_trace(go.Scatter(x=md1, y=r, mode="lines", name="Money demand (GDP = 2,4
 fig.add_trace(go.Scatter(x=[840, 840], y=[0, 12], mode="lines", name="Money supply (fixed)",
                           line=dict(color=ORANGE, width=3)))
 fig.add_trace(go.Scatter(x=[840], y=[3], mode="markers", marker=dict(size=10, color="black"),
-                          showlegend=False))
+                          showlegend=False, hovertemplate="Old equilibrium<extra></extra>"))
 fig.add_trace(go.Scatter(x=[840], y=[6], mode="markers", marker=dict(size=10, color=GREEN),
-                          showlegend=False))
+                          showlegend=False, hovertemplate="New equilibrium<extra></extra>"))
 fig.update_layout(
     xaxis_title="Quantity of money", yaxis_title="Interest rate (percent)",
     width=580, height=420, plot_bgcolor="white",
@@ -91,7 +104,7 @@ d. New transactions demand $= 0.20 \times 2{,}400 = \$480$ billion. New equilibr
    so the entire adjustment to higher money demand happens through a *higher interest rate*, not a
    larger quantity of money.
 
-</details>
+:::
 
 ## Problem 2: Bond Prices and Yields
 
@@ -103,8 +116,7 @@ c. If the bond's price rises further to $10,000, what is the yield?
 d. As the bond's price rose from $6,000 to $10,000, what happened to its yield? Explain briefly why
    this makes sense using the relationship between a bond's fixed payment and its price.
 
-<details>
-<summary>Show Answer</summary>
+::: {.solution-only}
 
 ```{python}
 #| echo: false
@@ -138,7 +150,7 @@ d. The yield *fell* from 10 percent to 6 percent as the price rose. Because the 
    means earning a *smaller* return on your money, which is exactly why bond prices and interest
    rates move inversely.
 
-</details>
+:::
 
 ## Problem 3: How New Loans Expand the Money Supply
 
@@ -153,8 +165,7 @@ c. Suppose instead that borrowers across the economy pay down $50,000 more in ex
    new loans are issued this month. What happens to checkable deposits, and therefore the money
    supply, as a result?
 
-<details>
-<summary>Show Answer</summary>
+::: {.solution-only}
 
 a. Checkable deposits rise from $500,000 to $580,000 ($500,000 $+$ $80,000).
 b. The loan does not come out of an existing depositor's account, it is genuinely *new* purchasing
@@ -165,4 +176,4 @@ b. The loan does not come out of an existing depositor's account, it is genuinel
 c. Checkable deposits, and the money supply, *shrink* by the net $50,000, since more loans were
    retired than newly created. This is the same expansion process running in reverse.
 
-</details>
+:::

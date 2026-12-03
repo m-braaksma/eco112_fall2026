@@ -1,0 +1,110 @@
+---
+title: "Chapters 14-15: Money, the Fed, and Monetary Policy"
+subtitle: "Practice Problems"
+format:
+  html: default
+  pdf:
+    documentclass: article
+    pdf-engine: xelatex
+    mainfont: "Avenir Next"
+    fontsize: 11pt
+    geometry: margin=0.75in
+    linestretch: 1.1
+    header-includes: |
+      \usepackage{etoolbox}
+      \apptocmd{\maketitle}{\vspace*{-1.1in}}{}{}
+filters:
+  - practice-filter.lua
+---
+
+## Problem 1: Bond Prices and Yields
+
+A particular bond has no fixed maturity date and pays a fixed $600 per year forever (a perpetuity).
+
+a. If the bond currently sells for $6,000, what yield (interest rate) does it offer a buyer?
+b. If the bond's price rises to $7,500, what is the new yield?
+c. If the bond's price rises further to $10,000, what is the yield?
+d. As the bond's price rose from $6,000 to $10,000, what happened to its yield? Explain briefly why
+   this makes sense using the relationship between a bond's fixed payment and its price.
+
+::: {.solution-only}
+
+```{python}
+#| echo: false
+#| fig-align: center
+
+import plotly.graph_objects as go
+
+BLUE = "#1f4e79"
+
+prices = [6000, 7500, 10000]
+yields_ = [10, 8, 6]
+
+fig = go.Figure()
+fig.add_trace(go.Scatter(x=prices, y=yields_, mode="lines+markers", line=dict(color=BLUE, width=3),
+                          marker=dict(size=10),
+                          hovertemplate="Price $%{x}: yield %{y}%<extra></extra>"))
+fig.update_layout(
+    xaxis_title="Bond price", yaxis_title="Yield (percent)",
+    width=520, height=380, plot_bgcolor="white", showlegend=False
+)
+fig.update_xaxes(showgrid=True, gridwidth=1, gridcolor="lightgray", tickformat="$,.0f")
+fig.update_yaxes(showgrid=True, gridwidth=1, gridcolor="lightgray")
+fig.show()
+```
+
+a. Yield $= 600/6{,}000 = 0.10 = 10$ percent.
+b. Yield $= 600/7{,}500 = 0.08 = 8$ percent.
+c. Yield $= 600/10{,}000 = 0.06 = 6$ percent.
+d. The yield *fell* from 10 percent to 6 percent as the price rose. Because the bond's future
+   payment is *fixed* at $600 regardless of price, paying more today for that same fixed payment
+   means earning a *smaller* return on your money, which is exactly why bond prices and interest
+   rates move inversely.
+
+:::
+
+## Problem 2: Tracing the Monetary Policy Transmission Chain
+
+The Fed cuts its target interest rate. As a result, businesses find an additional $30 billion in
+investment projects newly profitable at the lower rate. The economy's MPC is 0.75.
+
+a. What chapter's tool explains why a lower interest rate increases the quantity of investment
+   demanded?
+b. What is the multiplier?
+c. Using the multiplier, by how much does this initial $30 billion increase in investment
+   ultimately shift AD (in real GDP terms)?
+d. In the AD-AS model, what happens to the equilibrium price level and equilibrium real GDP as a
+   result of this AD shift, assuming the economy is not already at potential GDP?
+
+::: {.solution-only}
+
+```{python}
+#| echo: false
+#| fig-align: center
+
+import plotly.graph_objects as go
+
+BLUE = "#1f4e79"
+ORANGE = "#c55a11"
+
+fig = go.Figure()
+fig.add_trace(go.Bar(x=["Initial rise in<br>investment", "Total shift in AD<br>(after multiplier)"],
+                     y=[30, 120], marker_color=[BLUE, ORANGE],
+                     text=["$30B", "$120B"], textposition="outside",
+                     hovertemplate="%{x}: %{text}<extra></extra>"))
+fig.update_layout(yaxis_title="Billions of dollars", width=520, height=400,
+                  plot_bgcolor="white", showlegend=False)
+fig.update_xaxes(showgrid=False)
+fig.update_yaxes(showgrid=True, gridwidth=1, gridcolor="lightgray", range=[0, 140])
+fig.show()
+```
+
+a. The *investment demand curve* (Chapter 10): a lower real interest rate makes more investment
+   projects profitable, increasing the quantity of investment demanded.
+b. Multiplier $= 1/(1-0.75) = 4$.
+c. $\Delta AD = 30 \times 4 = \$120$ billion.
+d. Since AD shifts right along the upward-sloping SRAS curve (Chapter 12), the equilibrium *price
+   level rises* and equilibrium *real GDP rises*, this is exactly the chain: Fed action to
+   Chapter 10's investment demand to Chapter 10/11's multiplier to Chapter 12's AD-AS equilibrium.
+
+:::

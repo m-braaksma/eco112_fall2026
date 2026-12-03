@@ -120,6 +120,9 @@
       margin-right: 0; 
     }
   </style>
+  <script src="ch17_files/libs/quarto-diagram/mermaid.min.js"></script>
+  <script src="ch17_files/libs/quarto-diagram/mermaid-init.js"></script>
+  <link href="ch17_files/libs/quarto-diagram/mermaid.css" rel="stylesheet">
   <script src="https://cdn.jsdelivr.net/npm/requirejs@2.3.6/require.min.js" integrity="sha384-c9c+LnTbwQ3aujuU7ULEPVvgLs+Fn6fJUvIGTsuu1ZcCf11fiEubah0ttpca4ntM sha384-6V1/AdqZRWk1KAlWbKBlGhN7VG4iE/yAZcO6NZPMF8od0vukrvr0tg4qY6NSrItx" crossorigin="anonymous"></script>
   
   <script type="application/javascript">define('jquery', [],function() {return window.jQuery;})</script>
@@ -145,6 +148,8 @@
 <section id="todays-roadmap" class="slide level2">
 <h2>Today’s Roadmap</h2>
 <h3 id="key-concepts">Key Concepts</h3>
+<div class="columns">
+<div class="column" style="width:70%;">
 <ul>
 <li>Quick recap: short-run versus long-run aggregate supply from Chapter 12</li>
 <li>The economy’s <em>self-correction mechanism</em>: how wages adjust to close an inflationary or recessionary gap over time</li>
@@ -153,7 +158,13 @@
 <li>Why the short-run tradeoff disappears as expected inflation catches up to actual inflation</li>
 <li>Wrapping up the macro policy story: why fiscal and monetary policy exist alongside self-correction</li>
 </ul>
-<!-- IMAGE PLACEHOLDER: a simple road or path with a fork, suggesting "how the economy finds its way back" -->
+</div><div class="column" style="width:30%;">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="https://images.unsplash.com/photo-1765333534690-ad3a985e7c42?q=80&amp;w=927&amp;auto=format&amp;fit=crop&amp;ixlib=rb-4.1.0&amp;ixid=NHwxMjA3fDA%3D" class="quarto-figure quarto-figure-center" style="width:100.0%"></p>
+</figure>
+</div>
+</div></div>
 </section>
 <section>
 <section id="recap-short-run-and-long-run-aggregate-supply" class="title-slide slide level1 center">
@@ -162,7 +173,9 @@
 </section>
 <section id="recap-sras-versus-lras-chapter-12" class="slide level2">
 <h2>Recap: SRAS versus LRAS (Chapter 12)</h2>
-<div style="font-size: 1.2em;">
+<div class="columns">
+<div class="column" style="width:62%;">
+<div style="font-size: 1.1em;">
 <p>Chapter 12 introduced two different aggregate supply curves, and the difference between them is the entire subject of this chapter.</p>
 <ul>
 <li><strong>Short-run aggregate supply (SRAS)</strong>: upward sloping. Input prices, especially nominal wages, are <em>sticky</em> in the short run, so a higher price level raises firms’ revenue faster than it raises their costs, and firms respond by producing more.</li>
@@ -170,6 +183,38 @@
 </ul>
 <p><em>Chapter 12 built both curves. This chapter answers the question it left open: how, exactly, does the economy get from a short-run equilibrium back to the long-run one?</em></p>
 </div>
+</div><div class="column" style="width:38%;">
+<div id="f656caa9" class="cell" data-execution_count="1">
+<div class="cell-output cell-output-display">
+<div style="height:320px; width:320px;">            <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/MathJax.js?config=TeX-AMS-MML_SVG"></script><script>if (window.MathJax && window.MathJax.Hub && window.MathJax.Hub.Config) {window.MathJax.Hub.Config({SVG: {font: "STIX-Web"}});}</script>                <script>window.PlotlyConfig = {MathJaxConfig: 'local'};</script>
+        <script charset="utf-8" src="https://cdn.plot.ly/plotly-3.7.0.min.js" integrity="sha256-jvTGqxNp8AGWEcvNLVuKr+8j5dGe9Yw51LQkmDH+IYA=" crossorigin="anonymous"></script>                <div id="fc778379-d9be-46de-8041-11de2d716a84" class="plotly-graph-div" style="height:100%; width:100%;"></div>            <script>                window.PLOTLYENV=window.PLOTLYENV || {};                                if (document.getElementById("fc778379-d9be-46de-8041-11de2d716a84")) {                    Plotly.newPlot(                        "fc778379-d9be-46de-8041-11de2d716a84",                        [{"hovertemplate":"SRAS\u003cextra\u003e\u003c\u002fextra\u003e","line":{"color":"#1f4e79","width":3},"mode":"lines","name":"SRAS","x":[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20],"y":[2.0,2.5,3.0,3.5,4.0,4.5,5.0,5.5,6.0,6.5,7.0,7.5,8.0,8.5,9.0,9.5,10.0,10.5,11.0,11.5,12.0],"type":"scatter"},{"hovertemplate":"LRAS\u003cextra\u003e\u003c\u002fextra\u003e","line":{"color":"#548235","dash":"dash","width":3},"mode":"lines","name":"LRAS (potential GDP)","x":[14,14],"y":[2,14],"type":"scatter"}],                        {"template":{"data":{"histogram2dcontour":[{"type":"histogram2dcontour","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"choropleth":[{"type":"choropleth","colorbar":{"outlinewidth":0,"ticks":""}}],"histogram2d":[{"type":"histogram2d","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"heatmap":[{"type":"heatmap","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"contourcarpet":[{"type":"contourcarpet","colorbar":{"outlinewidth":0,"ticks":""}}],"contour":[{"type":"contour","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"surface":[{"type":"surface","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"mesh3d":[{"type":"mesh3d","colorbar":{"outlinewidth":0,"ticks":""}}],"scatter":[{"fillpattern":{"fillmode":"overlay","size":10,"solidity":0.2},"type":"scatter"}],"parcoords":[{"type":"parcoords","line":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterpolargl":[{"type":"scatterpolargl","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"bar":[{"error_x":{"color":"#2a3f5f"},"error_y":{"color":"#2a3f5f"},"marker":{"line":{"color":"#E5ECF6","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"bar"}],"scattergeo":[{"type":"scattergeo","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterpolar":[{"type":"scatterpolar","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"histogram":[{"marker":{"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"histogram"}],"scattergl":[{"type":"scattergl","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatter3d":[{"type":"scatter3d","line":{"colorbar":{"outlinewidth":0,"ticks":""}},"marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattermap":[{"type":"scattermap","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattermapbox":[{"type":"scattermapbox","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterternary":[{"type":"scatterternary","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattercarpet":[{"type":"scattercarpet","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"carpet":[{"aaxis":{"endlinecolor":"#2a3f5f","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"#2a3f5f"},"baxis":{"endlinecolor":"#2a3f5f","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"#2a3f5f"},"type":"carpet"}],"table":[{"cells":{"fill":{"color":"#EBF0F8"},"line":{"color":"white"}},"header":{"fill":{"color":"#C8D4E3"},"line":{"color":"white"}},"type":"table"}],"barpolar":[{"marker":{"line":{"color":"#E5ECF6","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"barpolar"}],"pie":[{"automargin":true,"type":"pie"}]},"layout":{"autotypenumbers":"strict","colorway":["#636efa","#EF553B","#00cc96","#ab63fa","#FFA15A","#19d3f3","#FF6692","#B6E880","#FF97FF","#FECB52"],"font":{"color":"#2a3f5f"},"hovermode":"closest","hoverlabel":{"align":"left"},"paper_bgcolor":"white","plot_bgcolor":"#E5ECF6","polar":{"bgcolor":"#E5ECF6","angularaxis":{"gridcolor":"white","linecolor":"white","ticks":""},"radialaxis":{"gridcolor":"white","linecolor":"white","ticks":""}},"ternary":{"bgcolor":"#E5ECF6","aaxis":{"gridcolor":"white","linecolor":"white","ticks":""},"baxis":{"gridcolor":"white","linecolor":"white","ticks":""},"caxis":{"gridcolor":"white","linecolor":"white","ticks":""}},"coloraxis":{"colorbar":{"outlinewidth":0,"ticks":""}},"colorscale":{"sequential":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"sequentialminus":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"diverging":[[0,"#8e0152"],[0.1,"#c51b7d"],[0.2,"#de77ae"],[0.3,"#f1b6da"],[0.4,"#fde0ef"],[0.5,"#f7f7f7"],[0.6,"#e6f5d0"],[0.7,"#b8e186"],[0.8,"#7fbc41"],[0.9,"#4d9221"],[1,"#276419"]]},"xaxis":{"gridcolor":"white","linecolor":"white","ticks":"","title":{"standoff":15},"zerolinecolor":"white","automargin":true,"zerolinewidth":2},"yaxis":{"gridcolor":"white","linecolor":"white","ticks":"","title":{"standoff":15},"zerolinecolor":"white","automargin":true,"zerolinewidth":2},"scene":{"xaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2},"yaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2},"zaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2}},"shapedefaults":{"line":{"color":"#2a3f5f"}},"annotationdefaults":{"arrowcolor":"#2a3f5f","arrowhead":0,"arrowwidth":1},"geo":{"bgcolor":"white","landcolor":"#E5ECF6","subunitcolor":"white","showland":true,"showlakes":true,"lakecolor":"white"},"title":{"x":0.05},"mapbox":{"style":"light"},"margin":{"b":0,"l":0,"r":0,"t":30}}},"legend":{"font":{"size":8},"x":0.02,"y":1.25,"orientation":"h"},"margin":{"l":40,"r":10,"t":10,"b":40},"xaxis":{"title":{"text":"Real GDP"},"showgrid":true,"gridwidth":1,"gridcolor":"lightgray","showticklabels":false},"yaxis":{"title":{"text":"Price level"},"showgrid":true,"gridwidth":1,"gridcolor":"lightgray","showticklabels":false},"width":320,"height":320,"plot_bgcolor":"white"},                        {"responsive": true}                    ).then(function(){
+                            
+var gd = document.getElementById('fc778379-d9be-46de-8041-11de2d716a84');
+var x = new MutationObserver(function (mutations, observer) {{
+        var display = window.getComputedStyle(gd).display;
+        if (!display || display === 'none') {{
+            console.log([gd, 'removed!']);
+            Plotly.purge(gd);
+            observer.disconnect();
+        }}
+}});
+
+// Listen for the removal of the full notebook cells
+var notebookContainer = gd.closest('#notebook-container');
+if (notebookContainer) {{
+    x.observe(notebookContainer, {childList: true});
+}}
+
+// Listen for the clearing of the current output cell
+var outputEl = gd.closest('.output');
+if (outputEl) {{
+    x.observe(outputEl, {childList: true});
+}}
+
+                        })                };            </script>        </div>
+</div>
+</div>
+</div></div>
 </section></section>
 <section>
 <section id="the-self-correction-mechanism" class="title-slide slide level1 center">
@@ -213,28 +258,19 @@
 <p><em>The direction is symmetric with the inflationary case, but the speed is not. Downward wage stickiness is exactly why a recessionary self-correction tends to take much longer than an inflationary one.</em></p>
 </div>
 </section>
-<section id="example-self-correction-after-an-inflationary-gap" class="slide level2">
-<h2>Example: Self-Correction After an Inflationary Gap</h2>
-<div style="font-size: 1.2em;">
-<p>The economy’s aggregate demand curve is fixed at <span class="math inline">\(P = 14 - 0.2Y\)</span>, where <span class="math inline">\(P\)</span> is the price level (index number) and <span class="math inline">\(Y\)</span> is real GDP (billions of dollars, illustrative).</p>
-<p>Potential GDP is <span class="math inline">\(Y = 20\)</span>. The initial short-run aggregate supply curve is <span class="math inline">\(SRAS_1: P = 0.3Y + 3\)</span>.</p>
-<ol type="1">
-<li>Find the initial short-run equilibrium (where <span class="math inline">\(AD = SRAS_1\)</span>). Is this an inflationary or a recessionary gap?</li>
-<li>As wages adjust, <span class="math inline">\(SRAS\)</span> shifts to <span class="math inline">\(SRAS_2: P = 0.3Y + 4\)</span>. Find the new equilibrium.</li>
-<li>Is the new equilibrium at potential GDP? What happened to the price level?</li>
-</ol>
+<section id="ex-self-correction-after-an-inflationary-gap" class="slide level2">
+<h2>Ex: Self-Correction After an Inflationary Gap</h2>
+<div style="font-size: 0.85em;">
+<p>The economy’s aggregate demand curve is fixed at <span class="math inline">\(P = 14 - 0.2Y\)</span>, where <span class="math inline">\(P\)</span> is the price level (index number) and <span class="math inline">\(Y\)</span> is real GDP (billions of dollars, illustrative). Potential GDP is <span class="math inline">\(Y = 20\)</span>. The initial short-run aggregate supply curve is <span class="math inline">\(SRAS_1: P = 0.3Y + 3\)</span>.</p>
 </div>
-</section>
-<section id="solution-self-correction-after-an-inflationary-gap" class="slide level2">
-<h2>Solution: Self-Correction After an Inflationary Gap</h2>
 <div class="columns">
 <div class="column" style="width:55%;">
-<div id="4c22a498" class="cell" data-execution_count="1">
+<div id="1f6e8691" class="cell" data-execution_count="2">
 <div class="cell-output cell-output-display">
 <div style="height:470px; width:620px;">            <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/MathJax.js?config=TeX-AMS-MML_SVG"></script><script>if (window.MathJax && window.MathJax.Hub && window.MathJax.Hub.Config) {window.MathJax.Hub.Config({SVG: {font: "STIX-Web"}});}</script>                <script>window.PlotlyConfig = {MathJaxConfig: 'local'};</script>
-        <script charset="utf-8" src="https://cdn.plot.ly/plotly-3.7.0.min.js" integrity="sha256-jvTGqxNp8AGWEcvNLVuKr+8j5dGe9Yw51LQkmDH+IYA=" crossorigin="anonymous"></script>                <div id="e56b69b6-a6a1-429e-b0f9-7ea7f0e5870f" class="plotly-graph-div" style="height:100%; width:100%;"></div>            <script>                window.PLOTLYENV=window.PLOTLYENV || {};                                if (document.getElementById("e56b69b6-a6a1-429e-b0f9-7ea7f0e5870f")) {                    Plotly.newPlot(                        "e56b69b6-a6a1-429e-b0f9-7ea7f0e5870f",                        [{"hovertemplate":"Real GDP %{x}: price level %{y:.1f}\u003cextra\u003e\u003c\u002fextra\u003e","line":{"color":"#1f4e79","width":3},"mode":"lines","name":"AD (fixed)","x":[0.0,0.5,1.0,1.5,2.0,2.5,3.0,3.5,4.0,4.5,5.0,5.5,6.0,6.5,7.0,7.5,8.0,8.5,9.0,9.5,10.0,10.5,11.0,11.5,12.0,12.5,13.0,13.5,14.0,14.5,15.0,15.5,16.0,16.5,17.0,17.5,18.0,18.5,19.0,19.5,20.0,20.5,21.0,21.5,22.0,22.5,23.0,23.5,24.0,24.5,25.0,25.5,26.0,26.5,27.0,27.5,28.0,28.5,29.0,29.5,30.0],"y":[14.0,13.9,13.8,13.7,13.6,13.5,13.4,13.3,13.2,13.1,13.0,12.9,12.8,12.7,12.6,12.5,12.4,12.3,12.2,12.1,12.0,11.9,11.8,11.7,11.6,11.5,11.4,11.3,11.2,11.1,11.0,10.9,10.8,10.7,10.6,10.5,10.4,10.3,10.2,10.1,10.0,9.899999999999999,9.8,9.7,9.6,9.5,9.399999999999999,9.3,9.2,9.1,9.0,8.899999999999999,8.8,8.7,8.6,8.5,8.399999999999999,8.3,8.2,8.1,8.0],"type":"scatter"},{"hovertemplate":"Real GDP %{x}: price level %{y:.1f}\u003cextra\u003e\u003c\u002fextra\u003e","line":{"color":"#9dc3e6","dash":"dot","width":3},"mode":"lines","name":"SRAS (initial)","x":[0.0,0.5,1.0,1.5,2.0,2.5,3.0,3.5,4.0,4.5,5.0,5.5,6.0,6.5,7.0,7.5,8.0,8.5,9.0,9.5,10.0,10.5,11.0,11.5,12.0,12.5,13.0,13.5,14.0,14.5,15.0,15.5,16.0,16.5,17.0,17.5,18.0,18.5,19.0,19.5,20.0,20.5,21.0,21.5,22.0,22.5,23.0,23.5,24.0,24.5,25.0,25.5,26.0,26.5,27.0,27.5,28.0,28.5,29.0,29.5,30.0],"y":[3.0,3.15,3.3,3.45,3.6,3.75,3.9,4.05,4.2,4.35,4.5,4.65,4.8,4.95,5.1,5.25,5.4,5.55,5.699999999999999,5.85,6.0,6.15,6.3,6.449999999999999,6.6,6.75,6.9,7.05,7.2,7.35,7.5,7.6499999999999995,7.8,7.95,8.1,8.25,8.399999999999999,8.55,8.7,8.85,9.0,9.149999999999999,9.3,9.45,9.6,9.75,9.899999999999999,10.05,10.2,10.35,10.5,10.649999999999999,10.8,10.95,11.1,11.25,11.4,11.549999999999999,11.7,11.85,12.0],"type":"scatter"},{"hovertemplate":"Real GDP %{x}: price level %{y:.1f}\u003cextra\u003e\u003c\u002fextra\u003e","line":{"color":"#c55a11","width":3},"mode":"lines","name":"SRAS (after wages rise)","x":[0.0,0.5,1.0,1.5,2.0,2.5,3.0,3.5,4.0,4.5,5.0,5.5,6.0,6.5,7.0,7.5,8.0,8.5,9.0,9.5,10.0,10.5,11.0,11.5,12.0,12.5,13.0,13.5,14.0,14.5,15.0,15.5,16.0,16.5,17.0,17.5,18.0,18.5,19.0,19.5,20.0,20.5,21.0,21.5,22.0,22.5,23.0,23.5,24.0,24.5,25.0,25.5,26.0,26.5,27.0,27.5,28.0,28.5,29.0,29.5,30.0],"y":[4.0,4.15,4.3,4.45,4.6,4.75,4.9,5.05,5.2,5.35,5.5,5.65,5.8,5.95,6.1,6.25,6.4,6.55,6.699999999999999,6.85,7.0,7.15,7.3,7.449999999999999,7.6,7.75,7.9,8.05,8.2,8.35,8.5,8.649999999999999,8.8,8.95,9.1,9.25,9.399999999999999,9.55,9.7,9.85,10.0,10.149999999999999,10.3,10.45,10.6,10.75,10.899999999999999,11.05,11.2,11.35,11.5,11.649999999999999,11.8,11.95,12.1,12.25,12.4,12.549999999999999,12.7,12.85,13.0],"type":"scatter"},{"hovertemplate":"Potential GDP\u003cextra\u003e\u003c\u002fextra\u003e","line":{"color":"#548235","dash":"dash","width":2},"mode":"lines","name":"LRAS (potential GDP = 20)","x":[20,20],"y":[3,14],"type":"scatter"},{"hovertemplate":"Y=22, P=9.6\u003cextra\u003e\u003c\u002fextra\u003e","marker":{"color":"#c00000","size":13,"symbol":"circle"},"mode":"markers","name":"Initial equilibrium","x":[22],"y":[9.6],"type":"scatter"},{"hovertemplate":"Y=20, P=10.0\u003cextra\u003e\u003c\u002fextra\u003e","marker":{"color":"#548235","size":15,"symbol":"star"},"mode":"markers","name":"New equilibrium","x":[20],"y":[10],"type":"scatter"}],                        {"template":{"data":{"histogram2dcontour":[{"type":"histogram2dcontour","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"choropleth":[{"type":"choropleth","colorbar":{"outlinewidth":0,"ticks":""}}],"histogram2d":[{"type":"histogram2d","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"heatmap":[{"type":"heatmap","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"contourcarpet":[{"type":"contourcarpet","colorbar":{"outlinewidth":0,"ticks":""}}],"contour":[{"type":"contour","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"surface":[{"type":"surface","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"mesh3d":[{"type":"mesh3d","colorbar":{"outlinewidth":0,"ticks":""}}],"scatter":[{"fillpattern":{"fillmode":"overlay","size":10,"solidity":0.2},"type":"scatter"}],"parcoords":[{"type":"parcoords","line":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterpolargl":[{"type":"scatterpolargl","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"bar":[{"error_x":{"color":"#2a3f5f"},"error_y":{"color":"#2a3f5f"},"marker":{"line":{"color":"#E5ECF6","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"bar"}],"scattergeo":[{"type":"scattergeo","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterpolar":[{"type":"scatterpolar","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"histogram":[{"marker":{"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"histogram"}],"scattergl":[{"type":"scattergl","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatter3d":[{"type":"scatter3d","line":{"colorbar":{"outlinewidth":0,"ticks":""}},"marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattermap":[{"type":"scattermap","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattermapbox":[{"type":"scattermapbox","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterternary":[{"type":"scatterternary","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattercarpet":[{"type":"scattercarpet","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"carpet":[{"aaxis":{"endlinecolor":"#2a3f5f","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"#2a3f5f"},"baxis":{"endlinecolor":"#2a3f5f","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"#2a3f5f"},"type":"carpet"}],"table":[{"cells":{"fill":{"color":"#EBF0F8"},"line":{"color":"white"}},"header":{"fill":{"color":"#C8D4E3"},"line":{"color":"white"}},"type":"table"}],"barpolar":[{"marker":{"line":{"color":"#E5ECF6","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"barpolar"}],"pie":[{"automargin":true,"type":"pie"}]},"layout":{"autotypenumbers":"strict","colorway":["#636efa","#EF553B","#00cc96","#ab63fa","#FFA15A","#19d3f3","#FF6692","#B6E880","#FF97FF","#FECB52"],"font":{"color":"#2a3f5f"},"hovermode":"closest","hoverlabel":{"align":"left"},"paper_bgcolor":"white","plot_bgcolor":"#E5ECF6","polar":{"bgcolor":"#E5ECF6","angularaxis":{"gridcolor":"white","linecolor":"white","ticks":""},"radialaxis":{"gridcolor":"white","linecolor":"white","ticks":""}},"ternary":{"bgcolor":"#E5ECF6","aaxis":{"gridcolor":"white","linecolor":"white","ticks":""},"baxis":{"gridcolor":"white","linecolor":"white","ticks":""},"caxis":{"gridcolor":"white","linecolor":"white","ticks":""}},"coloraxis":{"colorbar":{"outlinewidth":0,"ticks":""}},"colorscale":{"sequential":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"sequentialminus":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"diverging":[[0,"#8e0152"],[0.1,"#c51b7d"],[0.2,"#de77ae"],[0.3,"#f1b6da"],[0.4,"#fde0ef"],[0.5,"#f7f7f7"],[0.6,"#e6f5d0"],[0.7,"#b8e186"],[0.8,"#7fbc41"],[0.9,"#4d9221"],[1,"#276419"]]},"xaxis":{"gridcolor":"white","linecolor":"white","ticks":"","title":{"standoff":15},"zerolinecolor":"white","automargin":true,"zerolinewidth":2},"yaxis":{"gridcolor":"white","linecolor":"white","ticks":"","title":{"standoff":15},"zerolinecolor":"white","automargin":true,"zerolinewidth":2},"scene":{"xaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2},"yaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2},"zaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2}},"shapedefaults":{"line":{"color":"#2a3f5f"}},"annotationdefaults":{"arrowcolor":"#2a3f5f","arrowhead":0,"arrowwidth":1},"geo":{"bgcolor":"white","landcolor":"#E5ECF6","subunitcolor":"white","showland":true,"showlakes":true,"lakecolor":"white"},"title":{"x":0.05},"mapbox":{"style":"light"},"margin":{"b":0,"l":0,"r":0,"t":30}}},"legend":{"font":{"size":9},"x":0.02,"y":1.35,"orientation":"h"},"xaxis":{"title":{"text":"Real GDP"},"showgrid":true,"gridwidth":1,"gridcolor":"lightgray"},"yaxis":{"title":{"text":"Price level"},"showgrid":true,"gridwidth":1,"gridcolor":"lightgray"},"width":620,"height":470,"plot_bgcolor":"white"},                        {"responsive": true}                    ).then(function(){
+        <script charset="utf-8" src="https://cdn.plot.ly/plotly-3.7.0.min.js" integrity="sha256-jvTGqxNp8AGWEcvNLVuKr+8j5dGe9Yw51LQkmDH+IYA=" crossorigin="anonymous"></script>                <div id="b15107d3-5fd4-4748-b9ed-b55fc18f1e18" class="plotly-graph-div" style="height:100%; width:100%;"></div>            <script>                window.PLOTLYENV=window.PLOTLYENV || {};                                if (document.getElementById("b15107d3-5fd4-4748-b9ed-b55fc18f1e18")) {                    Plotly.newPlot(                        "b15107d3-5fd4-4748-b9ed-b55fc18f1e18",                        [{"hovertemplate":"Real GDP %{x}: price level %{y:.1f}\u003cextra\u003e\u003c\u002fextra\u003e","line":{"color":"#1f4e79","width":3},"mode":"lines","name":"AD (fixed)","x":[0.0,0.5,1.0,1.5,2.0,2.5,3.0,3.5,4.0,4.5,5.0,5.5,6.0,6.5,7.0,7.5,8.0,8.5,9.0,9.5,10.0,10.5,11.0,11.5,12.0,12.5,13.0,13.5,14.0,14.5,15.0,15.5,16.0,16.5,17.0,17.5,18.0,18.5,19.0,19.5,20.0,20.5,21.0,21.5,22.0,22.5,23.0,23.5,24.0,24.5,25.0,25.5,26.0,26.5,27.0,27.5,28.0,28.5,29.0,29.5,30.0],"y":[14.0,13.9,13.8,13.7,13.6,13.5,13.4,13.3,13.2,13.1,13.0,12.9,12.8,12.7,12.6,12.5,12.4,12.3,12.2,12.1,12.0,11.9,11.8,11.7,11.6,11.5,11.4,11.3,11.2,11.1,11.0,10.9,10.8,10.7,10.6,10.5,10.4,10.3,10.2,10.1,10.0,9.899999999999999,9.8,9.7,9.6,9.5,9.399999999999999,9.3,9.2,9.1,9.0,8.899999999999999,8.8,8.7,8.6,8.5,8.399999999999999,8.3,8.2,8.1,8.0],"type":"scatter"},{"hovertemplate":"Real GDP %{x}: price level %{y:.1f}\u003cextra\u003e\u003c\u002fextra\u003e","line":{"color":"#9dc3e6","dash":"dot","width":3},"mode":"lines","name":"SRAS (initial)","x":[0.0,0.5,1.0,1.5,2.0,2.5,3.0,3.5,4.0,4.5,5.0,5.5,6.0,6.5,7.0,7.5,8.0,8.5,9.0,9.5,10.0,10.5,11.0,11.5,12.0,12.5,13.0,13.5,14.0,14.5,15.0,15.5,16.0,16.5,17.0,17.5,18.0,18.5,19.0,19.5,20.0,20.5,21.0,21.5,22.0,22.5,23.0,23.5,24.0,24.5,25.0,25.5,26.0,26.5,27.0,27.5,28.0,28.5,29.0,29.5,30.0],"y":[3.0,3.15,3.3,3.45,3.6,3.75,3.9,4.05,4.2,4.35,4.5,4.65,4.8,4.95,5.1,5.25,5.4,5.55,5.699999999999999,5.85,6.0,6.15,6.3,6.449999999999999,6.6,6.75,6.9,7.05,7.2,7.35,7.5,7.6499999999999995,7.8,7.95,8.1,8.25,8.399999999999999,8.55,8.7,8.85,9.0,9.149999999999999,9.3,9.45,9.6,9.75,9.899999999999999,10.05,10.2,10.35,10.5,10.649999999999999,10.8,10.95,11.1,11.25,11.4,11.549999999999999,11.7,11.85,12.0],"type":"scatter"},{"hovertemplate":"Real GDP %{x}: price level %{y:.1f}\u003cextra\u003e\u003c\u002fextra\u003e","line":{"color":"#c55a11","width":3},"mode":"lines","name":"SRAS (after wages rise)","x":[0.0,0.5,1.0,1.5,2.0,2.5,3.0,3.5,4.0,4.5,5.0,5.5,6.0,6.5,7.0,7.5,8.0,8.5,9.0,9.5,10.0,10.5,11.0,11.5,12.0,12.5,13.0,13.5,14.0,14.5,15.0,15.5,16.0,16.5,17.0,17.5,18.0,18.5,19.0,19.5,20.0,20.5,21.0,21.5,22.0,22.5,23.0,23.5,24.0,24.5,25.0,25.5,26.0,26.5,27.0,27.5,28.0,28.5,29.0,29.5,30.0],"y":[4.0,4.15,4.3,4.45,4.6,4.75,4.9,5.05,5.2,5.35,5.5,5.65,5.8,5.95,6.1,6.25,6.4,6.55,6.699999999999999,6.85,7.0,7.15,7.3,7.449999999999999,7.6,7.75,7.9,8.05,8.2,8.35,8.5,8.649999999999999,8.8,8.95,9.1,9.25,9.399999999999999,9.55,9.7,9.85,10.0,10.149999999999999,10.3,10.45,10.6,10.75,10.899999999999999,11.05,11.2,11.35,11.5,11.649999999999999,11.8,11.95,12.1,12.25,12.4,12.549999999999999,12.7,12.85,13.0],"type":"scatter"},{"hovertemplate":"Potential GDP\u003cextra\u003e\u003c\u002fextra\u003e","line":{"color":"#548235","dash":"dash","width":2},"mode":"lines","name":"LRAS (potential GDP = 20)","x":[20,20],"y":[3,14],"type":"scatter"},{"hovertemplate":"Y=22, P=9.6\u003cextra\u003e\u003c\u002fextra\u003e","marker":{"color":"#c00000","size":13,"symbol":"circle"},"mode":"markers","name":"Initial equilibrium","x":[22],"y":[9.6],"type":"scatter"},{"hovertemplate":"Y=20, P=10.0\u003cextra\u003e\u003c\u002fextra\u003e","marker":{"color":"#548235","size":15,"symbol":"star"},"mode":"markers","name":"New equilibrium","x":[20],"y":[10],"type":"scatter"}],                        {"template":{"data":{"histogram2dcontour":[{"type":"histogram2dcontour","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"choropleth":[{"type":"choropleth","colorbar":{"outlinewidth":0,"ticks":""}}],"histogram2d":[{"type":"histogram2d","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"heatmap":[{"type":"heatmap","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"contourcarpet":[{"type":"contourcarpet","colorbar":{"outlinewidth":0,"ticks":""}}],"contour":[{"type":"contour","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"surface":[{"type":"surface","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"mesh3d":[{"type":"mesh3d","colorbar":{"outlinewidth":0,"ticks":""}}],"scatter":[{"fillpattern":{"fillmode":"overlay","size":10,"solidity":0.2},"type":"scatter"}],"parcoords":[{"type":"parcoords","line":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterpolargl":[{"type":"scatterpolargl","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"bar":[{"error_x":{"color":"#2a3f5f"},"error_y":{"color":"#2a3f5f"},"marker":{"line":{"color":"#E5ECF6","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"bar"}],"scattergeo":[{"type":"scattergeo","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterpolar":[{"type":"scatterpolar","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"histogram":[{"marker":{"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"histogram"}],"scattergl":[{"type":"scattergl","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatter3d":[{"type":"scatter3d","line":{"colorbar":{"outlinewidth":0,"ticks":""}},"marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattermap":[{"type":"scattermap","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattermapbox":[{"type":"scattermapbox","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterternary":[{"type":"scatterternary","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattercarpet":[{"type":"scattercarpet","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"carpet":[{"aaxis":{"endlinecolor":"#2a3f5f","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"#2a3f5f"},"baxis":{"endlinecolor":"#2a3f5f","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"#2a3f5f"},"type":"carpet"}],"table":[{"cells":{"fill":{"color":"#EBF0F8"},"line":{"color":"white"}},"header":{"fill":{"color":"#C8D4E3"},"line":{"color":"white"}},"type":"table"}],"barpolar":[{"marker":{"line":{"color":"#E5ECF6","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"barpolar"}],"pie":[{"automargin":true,"type":"pie"}]},"layout":{"autotypenumbers":"strict","colorway":["#636efa","#EF553B","#00cc96","#ab63fa","#FFA15A","#19d3f3","#FF6692","#B6E880","#FF97FF","#FECB52"],"font":{"color":"#2a3f5f"},"hovermode":"closest","hoverlabel":{"align":"left"},"paper_bgcolor":"white","plot_bgcolor":"#E5ECF6","polar":{"bgcolor":"#E5ECF6","angularaxis":{"gridcolor":"white","linecolor":"white","ticks":""},"radialaxis":{"gridcolor":"white","linecolor":"white","ticks":""}},"ternary":{"bgcolor":"#E5ECF6","aaxis":{"gridcolor":"white","linecolor":"white","ticks":""},"baxis":{"gridcolor":"white","linecolor":"white","ticks":""},"caxis":{"gridcolor":"white","linecolor":"white","ticks":""}},"coloraxis":{"colorbar":{"outlinewidth":0,"ticks":""}},"colorscale":{"sequential":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"sequentialminus":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"diverging":[[0,"#8e0152"],[0.1,"#c51b7d"],[0.2,"#de77ae"],[0.3,"#f1b6da"],[0.4,"#fde0ef"],[0.5,"#f7f7f7"],[0.6,"#e6f5d0"],[0.7,"#b8e186"],[0.8,"#7fbc41"],[0.9,"#4d9221"],[1,"#276419"]]},"xaxis":{"gridcolor":"white","linecolor":"white","ticks":"","title":{"standoff":15},"zerolinecolor":"white","automargin":true,"zerolinewidth":2},"yaxis":{"gridcolor":"white","linecolor":"white","ticks":"","title":{"standoff":15},"zerolinecolor":"white","automargin":true,"zerolinewidth":2},"scene":{"xaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2},"yaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2},"zaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2}},"shapedefaults":{"line":{"color":"#2a3f5f"}},"annotationdefaults":{"arrowcolor":"#2a3f5f","arrowhead":0,"arrowwidth":1},"geo":{"bgcolor":"white","landcolor":"#E5ECF6","subunitcolor":"white","showland":true,"showlakes":true,"lakecolor":"white"},"title":{"x":0.05},"mapbox":{"style":"light"},"margin":{"b":0,"l":0,"r":0,"t":30}}},"legend":{"font":{"size":9},"x":0.02,"y":1.35,"orientation":"h"},"xaxis":{"title":{"text":"Real GDP"},"showgrid":true,"gridwidth":1,"gridcolor":"lightgray"},"yaxis":{"title":{"text":"Price level"},"showgrid":true,"gridwidth":1,"gridcolor":"lightgray"},"width":620,"height":470,"plot_bgcolor":"white"},                        {"responsive": true}                    ).then(function(){
                             
-var gd = document.getElementById('e56b69b6-a6a1-429e-b0f9-7ea7f0e5870f');
+var gd = document.getElementById('b15107d3-5fd4-4748-b9ed-b55fc18f1e18');
 var x = new MutationObserver(function (mutations, observer) {{
         var display = window.getComputedStyle(gd).display;
         if (!display || display === 'none') {{
@@ -260,53 +296,49 @@ if (outputEl) {{
 </div>
 </div>
 </div><div class="column" style="width:45%;">
-<div style="font-size: 1.05em;">
+<div style="font-size: 0.85em;">
 <ol type="1">
-<li>Set <span class="math inline">\(14 - 0.2Y = 0.3Y + 3\)</span>: <span class="math inline">\(11 = 0.5Y\)</span>, so <span class="math inline">\(Y = 22\)</span>, <span class="math inline">\(P = 14 - 0.2(22) = 9.6\)</span>. Since <span class="math inline">\(22 &gt; 20\)</span> (potential GDP), this is an <em>inflationary gap</em>.</li>
+<li>Find the initial short-run equilibrium (where <span class="math inline">\(AD = SRAS_1\)</span>). Is this an inflationary or a recessionary gap?</li>
 </ol>
-<div class="fragment">
-<ol start="2" type="1">
-<li>Set <span class="math inline">\(14 - 0.2Y = 0.3Y + 4\)</span>: <span class="math inline">\(10 = 0.5Y\)</span>, so <span class="math inline">\(Y = 20\)</span>, <span class="math inline">\(P = 14 - 0.2(20) = 10.0\)</span>.</li>
-</ol>
+<div class="fragment answer">
+<p>Set <span class="math inline">\(14 - 0.2Y = 0.3Y + 3\)</span>: <span class="math inline">\(11 = 0.5Y\)</span>, so <span class="math inline">\(Y = 22\)</span>, <span class="math inline">\(P = 14 - 0.2(22) = 9.6\)</span>. Since <span class="math inline">\(22 &gt; 20\)</span> (potential GDP), this is an <em>inflationary gap</em>.</p>
 </div>
-<div class="fragment">
-<ol start="3" type="1">
-<li>Yes, the new equilibrium is exactly at potential GDP (<span class="math inline">\(Y = 20\)</span>). The price level rose from <span class="math inline">\(9.6\)</span> to <span class="math inline">\(10.0\)</span>. Real GDP fell back to potential <em>and</em> the price level ended up permanently higher, exactly the self-correction pattern for an inflationary gap.</li>
+<ol start="2" type="1">
+<li>As wages adjust, <span class="math inline">\(SRAS\)</span> shifts to <span class="math inline">\(SRAS_2: P = 0.3Y + 4\)</span>. Find the new equilibrium.</li>
 </ol>
+<div class="fragment answer">
+<p>Set <span class="math inline">\(14 - 0.2Y = 0.3Y + 4\)</span>: <span class="math inline">\(10 = 0.5Y\)</span>, so <span class="math inline">\(Y = 20\)</span>, <span class="math inline">\(P = 14 - 0.2(20) = 10.0\)</span>.</p>
+</div>
+<ol start="3" type="1">
+<li>Is the new equilibrium at potential GDP? What happened to the price level?</li>
+</ol>
+<div class="fragment answer">
+<p>Yes, the new equilibrium is exactly at potential GDP (<span class="math inline">\(Y = 20\)</span>). The price level rose from <span class="math inline">\(9.6\)</span> to <span class="math inline">\(10.0\)</span>. Real GDP fell back to potential <em>and</em> the price level ended up permanently higher, exactly the self-correction pattern for an inflationary gap.</p>
 </div>
 </div>
 </div></div>
 </section>
-<section id="harder-problem-self-correction-after-a-recessionary-gap" class="slide level2">
-<h2>Harder Problem: Self-Correction After a Recessionary Gap</h2>
-<div style="font-size: 1.2em;">
+<section id="ex-self-correction-after-a-recessionary-gap" class="slide level2">
+<h2>Ex: Self-Correction After a Recessionary Gap</h2>
+<div style="font-size: 0.95em;">
 <p>Aggregate demand is fixed at <span class="math inline">\(P = 10 - 0.2Y\)</span>. Potential GDP is still <span class="math inline">\(Y = 20\)</span>. The initial short-run aggregate supply curve is <span class="math inline">\(SRAS_1: P = 0.3Y + 1\)</span>.</p>
 <ol type="1">
 <li>Find the initial short-run equilibrium. Is this a recessionary or an inflationary gap?</li>
+</ol>
+<div class="fragment answer">
+<p>Set <span class="math inline">\(10 - 0.2Y = 0.3Y + 1\)</span>: <span class="math inline">\(9 = 0.5Y\)</span>, so <span class="math inline">\(Y = 18\)</span>, <span class="math inline">\(P = 10 - 0.2(18) = 6.4\)</span>. Since <span class="math inline">\(18 &lt; 20\)</span>, this is a <em>recessionary gap</em>.</p>
+</div>
+<ol start="2" type="1">
 <li>As wages adjust downward, <span class="math inline">\(SRAS\)</span> shifts to <span class="math inline">\(SRAS_2: P = 0.3Y + 0.5\)</span>. Find the new equilibrium.</li>
+</ol>
+<div class="fragment answer">
+<p>Set <span class="math inline">\(10 - 0.2Y = 0.3Y + 0.5\)</span>: <span class="math inline">\(9.5 = 0.5Y\)</span>, so <span class="math inline">\(Y = 19\)</span>, <span class="math inline">\(P = 10 - 0.2(19) = 6.2\)</span>.</p>
+</div>
+<ol start="3" type="1">
 <li>What happened to the price level this time, and why might this adjustment take longer in practice than the inflationary-gap case?</li>
 </ol>
-</div>
-</section>
-<section id="review-self-correction-after-a-recessionary-gap" class="slide level2">
-<h2>Review: Self-Correction After a Recessionary Gap</h2>
-<div style="font-size: 1.15em;">
-<ol type="1">
-<li>Set <span class="math inline">\(10 - 0.2Y = 0.3Y + 1\)</span>: <span class="math inline">\(9 = 0.5Y\)</span>, so <span class="math inline">\(Y = 18\)</span>, <span class="math inline">\(P = 10 - 0.2(18) = 6.4\)</span>. Since <span class="math inline">\(18 &lt; 20\)</span>, this is a <em>recessionary gap</em>.</li>
-</ol>
-</div>
-<div class="fragment">
-<div style="font-size: 1.15em;">
-<ol start="2" type="1">
-<li>Set <span class="math inline">\(10 - 0.2Y = 0.3Y + 0.5\)</span>: <span class="math inline">\(9.5 = 0.5Y\)</span>, so <span class="math inline">\(Y = 19\)</span>, <span class="math inline">\(P = 10 - 0.2(19) = 6.2\)</span>.</li>
-</ol>
-</div>
-</div>
-<div class="fragment">
-<div style="font-size: 1.15em;">
-<ol start="3" type="1">
-<li>The price level fell slightly, from <span class="math inline">\(6.4\)</span> toward <span class="math inline">\(6.2\)</span>, and real GDP moved closer to potential GDP but is not all the way there yet in this snapshot. In practice this adjustment takes longer than the inflationary case because it requires nominal wages to <em>fall</em>, and wages are sticky downward (Chapter 6): workers and firms both resist outright pay cuts, so this leg of the self-correction can take years rather than months.</li>
-</ol>
+<div class="fragment answer">
+<p>The price level fell slightly, from <span class="math inline">\(6.4\)</span> toward <span class="math inline">\(6.2\)</span>, and real GDP moved closer to potential GDP but is not all the way there yet in this snapshot. In practice this adjustment takes longer than the inflationary case because it requires nominal wages to <em>fall</em>, and wages are sticky downward (Chapter 6): workers and firms both resist outright pay cuts, so this leg of the self-correction can take years rather than months.</p>
 </div>
 </div>
 </section></section>
@@ -329,25 +361,17 @@ if (outputEl) {{
 </section>
 <section id="example-reading-a-short-run-phillips-curve" class="slide level2">
 <h2>Example: Reading a Short-Run Phillips Curve</h2>
-<div style="font-size: 1.2em;">
+<div style="font-size: 1.0em;">
 <p>A short-run Phillips curve for this economy is given by <span class="math inline">\(\pi = 6 - 0.5u\)</span>, where <span class="math inline">\(\pi\)</span> is the inflation rate (percent) and <span class="math inline">\(u\)</span> is the unemployment rate (percent).</p>
-<ol type="1">
-<li>What inflation rate does this curve predict when unemployment is <span class="math inline">\(4\)</span> percent?</li>
-<li>What inflation rate does this curve predict when unemployment is <span class="math inline">\(8\)</span> percent?</li>
-<li>As unemployment falls, what happens to inflation, and why does that match the demand-pull story from Chapter 12?</li>
-</ol>
 </div>
-</section>
-<section id="solution-reading-a-short-run-phillips-curve" class="slide level2">
-<h2>Solution: Reading a Short-Run Phillips Curve</h2>
 <div class="columns">
 <div class="column" style="width:50%;">
-<div id="047c90e5" class="cell" data-execution_count="2">
+<div id="0c17a446" class="cell" data-execution_count="3">
 <div class="cell-output cell-output-display">
 <div style="height:440px; width:560px;">            <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/MathJax.js?config=TeX-AMS-MML_SVG"></script><script>if (window.MathJax && window.MathJax.Hub && window.MathJax.Hub.Config) {window.MathJax.Hub.Config({SVG: {font: "STIX-Web"}});}</script>                <script>window.PlotlyConfig = {MathJaxConfig: 'local'};</script>
-        <script charset="utf-8" src="https://cdn.plot.ly/plotly-3.7.0.min.js" integrity="sha256-jvTGqxNp8AGWEcvNLVuKr+8j5dGe9Yw51LQkmDH+IYA=" crossorigin="anonymous"></script>                <div id="a92f2f04-3c34-4d62-aec7-39f06b0efa78" class="plotly-graph-div" style="height:100%; width:100%;"></div>            <script>                window.PLOTLYENV=window.PLOTLYENV || {};                                if (document.getElementById("a92f2f04-3c34-4d62-aec7-39f06b0efa78")) {                    Plotly.newPlot(                        "a92f2f04-3c34-4d62-aec7-39f06b0efa78",                        [{"hovertemplate":"Unemployment %{x}%: inflation %{y:.1f}%\u003cextra\u003e\u003c\u002fextra\u003e","line":{"color":"#1f4e79","width":3},"mode":"lines","name":"Short-run Phillips curve","x":[1.0,1.25,1.5,1.75,2.0,2.25,2.5,2.75,3.0,3.25,3.5,3.75,4.0,4.25,4.5,4.75,5.0,5.25,5.5,5.75,6.0,6.25,6.5,6.75,7.0,7.25,7.5,7.75,8.0,8.25,8.5,8.75,9.0,9.25,9.5,9.75,10.0],"y":[5.5,5.375,5.25,5.125,5.0,4.875,4.75,4.625,4.5,4.375,4.25,4.125,4.0,3.875,3.75,3.625,3.5,3.375,3.25,3.125,3.0,2.875,2.75,2.625,2.5,2.375,2.25,2.125,2.0,1.875,1.75,1.625,1.5,1.375,1.25,1.125,1.0],"type":"scatter"},{"hovertemplate":"u=4%, inflation=4%\u003cextra\u003e\u003c\u002fextra\u003e","marker":{"color":"#548235","size":14,"symbol":"star"},"mode":"markers","name":"u = 4%","x":[4],"y":[4],"type":"scatter"},{"hovertemplate":"u=8%, inflation=2%\u003cextra\u003e\u003c\u002fextra\u003e","marker":{"color":"#c55a11","size":14,"symbol":"star"},"mode":"markers","name":"u = 8%","x":[8],"y":[2],"type":"scatter"}],                        {"template":{"data":{"histogram2dcontour":[{"type":"histogram2dcontour","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"choropleth":[{"type":"choropleth","colorbar":{"outlinewidth":0,"ticks":""}}],"histogram2d":[{"type":"histogram2d","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"heatmap":[{"type":"heatmap","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"contourcarpet":[{"type":"contourcarpet","colorbar":{"outlinewidth":0,"ticks":""}}],"contour":[{"type":"contour","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"surface":[{"type":"surface","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"mesh3d":[{"type":"mesh3d","colorbar":{"outlinewidth":0,"ticks":""}}],"scatter":[{"fillpattern":{"fillmode":"overlay","size":10,"solidity":0.2},"type":"scatter"}],"parcoords":[{"type":"parcoords","line":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterpolargl":[{"type":"scatterpolargl","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"bar":[{"error_x":{"color":"#2a3f5f"},"error_y":{"color":"#2a3f5f"},"marker":{"line":{"color":"#E5ECF6","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"bar"}],"scattergeo":[{"type":"scattergeo","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterpolar":[{"type":"scatterpolar","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"histogram":[{"marker":{"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"histogram"}],"scattergl":[{"type":"scattergl","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatter3d":[{"type":"scatter3d","line":{"colorbar":{"outlinewidth":0,"ticks":""}},"marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattermap":[{"type":"scattermap","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattermapbox":[{"type":"scattermapbox","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterternary":[{"type":"scatterternary","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattercarpet":[{"type":"scattercarpet","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"carpet":[{"aaxis":{"endlinecolor":"#2a3f5f","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"#2a3f5f"},"baxis":{"endlinecolor":"#2a3f5f","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"#2a3f5f"},"type":"carpet"}],"table":[{"cells":{"fill":{"color":"#EBF0F8"},"line":{"color":"white"}},"header":{"fill":{"color":"#C8D4E3"},"line":{"color":"white"}},"type":"table"}],"barpolar":[{"marker":{"line":{"color":"#E5ECF6","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"barpolar"}],"pie":[{"automargin":true,"type":"pie"}]},"layout":{"autotypenumbers":"strict","colorway":["#636efa","#EF553B","#00cc96","#ab63fa","#FFA15A","#19d3f3","#FF6692","#B6E880","#FF97FF","#FECB52"],"font":{"color":"#2a3f5f"},"hovermode":"closest","hoverlabel":{"align":"left"},"paper_bgcolor":"white","plot_bgcolor":"#E5ECF6","polar":{"bgcolor":"#E5ECF6","angularaxis":{"gridcolor":"white","linecolor":"white","ticks":""},"radialaxis":{"gridcolor":"white","linecolor":"white","ticks":""}},"ternary":{"bgcolor":"#E5ECF6","aaxis":{"gridcolor":"white","linecolor":"white","ticks":""},"baxis":{"gridcolor":"white","linecolor":"white","ticks":""},"caxis":{"gridcolor":"white","linecolor":"white","ticks":""}},"coloraxis":{"colorbar":{"outlinewidth":0,"ticks":""}},"colorscale":{"sequential":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"sequentialminus":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"diverging":[[0,"#8e0152"],[0.1,"#c51b7d"],[0.2,"#de77ae"],[0.3,"#f1b6da"],[0.4,"#fde0ef"],[0.5,"#f7f7f7"],[0.6,"#e6f5d0"],[0.7,"#b8e186"],[0.8,"#7fbc41"],[0.9,"#4d9221"],[1,"#276419"]]},"xaxis":{"gridcolor":"white","linecolor":"white","ticks":"","title":{"standoff":15},"zerolinecolor":"white","automargin":true,"zerolinewidth":2},"yaxis":{"gridcolor":"white","linecolor":"white","ticks":"","title":{"standoff":15},"zerolinecolor":"white","automargin":true,"zerolinewidth":2},"scene":{"xaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2},"yaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2},"zaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2}},"shapedefaults":{"line":{"color":"#2a3f5f"}},"annotationdefaults":{"arrowcolor":"#2a3f5f","arrowhead":0,"arrowwidth":1},"geo":{"bgcolor":"white","landcolor":"#E5ECF6","subunitcolor":"white","showland":true,"showlakes":true,"lakecolor":"white"},"title":{"x":0.05},"mapbox":{"style":"light"},"margin":{"b":0,"l":0,"r":0,"t":30}}},"legend":{"font":{"size":9},"x":0.02,"y":1.25,"orientation":"h"},"xaxis":{"title":{"text":"Unemployment rate (percent)"},"showgrid":true,"gridwidth":1,"gridcolor":"lightgray"},"yaxis":{"title":{"text":"Inflation rate (percent)"},"showgrid":true,"gridwidth":1,"gridcolor":"lightgray"},"width":560,"height":440,"plot_bgcolor":"white"},                        {"responsive": true}                    ).then(function(){
+        <script charset="utf-8" src="https://cdn.plot.ly/plotly-3.7.0.min.js" integrity="sha256-jvTGqxNp8AGWEcvNLVuKr+8j5dGe9Yw51LQkmDH+IYA=" crossorigin="anonymous"></script>                <div id="47a0c5c5-333a-4b44-b727-5478d6d5fcb6" class="plotly-graph-div" style="height:100%; width:100%;"></div>            <script>                window.PLOTLYENV=window.PLOTLYENV || {};                                if (document.getElementById("47a0c5c5-333a-4b44-b727-5478d6d5fcb6")) {                    Plotly.newPlot(                        "47a0c5c5-333a-4b44-b727-5478d6d5fcb6",                        [{"hovertemplate":"Unemployment %{x}%: inflation %{y:.1f}%\u003cextra\u003e\u003c\u002fextra\u003e","line":{"color":"#1f4e79","width":3},"mode":"lines","name":"Short-run Phillips curve","x":[1.0,1.25,1.5,1.75,2.0,2.25,2.5,2.75,3.0,3.25,3.5,3.75,4.0,4.25,4.5,4.75,5.0,5.25,5.5,5.75,6.0,6.25,6.5,6.75,7.0,7.25,7.5,7.75,8.0,8.25,8.5,8.75,9.0,9.25,9.5,9.75,10.0],"y":[5.5,5.375,5.25,5.125,5.0,4.875,4.75,4.625,4.5,4.375,4.25,4.125,4.0,3.875,3.75,3.625,3.5,3.375,3.25,3.125,3.0,2.875,2.75,2.625,2.5,2.375,2.25,2.125,2.0,1.875,1.75,1.625,1.5,1.375,1.25,1.125,1.0],"type":"scatter"},{"hovertemplate":"u=4%, inflation=4%\u003cextra\u003e\u003c\u002fextra\u003e","marker":{"color":"#548235","size":14,"symbol":"star"},"mode":"markers","name":"u = 4%","x":[4],"y":[4],"type":"scatter"},{"hovertemplate":"u=8%, inflation=2%\u003cextra\u003e\u003c\u002fextra\u003e","marker":{"color":"#c55a11","size":14,"symbol":"star"},"mode":"markers","name":"u = 8%","x":[8],"y":[2],"type":"scatter"}],                        {"template":{"data":{"histogram2dcontour":[{"type":"histogram2dcontour","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"choropleth":[{"type":"choropleth","colorbar":{"outlinewidth":0,"ticks":""}}],"histogram2d":[{"type":"histogram2d","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"heatmap":[{"type":"heatmap","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"contourcarpet":[{"type":"contourcarpet","colorbar":{"outlinewidth":0,"ticks":""}}],"contour":[{"type":"contour","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"surface":[{"type":"surface","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"mesh3d":[{"type":"mesh3d","colorbar":{"outlinewidth":0,"ticks":""}}],"scatter":[{"fillpattern":{"fillmode":"overlay","size":10,"solidity":0.2},"type":"scatter"}],"parcoords":[{"type":"parcoords","line":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterpolargl":[{"type":"scatterpolargl","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"bar":[{"error_x":{"color":"#2a3f5f"},"error_y":{"color":"#2a3f5f"},"marker":{"line":{"color":"#E5ECF6","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"bar"}],"scattergeo":[{"type":"scattergeo","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterpolar":[{"type":"scatterpolar","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"histogram":[{"marker":{"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"histogram"}],"scattergl":[{"type":"scattergl","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatter3d":[{"type":"scatter3d","line":{"colorbar":{"outlinewidth":0,"ticks":""}},"marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattermap":[{"type":"scattermap","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattermapbox":[{"type":"scattermapbox","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterternary":[{"type":"scatterternary","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattercarpet":[{"type":"scattercarpet","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"carpet":[{"aaxis":{"endlinecolor":"#2a3f5f","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"#2a3f5f"},"baxis":{"endlinecolor":"#2a3f5f","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"#2a3f5f"},"type":"carpet"}],"table":[{"cells":{"fill":{"color":"#EBF0F8"},"line":{"color":"white"}},"header":{"fill":{"color":"#C8D4E3"},"line":{"color":"white"}},"type":"table"}],"barpolar":[{"marker":{"line":{"color":"#E5ECF6","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"barpolar"}],"pie":[{"automargin":true,"type":"pie"}]},"layout":{"autotypenumbers":"strict","colorway":["#636efa","#EF553B","#00cc96","#ab63fa","#FFA15A","#19d3f3","#FF6692","#B6E880","#FF97FF","#FECB52"],"font":{"color":"#2a3f5f"},"hovermode":"closest","hoverlabel":{"align":"left"},"paper_bgcolor":"white","plot_bgcolor":"#E5ECF6","polar":{"bgcolor":"#E5ECF6","angularaxis":{"gridcolor":"white","linecolor":"white","ticks":""},"radialaxis":{"gridcolor":"white","linecolor":"white","ticks":""}},"ternary":{"bgcolor":"#E5ECF6","aaxis":{"gridcolor":"white","linecolor":"white","ticks":""},"baxis":{"gridcolor":"white","linecolor":"white","ticks":""},"caxis":{"gridcolor":"white","linecolor":"white","ticks":""}},"coloraxis":{"colorbar":{"outlinewidth":0,"ticks":""}},"colorscale":{"sequential":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"sequentialminus":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"diverging":[[0,"#8e0152"],[0.1,"#c51b7d"],[0.2,"#de77ae"],[0.3,"#f1b6da"],[0.4,"#fde0ef"],[0.5,"#f7f7f7"],[0.6,"#e6f5d0"],[0.7,"#b8e186"],[0.8,"#7fbc41"],[0.9,"#4d9221"],[1,"#276419"]]},"xaxis":{"gridcolor":"white","linecolor":"white","ticks":"","title":{"standoff":15},"zerolinecolor":"white","automargin":true,"zerolinewidth":2},"yaxis":{"gridcolor":"white","linecolor":"white","ticks":"","title":{"standoff":15},"zerolinecolor":"white","automargin":true,"zerolinewidth":2},"scene":{"xaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2},"yaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2},"zaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2}},"shapedefaults":{"line":{"color":"#2a3f5f"}},"annotationdefaults":{"arrowcolor":"#2a3f5f","arrowhead":0,"arrowwidth":1},"geo":{"bgcolor":"white","landcolor":"#E5ECF6","subunitcolor":"white","showland":true,"showlakes":true,"lakecolor":"white"},"title":{"x":0.05},"mapbox":{"style":"light"},"margin":{"b":0,"l":0,"r":0,"t":30}}},"legend":{"font":{"size":9},"x":0.02,"y":1.25,"orientation":"h"},"xaxis":{"title":{"text":"Unemployment rate (percent)"},"showgrid":true,"gridwidth":1,"gridcolor":"lightgray"},"yaxis":{"title":{"text":"Inflation rate (percent)"},"showgrid":true,"gridwidth":1,"gridcolor":"lightgray"},"width":560,"height":440,"plot_bgcolor":"white"},                        {"responsive": true}                    ).then(function(){
                             
-var gd = document.getElementById('a92f2f04-3c34-4d62-aec7-39f06b0efa78');
+var gd = document.getElementById('47a0c5c5-333a-4b44-b727-5478d6d5fcb6');
 var x = new MutationObserver(function (mutations, observer) {{
         var display = window.getComputedStyle(gd).display;
         if (!display || display === 'none') {{
@@ -373,19 +397,24 @@ if (outputEl) {{
 </div>
 </div>
 </div><div class="column" style="width:50%;">
-<div style="font-size: 1.1em;">
+<div style="font-size: 0.95em;">
 <ol type="1">
-<li><span class="math inline">\(\pi = 6 - 0.5(4) = 4\)</span> percent.</li>
+<li>What inflation rate does this curve predict when unemployment is <span class="math inline">\(4\)</span> percent?</li>
 </ol>
-<div class="fragment">
-<ol start="2" type="1">
-<li><span class="math inline">\(\pi = 6 - 0.5(8) = 2\)</span> percent.</li>
-</ol>
+<div class="fragment answer">
+<p><span class="math inline">\(\pi = 6 - 0.5(4) = 4\)</span> percent.</p>
 </div>
-<div class="fragment">
-<ol start="3" type="1">
-<li>As unemployment falls, predicted inflation rises. In AD/AS terms this is the same as AD shifting right: real GDP moves up toward and past potential (unemployment falls) while the price level rises faster (inflation rises). Same event, two labels.</li>
+<ol start="2" type="1">
+<li>What inflation rate does this curve predict when unemployment is <span class="math inline">\(8\)</span> percent?</li>
 </ol>
+<div class="fragment answer">
+<p><span class="math inline">\(\pi = 6 - 0.5(8) = 2\)</span> percent.</p>
+</div>
+<ol start="3" type="1">
+<li>As unemployment falls, what happens to inflation, and why does that match the demand-pull story from Chapter 12?</li>
+</ol>
+<div class="fragment answer">
+<p>As unemployment falls, predicted inflation rises. In AD/AS terms this is the same as AD shifting right: real GDP moves up toward and past potential (unemployment falls) while the price level rises faster (inflation rises). Same event, two labels.</p>
 </div>
 </div>
 </div></div>
@@ -424,22 +453,15 @@ if (outputEl) {{
 <p>For each scenario, identify whether it describes a point on the <em>short-run</em> Phillips curve or the <em>long-run</em> Phillips curve.</p>
 <ol type="1">
 <li>Unemployment is temporarily below the natural rate, and inflation is rising as firms bid up wages to attract scarce workers.</li>
+</ol>
+<div class="fragment answer">
+<p><em>Short run.</em> Unemployment away from the natural rate, moving along a downward-sloping short-run Phillips curve, is exactly the temporary tradeoff described earlier in this section.</p>
+</div>
+<ol start="2" type="1">
 <li>The economy has fully adjusted: unemployment has returned to the natural rate, and this holds true whether current inflation is <span class="math inline">\(2\)</span> percent or <span class="math inline">\(6\)</span> percent.</li>
 </ol>
-</div>
-</section>
-<section id="solution-short-run-or-long-run" class="slide level2">
-<h2>Solution: Short Run or Long Run?</h2>
-<div style="font-size: 1.2em;">
-<ol type="1">
-<li><em>Short run.</em> Unemployment away from the natural rate, moving along a downward-sloping short-run Phillips curve, is exactly the temporary tradeoff described earlier in this section.</li>
-</ol>
-</div>
-<div class="fragment">
-<div style="font-size: 1.2em;">
-<ol start="2" type="1">
-<li><em>Long run.</em> Unemployment sits at the natural rate <em>regardless</em> of the inflation rate, that is precisely what a vertical long-run Phillips curve means: no tradeoff remains once adjustment is complete.</li>
-</ol>
+<div class="fragment answer">
+<p><em>Long run.</em> Unemployment sits at the natural rate <em>regardless</em> of the inflation rate, that is precisely what a vertical long-run Phillips curve means: no tradeoff remains once adjustment is complete.</p>
 </div>
 </div>
 </section></section>
@@ -463,12 +485,12 @@ if (outputEl) {{
 </section>
 <section id="two-short-run-curves-one-long-run-anchor" class="slide level2">
 <h2>Two Short-Run Curves, One Long-Run Anchor</h2>
-<div id="d6789207" class="cell" data-execution_count="3">
+<div id="483b10a2" class="cell" data-execution_count="4">
 <div class="cell-output cell-output-display">
 <div style="height:460px; width:780px;">            <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/MathJax.js?config=TeX-AMS-MML_SVG"></script><script>if (window.MathJax && window.MathJax.Hub && window.MathJax.Hub.Config) {window.MathJax.Hub.Config({SVG: {font: "STIX-Web"}});}</script>                <script>window.PlotlyConfig = {MathJaxConfig: 'local'};</script>
-        <script charset="utf-8" src="https://cdn.plot.ly/plotly-3.7.0.min.js" integrity="sha256-jvTGqxNp8AGWEcvNLVuKr+8j5dGe9Yw51LQkmDH+IYA=" crossorigin="anonymous"></script>                <div id="6363b985-b192-41b3-94df-1f677ecdb9f9" class="plotly-graph-div" style="height:100%; width:100%;"></div>            <script>                window.PLOTLYENV=window.PLOTLYENV || {};                                if (document.getElementById("6363b985-b192-41b3-94df-1f677ecdb9f9")) {                    Plotly.newPlot(                        "6363b985-b192-41b3-94df-1f677ecdb9f9",                        [{"hovertemplate":"Unemployment %{x}%: inflation %{y:.1f}%\u003cextra\u003e\u003c\u002fextra\u003e","line":{"color":"#1f4e79","width":3},"mode":"lines","name":"SRPC, expected inflation = 2%","x":[1.0,1.25,1.5,1.75,2.0,2.25,2.5,2.75,3.0,3.25,3.5,3.75,4.0,4.25,4.5,4.75,5.0,5.25,5.5,5.75,6.0,6.25,6.5,6.75,7.0,7.25,7.5,7.75,8.0,8.25,8.5,8.75,9.0,9.25,9.5,9.75,10.0],"y":[4.0,3.875,3.75,3.625,3.5,3.375,3.25,3.125,3.0,2.875,2.75,2.625,2.5,2.375,2.25,2.125,2.0,1.875,1.75,1.625,1.5,1.375,1.25,1.125,1.0,0.875,0.75,0.625,0.5,0.375,0.25,0.125,0.0,-0.125,-0.25,-0.375,-0.5],"type":"scatter"},{"hovertemplate":"Unemployment %{x}%: inflation %{y:.1f}%\u003cextra\u003e\u003c\u002fextra\u003e","line":{"color":"#c55a11","width":3},"mode":"lines","name":"SRPC, expected inflation = 5%","x":[1.0,1.25,1.5,1.75,2.0,2.25,2.5,2.75,3.0,3.25,3.5,3.75,4.0,4.25,4.5,4.75,5.0,5.25,5.5,5.75,6.0,6.25,6.5,6.75,7.0,7.25,7.5,7.75,8.0,8.25,8.5,8.75,9.0,9.25,9.5,9.75,10.0],"y":[7.0,6.875,6.75,6.625,6.5,6.375,6.25,6.125,6.0,5.875,5.75,5.625,5.5,5.375,5.25,5.125,5.0,4.875,4.75,4.625,4.5,4.375,4.25,4.125,4.0,3.875,3.75,3.625,3.5,3.375,3.25,3.125,3.0,2.875,2.75,2.625,2.5],"type":"scatter"},{"hovertemplate":"Natural rate of unemployment\u003cextra\u003e\u003c\u002fextra\u003e","line":{"color":"#548235","dash":"dash","width":3},"mode":"lines","name":"Long-run Phillips curve (natural rate = 5%)","x":[5,5],"y":[0,7],"type":"scatter"},{"hovertemplate":"u=5%, inflation=2%\u003cextra\u003e\u003c\u002fextra\u003e","marker":{"color":"#1f4e79","size":13,"symbol":"circle"},"mode":"markers","name":"Point A","x":[5],"y":[2],"type":"scatter"},{"hovertemplate":"u=5%, inflation=5%\u003cextra\u003e\u003c\u002fextra\u003e","marker":{"color":"#c55a11","size":13,"symbol":"circle"},"mode":"markers","name":"Point B","x":[5],"y":[5],"type":"scatter"}],                        {"template":{"data":{"histogram2dcontour":[{"type":"histogram2dcontour","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"choropleth":[{"type":"choropleth","colorbar":{"outlinewidth":0,"ticks":""}}],"histogram2d":[{"type":"histogram2d","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"heatmap":[{"type":"heatmap","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"contourcarpet":[{"type":"contourcarpet","colorbar":{"outlinewidth":0,"ticks":""}}],"contour":[{"type":"contour","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"surface":[{"type":"surface","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"mesh3d":[{"type":"mesh3d","colorbar":{"outlinewidth":0,"ticks":""}}],"scatter":[{"fillpattern":{"fillmode":"overlay","size":10,"solidity":0.2},"type":"scatter"}],"parcoords":[{"type":"parcoords","line":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterpolargl":[{"type":"scatterpolargl","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"bar":[{"error_x":{"color":"#2a3f5f"},"error_y":{"color":"#2a3f5f"},"marker":{"line":{"color":"#E5ECF6","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"bar"}],"scattergeo":[{"type":"scattergeo","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterpolar":[{"type":"scatterpolar","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"histogram":[{"marker":{"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"histogram"}],"scattergl":[{"type":"scattergl","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatter3d":[{"type":"scatter3d","line":{"colorbar":{"outlinewidth":0,"ticks":""}},"marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattermap":[{"type":"scattermap","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattermapbox":[{"type":"scattermapbox","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterternary":[{"type":"scatterternary","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattercarpet":[{"type":"scattercarpet","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"carpet":[{"aaxis":{"endlinecolor":"#2a3f5f","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"#2a3f5f"},"baxis":{"endlinecolor":"#2a3f5f","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"#2a3f5f"},"type":"carpet"}],"table":[{"cells":{"fill":{"color":"#EBF0F8"},"line":{"color":"white"}},"header":{"fill":{"color":"#C8D4E3"},"line":{"color":"white"}},"type":"table"}],"barpolar":[{"marker":{"line":{"color":"#E5ECF6","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"barpolar"}],"pie":[{"automargin":true,"type":"pie"}]},"layout":{"autotypenumbers":"strict","colorway":["#636efa","#EF553B","#00cc96","#ab63fa","#FFA15A","#19d3f3","#FF6692","#B6E880","#FF97FF","#FECB52"],"font":{"color":"#2a3f5f"},"hovermode":"closest","hoverlabel":{"align":"left"},"paper_bgcolor":"white","plot_bgcolor":"#E5ECF6","polar":{"bgcolor":"#E5ECF6","angularaxis":{"gridcolor":"white","linecolor":"white","ticks":""},"radialaxis":{"gridcolor":"white","linecolor":"white","ticks":""}},"ternary":{"bgcolor":"#E5ECF6","aaxis":{"gridcolor":"white","linecolor":"white","ticks":""},"baxis":{"gridcolor":"white","linecolor":"white","ticks":""},"caxis":{"gridcolor":"white","linecolor":"white","ticks":""}},"coloraxis":{"colorbar":{"outlinewidth":0,"ticks":""}},"colorscale":{"sequential":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"sequentialminus":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"diverging":[[0,"#8e0152"],[0.1,"#c51b7d"],[0.2,"#de77ae"],[0.3,"#f1b6da"],[0.4,"#fde0ef"],[0.5,"#f7f7f7"],[0.6,"#e6f5d0"],[0.7,"#b8e186"],[0.8,"#7fbc41"],[0.9,"#4d9221"],[1,"#276419"]]},"xaxis":{"gridcolor":"white","linecolor":"white","ticks":"","title":{"standoff":15},"zerolinecolor":"white","automargin":true,"zerolinewidth":2},"yaxis":{"gridcolor":"white","linecolor":"white","ticks":"","title":{"standoff":15},"zerolinecolor":"white","automargin":true,"zerolinewidth":2},"scene":{"xaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2},"yaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2},"zaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2}},"shapedefaults":{"line":{"color":"#2a3f5f"}},"annotationdefaults":{"arrowcolor":"#2a3f5f","arrowhead":0,"arrowwidth":1},"geo":{"bgcolor":"white","landcolor":"#E5ECF6","subunitcolor":"white","showland":true,"showlakes":true,"lakecolor":"white"},"title":{"x":0.05},"mapbox":{"style":"light"},"margin":{"b":0,"l":0,"r":0,"t":30}}},"legend":{"font":{"size":9},"x":0.02,"y":1.3,"orientation":"h"},"xaxis":{"title":{"text":"Unemployment rate (percent)"},"showgrid":true,"gridwidth":1,"gridcolor":"lightgray"},"yaxis":{"title":{"text":"Inflation rate (percent)"},"showgrid":true,"gridwidth":1,"gridcolor":"lightgray"},"width":780,"height":460,"plot_bgcolor":"white"},                        {"responsive": true}                    ).then(function(){
+        <script charset="utf-8" src="https://cdn.plot.ly/plotly-3.7.0.min.js" integrity="sha256-jvTGqxNp8AGWEcvNLVuKr+8j5dGe9Yw51LQkmDH+IYA=" crossorigin="anonymous"></script>                <div id="8359091b-236c-48cd-82ba-b0585926dedc" class="plotly-graph-div" style="height:100%; width:100%;"></div>            <script>                window.PLOTLYENV=window.PLOTLYENV || {};                                if (document.getElementById("8359091b-236c-48cd-82ba-b0585926dedc")) {                    Plotly.newPlot(                        "8359091b-236c-48cd-82ba-b0585926dedc",                        [{"hovertemplate":"Unemployment %{x}%: inflation %{y:.1f}%\u003cextra\u003e\u003c\u002fextra\u003e","line":{"color":"#1f4e79","width":3},"mode":"lines","name":"SRPC, expected inflation = 2%","x":[1.0,1.25,1.5,1.75,2.0,2.25,2.5,2.75,3.0,3.25,3.5,3.75,4.0,4.25,4.5,4.75,5.0,5.25,5.5,5.75,6.0,6.25,6.5,6.75,7.0,7.25,7.5,7.75,8.0,8.25,8.5,8.75,9.0,9.25,9.5,9.75,10.0],"y":[4.0,3.875,3.75,3.625,3.5,3.375,3.25,3.125,3.0,2.875,2.75,2.625,2.5,2.375,2.25,2.125,2.0,1.875,1.75,1.625,1.5,1.375,1.25,1.125,1.0,0.875,0.75,0.625,0.5,0.375,0.25,0.125,0.0,-0.125,-0.25,-0.375,-0.5],"type":"scatter"},{"hovertemplate":"Unemployment %{x}%: inflation %{y:.1f}%\u003cextra\u003e\u003c\u002fextra\u003e","line":{"color":"#c55a11","width":3},"mode":"lines","name":"SRPC, expected inflation = 5%","x":[1.0,1.25,1.5,1.75,2.0,2.25,2.5,2.75,3.0,3.25,3.5,3.75,4.0,4.25,4.5,4.75,5.0,5.25,5.5,5.75,6.0,6.25,6.5,6.75,7.0,7.25,7.5,7.75,8.0,8.25,8.5,8.75,9.0,9.25,9.5,9.75,10.0],"y":[7.0,6.875,6.75,6.625,6.5,6.375,6.25,6.125,6.0,5.875,5.75,5.625,5.5,5.375,5.25,5.125,5.0,4.875,4.75,4.625,4.5,4.375,4.25,4.125,4.0,3.875,3.75,3.625,3.5,3.375,3.25,3.125,3.0,2.875,2.75,2.625,2.5],"type":"scatter"},{"hovertemplate":"Natural rate of unemployment\u003cextra\u003e\u003c\u002fextra\u003e","line":{"color":"#548235","dash":"dash","width":3},"mode":"lines","name":"Long-run Phillips curve (natural rate = 5%)","x":[5,5],"y":[0,7],"type":"scatter"},{"hovertemplate":"u=5%, inflation=2%\u003cextra\u003e\u003c\u002fextra\u003e","marker":{"color":"#1f4e79","size":13,"symbol":"circle"},"mode":"markers","name":"Point A","x":[5],"y":[2],"type":"scatter"},{"hovertemplate":"u=5%, inflation=5%\u003cextra\u003e\u003c\u002fextra\u003e","marker":{"color":"#c55a11","size":13,"symbol":"circle"},"mode":"markers","name":"Point B","x":[5],"y":[5],"type":"scatter"}],                        {"template":{"data":{"histogram2dcontour":[{"type":"histogram2dcontour","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"choropleth":[{"type":"choropleth","colorbar":{"outlinewidth":0,"ticks":""}}],"histogram2d":[{"type":"histogram2d","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"heatmap":[{"type":"heatmap","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"contourcarpet":[{"type":"contourcarpet","colorbar":{"outlinewidth":0,"ticks":""}}],"contour":[{"type":"contour","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"surface":[{"type":"surface","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"mesh3d":[{"type":"mesh3d","colorbar":{"outlinewidth":0,"ticks":""}}],"scatter":[{"fillpattern":{"fillmode":"overlay","size":10,"solidity":0.2},"type":"scatter"}],"parcoords":[{"type":"parcoords","line":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterpolargl":[{"type":"scatterpolargl","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"bar":[{"error_x":{"color":"#2a3f5f"},"error_y":{"color":"#2a3f5f"},"marker":{"line":{"color":"#E5ECF6","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"bar"}],"scattergeo":[{"type":"scattergeo","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterpolar":[{"type":"scatterpolar","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"histogram":[{"marker":{"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"histogram"}],"scattergl":[{"type":"scattergl","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatter3d":[{"type":"scatter3d","line":{"colorbar":{"outlinewidth":0,"ticks":""}},"marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattermap":[{"type":"scattermap","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattermapbox":[{"type":"scattermapbox","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterternary":[{"type":"scatterternary","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattercarpet":[{"type":"scattercarpet","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"carpet":[{"aaxis":{"endlinecolor":"#2a3f5f","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"#2a3f5f"},"baxis":{"endlinecolor":"#2a3f5f","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"#2a3f5f"},"type":"carpet"}],"table":[{"cells":{"fill":{"color":"#EBF0F8"},"line":{"color":"white"}},"header":{"fill":{"color":"#C8D4E3"},"line":{"color":"white"}},"type":"table"}],"barpolar":[{"marker":{"line":{"color":"#E5ECF6","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"barpolar"}],"pie":[{"automargin":true,"type":"pie"}]},"layout":{"autotypenumbers":"strict","colorway":["#636efa","#EF553B","#00cc96","#ab63fa","#FFA15A","#19d3f3","#FF6692","#B6E880","#FF97FF","#FECB52"],"font":{"color":"#2a3f5f"},"hovermode":"closest","hoverlabel":{"align":"left"},"paper_bgcolor":"white","plot_bgcolor":"#E5ECF6","polar":{"bgcolor":"#E5ECF6","angularaxis":{"gridcolor":"white","linecolor":"white","ticks":""},"radialaxis":{"gridcolor":"white","linecolor":"white","ticks":""}},"ternary":{"bgcolor":"#E5ECF6","aaxis":{"gridcolor":"white","linecolor":"white","ticks":""},"baxis":{"gridcolor":"white","linecolor":"white","ticks":""},"caxis":{"gridcolor":"white","linecolor":"white","ticks":""}},"coloraxis":{"colorbar":{"outlinewidth":0,"ticks":""}},"colorscale":{"sequential":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"sequentialminus":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"diverging":[[0,"#8e0152"],[0.1,"#c51b7d"],[0.2,"#de77ae"],[0.3,"#f1b6da"],[0.4,"#fde0ef"],[0.5,"#f7f7f7"],[0.6,"#e6f5d0"],[0.7,"#b8e186"],[0.8,"#7fbc41"],[0.9,"#4d9221"],[1,"#276419"]]},"xaxis":{"gridcolor":"white","linecolor":"white","ticks":"","title":{"standoff":15},"zerolinecolor":"white","automargin":true,"zerolinewidth":2},"yaxis":{"gridcolor":"white","linecolor":"white","ticks":"","title":{"standoff":15},"zerolinecolor":"white","automargin":true,"zerolinewidth":2},"scene":{"xaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2},"yaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2},"zaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2}},"shapedefaults":{"line":{"color":"#2a3f5f"}},"annotationdefaults":{"arrowcolor":"#2a3f5f","arrowhead":0,"arrowwidth":1},"geo":{"bgcolor":"white","landcolor":"#E5ECF6","subunitcolor":"white","showland":true,"showlakes":true,"lakecolor":"white"},"title":{"x":0.05},"mapbox":{"style":"light"},"margin":{"b":0,"l":0,"r":0,"t":30}}},"legend":{"font":{"size":9},"x":0.02,"y":1.3,"orientation":"h"},"xaxis":{"title":{"text":"Unemployment rate (percent)"},"showgrid":true,"gridwidth":1,"gridcolor":"lightgray"},"yaxis":{"title":{"text":"Inflation rate (percent)"},"showgrid":true,"gridwidth":1,"gridcolor":"lightgray"},"width":780,"height":460,"plot_bgcolor":"white"},                        {"responsive": true}                    ).then(function(){
                             
-var gd = document.getElementById('6363b985-b192-41b3-94df-1f677ecdb9f9');
+var gd = document.getElementById('8359091b-236c-48cd-82ba-b0585926dedc');
 var x = new MutationObserver(function (mutations, observer) {{
         var display = window.getComputedStyle(gd).display;
         if (!display || display === 'none') {{
@@ -511,32 +533,39 @@ if (outputEl) {{
 <h2>Real Data: Unemployment and Inflation Expectations</h2>
 <div class="columns">
 <div class="column" style="width:70%;">
-<!-- FRED EMBED PLACEHOLDER: series UNRATE, Unemployment Rate, percent, monthly -->
+<iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=213VK&amp;width=670&amp;height=475" scrolling="no" frameborder="0" style="overflow:hidden; width:670px; height:525px;" allowtransparency="true" loading="lazy">
+</iframe>
 </div><div class="column" style="width:30%;">
 <div class="r-stack">
-<div class="fragment current-visible">
+<div class="fragment fade-out" data-fragment-index="2">
+<div class="fragment" data-fragment-index="0">
 <ol type="1">
 <li>Look for a period when this rate fell sharply. Based on this chapter, would you expect inflation to have been rising or falling around the same time?</li>
 </ol>
 </div>
-<div class="fragment current-visible">
-<p><em>Answer:</em> rising, a falling unemployment rate moving along the short-run Phillips curve typically comes with rising inflation, the demand-pull side of AD/AS relabeled.</p>
+<div class="fragment answer" data-fragment-index="1">
+<p>Rising, a falling unemployment rate moving along the short-run Phillips curve typically comes with rising inflation, the demand-pull side of AD/AS relabeled.</p>
 </div>
-<div class="fragment current-visible">
+</div>
+<div class="fragment fade-out" data-fragment-index="4">
+<div class="fragment" data-fragment-index="2">
 <ol start="2" type="1">
 <li>Does this series ever settle at a single constant value for long? What does that suggest about the “natural rate” as a fixed number?</li>
 </ol>
 </div>
-<div class="fragment current-visible">
-<p><em>Answer:</em> no, it moves constantly; the natural rate is a useful long-run anchor for the model, not a literal number the economy sits at every month.</p>
+<div class="fragment answer" data-fragment-index="3">
+<p>No, it moves constantly; the natural rate is a useful long-run anchor for the model, not a literal number the economy sits at every month.</p>
 </div>
-<div class="fragment current-visible">
+</div>
+<div>
+<div class="fragment" data-fragment-index="4">
 <ol start="3" type="1">
 <li>Why can’t this graph alone tell you whether unemployment is currently above, below, or at the natural rate?</li>
 </ol>
 </div>
-<div class="fragment current-visible">
-<p><em>Answer:</em> the natural rate itself is not directly observed. It has to be estimated separately, from frictional and structural unemployment (Chapter 9), the actual unemployment rate alone doesn’t reveal it.</p>
+<div class="fragment answer" data-fragment-index="5">
+<p>The natural rate itself is not directly observed. It has to be estimated separately, from frictional and structural unemployment (Chapter 9), the actual unemployment rate alone doesn’t reveal it.</p>
+</div>
 </div>
 </div>
 </div></div>
@@ -544,33 +573,43 @@ if (outputEl) {{
 <section id="real-data-prices-and-inflation-expectations" class="slide level2">
 <h2>Real Data: Prices and Inflation Expectations</h2>
 <div class="columns">
-<div class="column" style="width:70%;">
-<!-- FRED EMBED PLACEHOLDER: series CPIAUCSL, Consumer Price Index for All Urban Consumers, index, monthly -->
-</div><div class="column" style="width:30%;">
+<div class="column" style="width:75%;">
+<div class="embed-container">
+<iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=21wLm&amp;width=670&amp;height=475" scrolling="no" frameborder="0" style="overflow:hidden;" allowtransparency="true" loading="lazy">
+</iframe>
+</div>
+<script src="https://fred.stlouisfed.org/assets/stlrch-fred/fred-graph-react/embed.min.js" type="text/javascript"></script>
+</div><div class="column" style="width:25%;">
 <div class="r-stack">
-<div class="fragment current-visible">
+<div class="fragment fade-out" data-fragment-index="2">
+<div class="fragment" data-fragment-index="0">
 <ol type="1">
 <li>This series is an index level, not a growth rate. How would you calculate the inflation rate from it?</li>
 </ol>
 </div>
-<div class="fragment current-visible">
-<p><em>Answer:</em> the percent change in the index from one period to a year earlier, that percent change is the inflation rate plotted on a Phillips curve’s vertical axis.</p>
+<div class="fragment answer" data-fragment-index="1">
+<p>The percent change in the index from one period to a year earlier, that percent change is the inflation rate plotted on a Phillips curve’s vertical axis.</p>
 </div>
-<div class="fragment current-visible">
+</div>
+<div class="fragment fade-out" data-fragment-index="4">
+<div class="fragment" data-fragment-index="2">
 <ol start="2" type="1">
 <li>Series <strong>MICH</strong> (University of Michigan: Inflation Expectation) tracks what households <em>expect</em> inflation to be. Why does this chapter care about that series specifically, rather than just actual inflation?</li>
 </ol>
 </div>
-<div class="fragment current-visible">
-<p><em>Answer:</em> because it is the gap between actual and expected inflation that drives the short-run Phillips curve’s position; once MICH catches up to actual inflation, the short-run tradeoff disappears.</p>
+<div class="fragment answer" data-fragment-index="3">
+<p>Because it is the gap between actual and expected inflation that drives the short-run Phillips curve’s position; once MICH catches up to actual inflation, the short-run tradeoff disappears.</p>
 </div>
-<div class="fragment current-visible">
+</div>
+<div>
+<div class="fragment" data-fragment-index="4">
 <ol start="3" type="1">
 <li>If MICH rose sharply for several months in a row, what would this chapter predict happens to the short-run Phillips curve?</li>
 </ol>
 </div>
-<div class="fragment current-visible">
-<p><em>Answer:</em> it shifts up, the same unemployment rate now comes with higher inflation, exactly the point A to point B shift on the two-curve chart earlier in this section.</p>
+<div class="fragment answer" data-fragment-index="5">
+<p>It shifts up, the same unemployment rate now comes with higher inflation, exactly the point A to point B shift on the two-curve chart earlier in this section.</p>
+</div>
 </div>
 </div>
 </div></div>
@@ -594,7 +633,38 @@ if (outputEl) {{
 </section>
 <section id="the-whole-policy-story-one-diagram" class="slide level2">
 <h2>The Whole Policy Story, One Diagram</h2>
-<div style="font-size: 1.15em;">
+<div class="columns">
+<div class="column" style="width:55%;">
+<div class="cell" data-reveal="true" data-fig-width="7" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class=""><p></p>
+<div>
+<pre class="mermaid mermaid-js">flowchart TD
+    A["AD/AS equilibrium moves&lt;br&gt;away from potential GDP&lt;br&gt;(Ch. 12)"]
+    B["Nobody acts"]
+    C["Policy acts"]
+    D["Wages adjust&lt;br&gt;(Ch. 17, this chapter)"]
+    E["Fiscal policy, G and T&lt;br&gt;(Ch. 13)"]
+    F["Monetary policy,&lt;br&gt;interest rates&lt;br&gt;(Ch. 15)"]
+    G["Economy returns to&lt;br&gt;potential GDP"]
+
+    A --&gt; B
+    A --&gt; C
+    B --&gt; D
+    C --&gt; E
+    C --&gt; F
+    D --&gt; G
+    E --&gt; G
+    F --&gt; G
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+</div><div class="column" style="width:45%;">
+<div style="font-size: 0.85em;">
 <ul>
 <li><strong>Chapter 12</strong>: built AD/AS, defined potential GDP and the inflationary/recessionary gap.</li>
 <li><strong>Chapter 13</strong>: fiscal policy, G and T, shifts AD directly to close a gap faster, subject to recognition, administrative, and operational lags.</li>
@@ -604,14 +674,23 @@ if (outputEl) {{
 </ul>
 <p><em>Every policy chapter in this course is really answering the same question: how fast, and at what cost, should we get back to potential GDP?</em></p>
 </div>
+</div></div>
 </section>
 <section id="discussion-choosing-to-wait-or-choosing-to-act" class="slide level2">
 <h2>Discussion: Choosing to Wait or Choosing to Act</h2>
 <div style="font-size: 1.2em;">
 <ol type="1">
 <li>Suppose the economy is in a mild recessionary gap. What would push a policymaker toward waiting for self-correction rather than using fiscal or monetary policy?</li>
+</ol>
+<div class="fragment answer">
+<p>If the gap is small, self-correction may close it fairly quickly on its own, and active policy carries its own risks: fiscal and monetary policy both act with a lag, and a poorly timed intervention can overshoot, pushing the economy into an inflationary gap instead.</p>
+</div>
+<ol start="2" type="1">
 <li>What would push a policymaker toward acting quickly instead?</li>
 </ol>
+<div class="fragment answer">
+<p>If the gap is large, or the recessionary side of self-correction is expected to be especially slow (since nominal wages are sticky downward), the cost of waiting, prolonged high unemployment, may outweigh the risks of acting, favoring fiscal or monetary policy to speed up the return to potential GDP.</p>
+</div>
 <p><em>There is no universally correct answer, this tradeoff, between the pain of waiting and the risks of active policy (timing, credibility, unintended side effects), is exactly what makes macroeconomic policy debates genuinely difficult, not just a matter of picking the “correct” model.</em></p>
 </div>
 </section>
@@ -625,9 +704,6 @@ if (outputEl) {{
 <li>The short-run tradeoff disappears as <em>expected</em> inflation catches up to <em>actual</em> inflation, shifting the short-run Phillips curve until unemployment drifts back to the natural rate.</li>
 <li>Fiscal policy (Chapter 13) and monetary policy (Chapter 15) exist because self-correction, while real, can be slow and painful. Policy is a choice about <em>speed</em>, not a replacement for the underlying mechanism.</li>
 </ul>
-</div>
-<div style="font-size: 1.1em; padding-top: 0.3em;">
-<p><em>That closes out the core macro policy story of this course: how the economy reaches equilibrium, how it drifts away, and how it finds its way back, whether on its own or with help. From here, the course turns to an original capstone lecture connecting macroeconomics to the environment.</em></p>
 </div>
 
 </section></section>

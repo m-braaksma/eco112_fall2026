@@ -167,38 +167,32 @@ website:
                 text: Slides
               - href: lecture/ch14-links.qmd
                 text: Useful Links
-          #     # - href: lecture/ch14-practice.qmd
-          #     #   text: Practice Problems
+              - href: lecture/ch14-practice.qmd
+                text: Practice Problems
           - section: "Ch 15: Monetary Policy"
             contents:
               - href: lecture/ch15.qmd
                 text: Slides
               - href: lecture/ch15-links.qmd
                 text: Useful Links
-          #     # - href: lecture/ch15-practice.qmd
-          #     #   text: Practice Problems
-          # - section: "Ch 16: Financial Economics"
-          #   contents:
-          #     - href: lecture/ch16.qmd
-          #       text: Slides
-          #     - href: lecture/ch16-links.qmd
-          #       text: Useful Links
-          #     # - href: lecture/ch16-practice.qmd
-          #     #   text: Practice Problems
-          # - section: "Ch 17: Extending Aggregate Supply"
-          #   contents:
-          #     - href: lecture/ch17.qmd
-          #       text: Slides
-          #     - href: lecture/ch17-links.qmd
-          #       text: Useful Links
-          #     # - href: lecture/ch17-practice.qmd
-          #     #   text: Practice Problems
-          # - section: "Capstone: Macro and the Environment"
-          #   contents:
-          #     - href: lecture/capstone.qmd
-          #       text: Slides
-          #     - href: lecture/capstone-links.qmd
-          #       text: Useful Links
+              - href: lecture/ch15-practice.qmd
+                text: Practice Problems
+          - section: "Ch 16: Financial Economics"
+            contents:
+              - href: lecture/ch16.qmd
+                text: Slides
+              - href: lecture/ch16-links.qmd
+                text: Useful Links
+              # - href: lecture/ch16-practice.qmd
+              #   text: Practice Problems
+          - section: "Ch 17: Extending Aggregate Supply"
+            contents:
+              - href: lecture/ch17.qmd
+                text: Slides
+              - href: lecture/ch17-links.qmd
+                text: Useful Links
+              # - href: lecture/ch17-practice.qmd
+              #   text: Practice Problems
 
 format:
   html:

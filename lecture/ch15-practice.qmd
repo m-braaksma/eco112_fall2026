@@ -1,6 +1,20 @@
 ---
 title: "Chapter 15: Monetary Policy, GDP, and the Price Level"
 subtitle: "Practice Problems"
+format:
+  html: default
+  pdf:
+    documentclass: article
+    pdf-engine: xelatex
+    mainfont: "Avenir Next"
+    fontsize: 11pt
+    geometry: margin=0.75in
+    linestretch: 1.1
+    header-includes: |
+      \usepackage{etoolbox}
+      \apptocmd{\maketitle}{\vspace*{-1.1in}}{}{}
+filters:
+  - practice-filter.lua
 ---
 
 ## Warm-Up: Quick Concept and Calculation Checks
@@ -18,8 +32,7 @@ f. True or False: monetary policy is equally effective at fighting inflation and
    economy out of a severe recession.
 g. Why does the Fed target roughly 2 percent inflation rather than 0 percent?
 
-<details>
-<summary>Show Answer</summary>
+::: {.solution-only}
 
 a. *Expansionary.* Interest rates *fall*.
 b. The *Federal Open Market Committee (FOMC)*.
@@ -38,7 +51,7 @@ g. A little inflation lets *real* wages adjust downward even when nominal wages 
    rarely get cut outright, this helps labor markets adjust more smoothly than a 0 percent target
    would.
 
-</details>
+:::
 
 ## Problem 1: Movement Along vs. a Shift in Investment Demand
 
@@ -51,8 +64,7 @@ b. The Fed chair gives a speech strongly signaling that rate cuts are likely in 
 c. A new technology lowers the cost of building factories across the economy.
 d. Long-term interest rates fall because the Fed begins a new round of quantitative easing.
 
-<details>
-<summary>Show Answer</summary>
+::: {.solution-only}
 
 a. *Movement along* the curve. An actual change in the interest rate moves firms along their
    existing investment demand curve to a new quantity of investment.
@@ -65,7 +77,7 @@ d. *Movement along* the curve. Even though QE is an unusual tool, it works by ac
    interest rate (here, a longer-term rate), so it still produces a movement along the existing
    investment demand curve, not a shift of it.
 
-</details>
+:::
 
 ## Problem 2: Tracing the Monetary Policy Transmission Chain
 
@@ -80,8 +92,7 @@ c. Using the multiplier, by how much does this initial $30 billion increase in i
 d. In the AD-AS model, what happens to the equilibrium price level and equilibrium real GDP as a
    result of this AD shift, assuming the economy is not already at potential GDP?
 
-<details>
-<summary>Show Answer</summary>
+::: {.solution-only}
 
 ```{python}
 #| echo: false
@@ -112,7 +123,7 @@ d. Since AD shifts right along the upward-sloping SRAS curve (Chapter 12), the e
    level rises* and equilibrium *real GDP rises*, this is exactly the chain: Fed action to
    Chapter 10's investment demand to Chapter 10/11's multiplier to Chapter 12's AD-AS equilibrium.
 
-</details>
+:::
 
 ## Problem 3: Cyclical Asymmetry and the Liquidity Trap
 
@@ -128,8 +139,7 @@ d. Explain in one or two sentences why lower interest rates might fail to stimul
    lending during a severe downturn, even though the same tool works well to cool an overheating
    economy.
 
-<details>
-<summary>Show Answer</summary>
+::: {.solution-only}
 
 a. *Reliably.* This illustrates the "slowing an expansion" side of cyclical asymmetry, where
    monetary policy tends to work well.
@@ -141,4 +151,4 @@ d. Lower rates only stimulate borrowing and lending if businesses are confident 
    make both sides unwilling to act even at very low rates, breaking the normal chain from lower
    rates to more investment spending.
 
-</details>
+:::
