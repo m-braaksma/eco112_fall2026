@@ -1,0 +1,85 @@
+---
+title: "Exam 2 Study Guide"
+subtitle: "Chapters 10, 11, 12, 13, 14, 15, 16, 17"
+---
+
+## Exam Format
+
+- **120 minutes**, closed-book.
+- You may bring **one side of one handwritten 8.5x11 note sheet**. No photocopies, no printouts, no typed sheets, handwritten only.
+- **Multiple choice** questions, plus a set of **multi-part problems** that build from easier to harder within each problem. Show your work on problems for partial credit.
+- Bring a pencil and calculator. **No phones.**
+
+This page is a checklist of topics, organized by chapter, not a list of exam questions. Use it to find your weak spots before you review your notes, slides, quizzes, and Connect homework.
+
+## Chapter 10: Basic Macroeconomic Relationships
+
+- The **consumption function**: how consumption relates to disposable income, and the roles of **MPC** and **MPS** (and why MPC + MPS = 1).
+- The **average propensities to consume and save (APC, APS)** versus the marginal propensities, and how to compute each from data.
+- What shifts the consumption schedule (wealth, expectations, debt, taxes) versus what just causes movement along it (income).
+- The **multiplier effect**: why an initial change in spending leads to a larger total change in income, and how to compute the simple spending multiplier, $1/(1-\text{MPC})$.
+- The **investment demand curve** and what determines it (expected returns, the interest rate, costs, expectations, technology).
+
+## Chapter 11: The Aggregate Expenditure Model
+
+- The components of aggregate expenditure and what equilibrium GDP means in this model (where AE = GDP).
+- The **expenditure-output approach**: reading an AE/GDP graph, the 45-degree line, and finding equilibrium GDP.
+- **Unplanned inventory changes**: what happens above vs. below equilibrium GDP, and why firms adjust production in response.
+- Recognizing the **recessionary gap** and **inflationary gap** in this model, and how to measure the gap between equilibrium GDP and full-employment GDP.
+
+## Chapter 12: Aggregate Demand and Aggregate Supply
+
+- The **aggregate demand (AD) curve**: why it slopes downward (real-balances/wealth effect, interest-rate effect, foreign purchases effect), and what shifts it versus causes movement along it.
+- The **short-run aggregate supply (SRAS) curve** and why it slopes upward, versus the **long-run aggregate supply (LRAS) curve**, which is vertical at potential GDP.
+- What shifts SRAS (input prices, productivity, legal/institutional changes) versus what shifts LRAS (changes in potential GDP itself).
+- Reading the **AD/AS model**: finding equilibrium price level and real GDP, and identifying recessionary gaps, inflationary gaps, and full-employment equilibrium.
+- **Demand-pull** inflation versus **cost-push** inflation, and how each shows up as a shift in the AD/AS diagram.
+- How the model explains a **demand-side** versus a **supply-side** shock.
+
+## Chapter 13: Fiscal Policy
+
+- **Expansionary** versus **contractionary** fiscal policy, and when each is appropriate.
+- The **spending multiplier** versus the **tax multiplier**, why they differ in size, and how to use each to find the required change in G or T to close a given output gap.
+- **Built-in (automatic) stabilizers**: how progressive taxes and transfer payments smooth the business cycle without new legislation.
+- Government budget outcomes: **budget deficit, surplus, and the public debt**, and how they relate to fiscal policy.
+- Problems and criticisms of fiscal policy: timing/recognition/administrative/operational lags, political considerations, crowding-out effect.
+
+## Chapter 14: Money and Banking
+
+- The **functions of money** (medium of exchange, unit of account, store of value) and what makes something qualify as money.
+- The **M1 and M2 money supply** definitions, and what's included in each.
+- How banks create money through the **fractional reserve banking system**, and the **monetary multiplier**, $1/\text{reserve ratio}$.
+- The balance sheet of a single bank or the banking system, and how required reserves, excess reserves, and loans relate.
+- The role of the Federal Reserve: its structure and basic functions.
+
+## Chapter 15: Monetary Policy
+
+- The **tools of monetary policy**: open market operations, the reserve ratio, and the discount rate, and how each affects the money supply.
+- The **money market**: money demand and money supply, and how they determine the equilibrium interest rate.
+- The **interest-rate transmission mechanism**: how a change in the money supply moves interest rates, then investment spending, then AD, then real GDP and the price level.
+- **Expansionary** versus **contractionary** monetary policy, and when the Fed would use each.
+- The **zero lower bound problem** and why quantitative easing was used as a response.
+- Strengths and weaknesses (including lags) of monetary policy, especially compared to fiscal policy.
+
+## Chapter 16: Financial Economics
+
+- **Economic investment** versus **financial investment**: how to tell them apart.
+- **Future value** and **present value**, including how to calculate each with a given interest rate and time horizon.
+- Comparing payment streams of different timing/size using present value.
+- Stocks and **rate of return** (dividend yield), and the difference between expected return and risk.
+- **Diversifiable (unsystematic)** versus **nondiversifiable (systematic) risk**, and why diversification reduces one but not the other.
+- Bonds: what determines a bond's interest rate, including the role of **default risk**, and how bond prices move opposite to interest rates.
+- Mutual funds and index funds as tools for diversification.
+
+## Chapter 17: Extending Aggregate Supply
+
+- How the **short run versus the long run** are distinguished in the AS model (sticky wages/input prices vs. fully flexible).
+- The **self-correction process**: how an inflationary gap and a recessionary gap each close on their own over time as nominal wages adjust, and why the recessionary case tends to take longer (downward wage stickiness).
+- The **short-run Phillips curve**: the tradeoff between inflation and unemployment it describes, and how to read/use a given equation.
+- The **long-run Phillips curve**: why it's vertical at the natural rate of unemployment, and what that implies about a long-run inflation/unemployment tradeoff.
+- How a sustained change in expected inflation shifts the short-run Phillips curve, and what that means for unemployment in the long run.
+- Putting it together: how self-correction, fiscal policy, and monetary policy are three different routes back to potential GDP after a gap opens.
+
+## How to Use This List
+
+For each bullet above, you should be able to: (1) define the term in your own words, (2) explain *why* it matters or how it connects to the bigger picture, and (3) work through a numerical example if the topic involves a formula or calculation. If any bullet feels unfamiliar, go back to that chapter's slides, your Connect homework, and the relevant quiz before the exam.

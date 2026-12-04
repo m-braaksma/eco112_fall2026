@@ -193,6 +193,10 @@ website:
                 text: Useful Links
               # - href: lecture/ch17-practice.qmd
               #   text: Practice Problems
+          - section: "Exam 2"
+            contents:
+              - href: exam/exam2-study-guide.qmd
+                text: Study Guide
 
 format:
   html:
