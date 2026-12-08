@@ -814,6 +814,42 @@
     ]
   },
   {
+    "objectID": "lecture/ch08-links.html",
+    "href": "lecture/ch08-links.html",
+    "title": "Chapter 8: Economic Growth",
+    "section": "",
+    "text": "FRED: Real Gross Domestic Product Per Capita, the long-run per-capita growth trend\nFRED: Nonfarm Business Sector Labor Productivity, output per hour worked",
+    "crumbs": [
+      "Topics",
+      "Ch 8: Economic Growth",
+      "Useful Links"
+    ]
+  },
+  {
+    "objectID": "lecture/ch08-links.html#real-data",
+    "href": "lecture/ch08-links.html#real-data",
+    "title": "Chapter 8: Economic Growth",
+    "section": "",
+    "text": "FRED: Real Gross Domestic Product Per Capita, the long-run per-capita growth trend\nFRED: Nonfarm Business Sector Labor Productivity, output per hour worked",
+    "crumbs": [
+      "Topics",
+      "Ch 8: Economic Growth",
+      "Useful Links"
+    ]
+  },
+  {
+    "objectID": "lecture/ch08-links.html#instructional-videos",
+    "href": "lecture/ch08-links.html#instructional-videos",
+    "title": "Chapter 8: Economic Growth",
+    "section": "Instructional Videos",
+    "text": "Instructional Videos",
+    "crumbs": [
+      "Topics",
+      "Ch 8: Economic Growth",
+      "Useful Links"
+    ]
+  },
+  {
     "objectID": "lecture/ch17-links.html",
     "href": "lecture/ch17-links.html",
     "title": "Chapter 17: Extending the Analysis of Aggregate Supply",
@@ -908,6 +944,55 @@
       "Ch 8: Economic Growth",
       "Slides"
     ]
+  },
+  {
+    "objectID": "lecture/ch16-17-combined-practice.html",
+    "href": "lecture/ch16-17-combined-practice.html",
+    "title": "Chapters 16-17: Financial Economics and Extending Aggregate Supply",
+    "section": "",
+    "text": "You are promised $1,210 exactly one year from now. If the interest rate is 10 percent, what is the present value of that payment today?\nYou are instead promised $1,210 exactly two years from now, still at a 10 percent interest rate. What is its present value today?\nWhy is your answer to (b) smaller than your answer to (a), even though both promise the exact same future dollar amount?\n\n\nShow Answer\n\n\n\n                            \n                                            \n\n\n\n\\(X_0 = X_t/(1+i)^t = 1{,}210/(1.10)^1 = \\$1{,}100\\).\n\\(X_0 = 1{,}210/(1.10)^2 = 1{,}210/1.21 = \\$1{,}000\\).\nWaiting longer for the same future payment means giving up more potential interest earnings along the way, so a payment further in the future is worth less today than the same payment arriving sooner.\n\n\n\n\n\nThe interest rate is 8 percent. Compare two hypothetical assets:\n\nAsset A pays a single lump sum of $1,080, exactly one year from now.\nAsset B pays $540 one year from now, and $583.20 two years from now.\n\n\nCompute the present value of Asset A.\nCompute the present value of each of Asset B’s two payments, and their sum.\nShould Asset A and Asset B trade at the same price today? Why or why not?\n\n\nShow Answer\n\n\n\\(PV_A = 1{,}080/1.08 = \\$1{,}000\\).\nFirst payment: \\(540/1.08 = \\$500\\). Second payment: \\(583.20/(1.08)^2 = 583.20/1.1664 = \\$500\\). Sum: \\(500 + 500 = \\$1{,}000\\).\nYes. Both assets have the exact same present value, $1,000, even though they pay out different amounts on different schedules. Since investors care about present value, not the raw sum of future dollars, the two assets should be priced identically today.\n\n\n\n\n\n\nA share of stock in Meridian Corp costs $60 and pays an annual dividend of $3. What is its (dividend-only) rate of return?\nA similar company, Alderbrook Inc., pays the same $3 dividend but its stock costs only $50. What is Alderbrook’s rate of return? If both stocks are otherwise equally risky, what would you expect investors to do, and what effect would that have on Alderbrook’s stock price?\nRank the following bonds from lowest to highest expected interest rate, and briefly explain your reasoning: (i) a 2-year U.S. government bond, (ii) a 10-year U.S. government bond, (iii) a 10-year corporate bond from a financially shaky company.\n\n\nShow Answer\n\n\nRate of return \\(= 3/60 = 5\\) percent.\nRate of return \\(= 3/50 = 6\\) percent. Since Alderbrook offers a higher return for similar risk, investors would sell Meridian stock to buy Alderbrook stock. That buying pressure would push Alderbrook’s price up (and Meridian’s price down), narrowing the gap in returns between the two, similar assets tend toward similar returns.\nLowest to highest: (i) the 2-year U.S. government bond (lowest risk, shortest wait), then (ii) the 10-year U.S. government bond (same low default risk, but investors demand more for tying up money longer), then (iii) the 10-year corporate bond from a shaky company (highest, both long maturity and meaningful default risk)."
+  },
+  {
+    "objectID": "lecture/ch16-17-combined-practice.html#problem-1-present-value",
+    "href": "lecture/ch16-17-combined-practice.html#problem-1-present-value",
+    "title": "Chapters 16-17: Financial Economics and Extending Aggregate Supply",
+    "section": "",
+    "text": "You are promised $1,210 exactly one year from now. If the interest rate is 10 percent, what is the present value of that payment today?\nYou are instead promised $1,210 exactly two years from now, still at a 10 percent interest rate. What is its present value today?\nWhy is your answer to (b) smaller than your answer to (a), even though both promise the exact same future dollar amount?\n\n\nShow Answer\n\n\n\n                            \n                                            \n\n\n\n\\(X_0 = X_t/(1+i)^t = 1{,}210/(1.10)^1 = \\$1{,}100\\).\n\\(X_0 = 1{,}210/(1.10)^2 = 1{,}210/1.21 = \\$1{,}000\\).\nWaiting longer for the same future payment means giving up more potential interest earnings along the way, so a payment further in the future is worth less today than the same payment arriving sooner."
+  },
+  {
+    "objectID": "lecture/ch16-17-combined-practice.html#problem-2-comparing-two-payment-streams",
+    "href": "lecture/ch16-17-combined-practice.html#problem-2-comparing-two-payment-streams",
+    "title": "Chapters 16-17: Financial Economics and Extending Aggregate Supply",
+    "section": "",
+    "text": "The interest rate is 8 percent. Compare two hypothetical assets:\n\nAsset A pays a single lump sum of $1,080, exactly one year from now.\nAsset B pays $540 one year from now, and $583.20 two years from now.\n\n\nCompute the present value of Asset A.\nCompute the present value of each of Asset B’s two payments, and their sum.\nShould Asset A and Asset B trade at the same price today? Why or why not?\n\n\nShow Answer\n\n\n\\(PV_A = 1{,}080/1.08 = \\$1{,}000\\).\nFirst payment: \\(540/1.08 = \\$500\\). Second payment: \\(583.20/(1.08)^2 = 583.20/1.1664 = \\$500\\). Sum: \\(500 + 500 = \\$1{,}000\\).\nYes. Both assets have the exact same present value, $1,000, even though they pay out different amounts on different schedules. Since investors care about present value, not the raw sum of future dollars, the two assets should be priced identically today."
+  },
+  {
+    "objectID": "lecture/ch16-17-combined-practice.html#problem-3-stock-returns-and-bond-risk",
+    "href": "lecture/ch16-17-combined-practice.html#problem-3-stock-returns-and-bond-risk",
+    "title": "Chapters 16-17: Financial Economics and Extending Aggregate Supply",
+    "section": "",
+    "text": "A share of stock in Meridian Corp costs $60 and pays an annual dividend of $3. What is its (dividend-only) rate of return?\nA similar company, Alderbrook Inc., pays the same $3 dividend but its stock costs only $50. What is Alderbrook’s rate of return? If both stocks are otherwise equally risky, what would you expect investors to do, and what effect would that have on Alderbrook’s stock price?\nRank the following bonds from lowest to highest expected interest rate, and briefly explain your reasoning: (i) a 2-year U.S. government bond, (ii) a 10-year U.S. government bond, (iii) a 10-year corporate bond from a financially shaky company.\n\n\nShow Answer\n\n\nRate of return \\(= 3/60 = 5\\) percent.\nRate of return \\(= 3/50 = 6\\) percent. Since Alderbrook offers a higher return for similar risk, investors would sell Meridian stock to buy Alderbrook stock. That buying pressure would push Alderbrook’s price up (and Meridian’s price down), narrowing the gap in returns between the two, similar assets tend toward similar returns.\nLowest to highest: (i) the 2-year U.S. government bond (lowest risk, shortest wait), then (ii) the 10-year U.S. government bond (same low default risk, but investors demand more for tying up money longer), then (iii) the 10-year corporate bond from a shaky company (highest, both long maturity and meaningful default risk)."
+  },
+  {
+    "objectID": "lecture/ch16-17-combined-practice.html#problem-1-self-correction-after-an-inflationary-gap",
+    "href": "lecture/ch16-17-combined-practice.html#problem-1-self-correction-after-an-inflationary-gap",
+    "title": "Chapters 16-17: Financial Economics and Extending Aggregate Supply",
+    "section": "Problem 1: Self-Correction After an Inflationary Gap",
+    "text": "Problem 1: Self-Correction After an Inflationary Gap\nAn economy’s potential GDP is 400 (illustrative units). Aggregate demand is fixed, and at any price level \\(P\\) it equals \\(600 - 4(P-90)\\). The original short-run aggregate supply curve, at any price level \\(P\\), equals \\(400 + 4(P-90)\\).\n\nFind the short-run equilibrium price level and real GDP, where aggregate demand equals short-run aggregate supply.\nIs this equilibrium’s real GDP above, below, or equal to potential GDP? What is this gap called?\nOver time, self-correction shifts the supply curve: at any price level \\(P\\), short-run aggregate supply now equals \\(200 + 4(P-90)\\). Find the new equilibrium, where aggregate demand equals this new short-run aggregate supply.\nCompare the new equilibrium’s real GDP to potential GDP. What happened to the price level between the two equilibria?\n\n\nShow Answer\n\n\n\n                            \n                                            \n\n\n\nSetting aggregate demand equal to short-run aggregate supply: \\(600-4(P-90)=400+4(P-90) \\Rightarrow 200=8(P-90) \\Rightarrow P-90=25 \\Rightarrow P=115\\). Real GDP \\(= 400+4(25)=500\\).\nReal GDP (500) is above potential GDP (400). This is an inflationary gap.\nSetting aggregate demand equal to the new short-run aggregate supply: \\(600-4(P-90)=200+4(P-90) \\Rightarrow 400=8(P-90) \\Rightarrow P-90=50 \\Rightarrow P=140\\). Real GDP \\(=200+4(50)=400\\).\nThe new equilibrium’s real GDP (400) now exactly equals potential GDP, the economy has fully self-corrected. The price level rose, from 115 to 140, and settled permanently higher, exactly the pattern predicted: an inflationary gap closes through rising nominal wages, shrinking SRAS, and a higher long-run price level, not through any change in long-run output."
+  },
+  {
+    "objectID": "lecture/ch16-17-combined-practice.html#problem-2-reading-the-short-run-phillips-curve",
+    "href": "lecture/ch16-17-combined-practice.html#problem-2-reading-the-short-run-phillips-curve",
+    "title": "Chapters 16-17: Financial Economics and Extending Aggregate Supply",
+    "section": "Problem 2: Reading the Short-Run Phillips Curve",
+    "text": "Problem 2: Reading the Short-Run Phillips Curve\nA short-run Phillips curve is given by the relationship: inflation rate \\(= 10 - u\\), where \\(u\\) is the unemployment rate (in percent). The natural rate of unemployment in this economy is 5 percent.\n\nWhat is the inflation rate when unemployment is 4 percent?\nThe central bank announces an inflation target of 3 percent. According to this curve, what unemployment rate would correspond to that target?\nA favorable supply shock shifts the short-run curve down to inflation rate \\(= 7 - u\\). Compare the inflation rate at the natural rate of unemployment (5 percent) before and after this shift.\nExplain why this same short-run Phillips curve is really just another way of drawing the demand-pull side of the AD/AS model from Chapter 12.\n\n\nShow Answer\n\n\n\n                            \n                                            \n\n\n\nInflation \\(= 10 - 4 = 6\\) percent.\nSetting \\(3 = 10 - u\\) gives \\(u = 7\\) percent.\nBefore the shift, at \\(u=5\\): inflation \\(= 10 - 5 = 5\\) percent. After the shift, at the same \\(u=5\\): inflation \\(= 7 - 5 = 2\\) percent. The favorable supply shock shifts the entire curve down, so the same unemployment rate now comes with lower inflation, a better combination at every point along the curve, not just a movement along the original one.\nHigher AD (demand-pull inflation) both raises the price level and raises real GDP, which means more hiring and lower unemployment. The same underlying demand-pull story that raises the price level and real GDP together in the AD/AS model also raises inflation while lowering unemployment, just plotted on different axes.\n\n\n\n                            \n                                            \n\n\nThe black dot is the original equilibrium, the green dot is after AD rises. On the left, AD shifting right moves the economy up along SRAS: the price level rises and real GDP rises. On the right, that same event shows up as a move up and to the left along the Phillips curve: inflation rises and unemployment falls (since higher real GDP means more hiring). It’s the identical demand-pull event, just read off two different axes."
+  },
+  {
+    "objectID": "lecture/ch16-17-combined-practice.html#problem-3-when-expected-inflation-rises",
+    "href": "lecture/ch16-17-combined-practice.html#problem-3-when-expected-inflation-rises",
+    "title": "Chapters 16-17: Financial Economics and Extending Aggregate Supply",
+    "section": "Problem 3: When Expected Inflation Rises",
+    "text": "Problem 3: When Expected Inflation Rises\nA short-run Phillips curve is \\(\\pi = \\pi^e - (u - 5)\\), where \\(\\pi\\) is actual inflation, \\(u\\) is the unemployment rate (in percent), \\(\\pi^e\\) is expected inflation, and 5 percent is the natural rate of unemployment.\n\nIf expected inflation \\(\\pi^e = 3\\) percent, what is actual inflation when unemployment is exactly at the natural rate (5 percent)?\nStill with \\(\\pi^e = 3\\) percent, suppose the economy overheats and unemployment falls to 3 percent. What is actual inflation now?\nNow suppose expected inflation has risen to \\(\\pi^e = 6\\) percent (people have come to expect more inflation, based on recent experience), with unemployment still at 3 percent. What is actual inflation?\nCompare your answers to (b) and (c). What happened to the short-run Phillips curve itself as expected inflation rose? At the natural rate of unemployment, does actual inflation ever differ from expected inflation in this model?\n\n\nShow Answer\n\n\n\\(\\pi = 3 - (5-5) = 3 - 0 = 3\\) percent. At the natural rate, the \\((u-5)\\) term is zero, so actual inflation simply equals expected inflation.\n\\(\\pi = 3 - (3-5) = 3 + 2 = 5\\) percent. With unemployment below the natural rate, actual inflation runs above expected inflation, the short-run tradeoff at work.\n\\(\\pi = 6 - (3-5) = 6 + 2 = 8\\) percent.\nComparing (b) and (c), at the same unemployment rate (3 percent), actual inflation rose from 5 to 8 percent, exactly the 3 percentage point rise in expected inflation. The entire short-run Phillips curve shifted up by that amount. And at the natural rate of unemployment specifically, actual inflation always exactly equals expected inflation, whatever that happens to be, there is no stable, exploitable tradeoff there: unemployment cannot be held permanently below the natural rate just by tolerating ever-higher inflation, once expectations catch up, only inflation ends up permanently higher, not unemployment permanently lower."
   },
   {
     "objectID": "lecture/ch03-practice.html",
@@ -1054,39 +1139,123 @@
     ]
   },
   {
-    "objectID": "lecture/ch08-links.html",
-    "href": "lecture/ch08-links.html",
-    "title": "Chapter 8: Economic Growth",
+    "objectID": "lecture/ch16-practice.html",
+    "href": "lecture/ch16-practice.html",
+    "title": "Chapter 16: Financial Economics",
     "section": "",
-    "text": "FRED: Real Gross Domestic Product Per Capita, the long-run per-capita growth trend\nFRED: Nonfarm Business Sector Labor Productivity, output per hour worked",
+    "text": "A city issues bonds to pay for a new bridge. Is this an economic investment, a financial investment, or both?\nA retiree buys 100 shares of an existing company’s stock on the stock market. Is this an economic investment, a financial investment, or both?\nMoney available today is generally worth more than the same dollar amount available a year from now. Why?\nWhat is diversifiable (idiosyncratic) risk? Can it be reduced by holding many different stocks?\nWhat is nondiversifiable (systemic) risk? Can it be reduced by diversifying?\nWhy do corporate bonds typically pay a higher interest rate than government bonds of similar maturity?\n\n\nShow Answer\n\n\nEconomic investment. The bond issuance finances new capital, an addition to society’s capital stock (a new bridge).\nFinancial investment only. The retiree is exchanging money for an existing asset, ownership simply transfers from the seller to the retiree, no new capital is created.\nBecause money available today can be invested to earn interest, growing into a larger amount by the time that future date arrives.\nDiversifiable risk is risk specific to one company or asset (a product recall, a lawsuit, a bad quarter). Yes, it can be reduced or eliminated by holding many different assets, since bad luck at one company is unlikely to hit all your other holdings at the same time.\nNondiversifiable risk affects the whole market or economy (a recession, a broad market crash). No, holding more assets does not protect you from a risk that affects nearly everything at once.\nBecause corporate bonds carry more default risk than government bonds, investors demand a higher rate of return to compensate for the greater chance the corporation cannot repay.",
     "crumbs": [
       "Topics",
-      "Ch 8: Economic Growth",
-      "Useful Links"
+      "Ch 16: Financial Economics",
+      "Practice Problems"
     ]
   },
   {
-    "objectID": "lecture/ch08-links.html#real-data",
-    "href": "lecture/ch08-links.html#real-data",
-    "title": "Chapter 8: Economic Growth",
+    "objectID": "lecture/ch16-practice.html#warm-up-quick-concept-and-calculation-checks",
+    "href": "lecture/ch16-practice.html#warm-up-quick-concept-and-calculation-checks",
+    "title": "Chapter 16: Financial Economics",
     "section": "",
-    "text": "FRED: Real Gross Domestic Product Per Capita, the long-run per-capita growth trend\nFRED: Nonfarm Business Sector Labor Productivity, output per hour worked",
+    "text": "A city issues bonds to pay for a new bridge. Is this an economic investment, a financial investment, or both?\nA retiree buys 100 shares of an existing company’s stock on the stock market. Is this an economic investment, a financial investment, or both?\nMoney available today is generally worth more than the same dollar amount available a year from now. Why?\nWhat is diversifiable (idiosyncratic) risk? Can it be reduced by holding many different stocks?\nWhat is nondiversifiable (systemic) risk? Can it be reduced by diversifying?\nWhy do corporate bonds typically pay a higher interest rate than government bonds of similar maturity?\n\n\nShow Answer\n\n\nEconomic investment. The bond issuance finances new capital, an addition to society’s capital stock (a new bridge).\nFinancial investment only. The retiree is exchanging money for an existing asset, ownership simply transfers from the seller to the retiree, no new capital is created.\nBecause money available today can be invested to earn interest, growing into a larger amount by the time that future date arrives.\nDiversifiable risk is risk specific to one company or asset (a product recall, a lawsuit, a bad quarter). Yes, it can be reduced or eliminated by holding many different assets, since bad luck at one company is unlikely to hit all your other holdings at the same time.\nNondiversifiable risk affects the whole market or economy (a recession, a broad market crash). No, holding more assets does not protect you from a risk that affects nearly everything at once.\nBecause corporate bonds carry more default risk than government bonds, investors demand a higher rate of return to compensate for the greater chance the corporation cannot repay.",
     "crumbs": [
       "Topics",
-      "Ch 8: Economic Growth",
-      "Useful Links"
+      "Ch 16: Financial Economics",
+      "Practice Problems"
     ]
   },
   {
-    "objectID": "lecture/ch08-links.html#instructional-videos",
-    "href": "lecture/ch08-links.html#instructional-videos",
-    "title": "Chapter 8: Economic Growth",
-    "section": "Instructional Videos",
-    "text": "Instructional Videos",
+    "objectID": "lecture/ch16-practice.html#problem-1-present-value",
+    "href": "lecture/ch16-practice.html#problem-1-present-value",
+    "title": "Chapter 16: Financial Economics",
+    "section": "Problem 1: Present Value",
+    "text": "Problem 1: Present Value\n\nYou are promised $1,210 exactly one year from now. If the interest rate is 10 percent, what is the present value of that payment today?\nYou are instead promised $1,210 exactly two years from now, still at a 10 percent interest rate. What is its present value today?\nWhy is your answer to (b) smaller than your answer to (a), even though both promise the exact same future dollar amount?\n\n\nShow Answer\n\n\n\n                            \n                                            \n\n\n\n\\(X_0 = X_t/(1+i)^t = 1{,}210/(1.10)^1 = \\$1{,}100\\).\n\\(X_0 = 1{,}210/(1.10)^2 = 1{,}210/1.21 = \\$1{,}000\\).\nWaiting longer for the same future payment means giving up more potential interest earnings along the way, so a payment further in the future is worth less today than the same payment arriving sooner.",
     "crumbs": [
       "Topics",
-      "Ch 8: Economic Growth",
-      "Useful Links"
+      "Ch 16: Financial Economics",
+      "Practice Problems"
+    ]
+  },
+  {
+    "objectID": "lecture/ch16-practice.html#problem-2-comparing-two-payment-streams",
+    "href": "lecture/ch16-practice.html#problem-2-comparing-two-payment-streams",
+    "title": "Chapter 16: Financial Economics",
+    "section": "Problem 2: Comparing Two Payment Streams",
+    "text": "Problem 2: Comparing Two Payment Streams\nThe interest rate is 8 percent. Compare two hypothetical assets:\n\nAsset A pays a single lump sum of $1,080, exactly one year from now.\nAsset B pays $540 one year from now, and $583.20 two years from now.\n\n\nCompute the present value of Asset A.\nCompute the present value of each of Asset B’s two payments, and their sum.\nShould Asset A and Asset B trade at the same price today? Why or why not?\n\n\nShow Answer\n\n\n\\(PV_A = 1{,}080/1.08 = \\$1{,}000\\).\nFirst payment: \\(540/1.08 = \\$500\\). Second payment: \\(583.20/(1.08)^2 = 583.20/1.1664 = \\$500\\). Sum: \\(500 + 500 = \\$1{,}000\\).\nYes. Both assets have the exact same present value, $1,000, even though they pay out different amounts on different schedules. Since investors care about present value, not the raw sum of future dollars, the two assets should be priced identically today.",
+    "crumbs": [
+      "Topics",
+      "Ch 16: Financial Economics",
+      "Practice Problems"
+    ]
+  },
+  {
+    "objectID": "lecture/ch16-practice.html#problem-3-stock-returns-and-bond-risk",
+    "href": "lecture/ch16-practice.html#problem-3-stock-returns-and-bond-risk",
+    "title": "Chapter 16: Financial Economics",
+    "section": "Problem 3: Stock Returns and Bond Risk",
+    "text": "Problem 3: Stock Returns and Bond Risk\n\nA share of stock in Meridian Corp costs $60 and pays an annual dividend of $3. What is its (dividend-only) rate of return?\nA similar company, Alderbrook Inc., pays the same $3 dividend but its stock costs only $50. What is Alderbrook’s rate of return? If both stocks are otherwise equally risky, what would you expect investors to do, and what effect would that have on Alderbrook’s stock price?\nRank the following bonds from lowest to highest expected interest rate, and briefly explain your reasoning: (i) a 2-year U.S. government bond, (ii) a 10-year U.S. government bond, (iii) a 10-year corporate bond from a financially shaky company.\n\n\nShow Answer\n\n\nRate of return \\(= 3/60 = 5\\) percent.\nRate of return \\(= 3/50 = 6\\) percent. Since Alderbrook offers a higher return for similar risk, investors would sell Meridian stock to buy Alderbrook stock. That buying pressure would push Alderbrook’s price up (and Meridian’s price down), narrowing the gap in returns between the two, similar assets tend toward similar returns.\nLowest to highest: (i) the 2-year U.S. government bond (lowest risk, shortest wait), then (ii) the 10-year U.S. government bond (same low default risk, but investors demand more for tying up money longer), then (iii) the 10-year corporate bond from a shaky company (highest, both long maturity and meaningful default risk).",
+    "crumbs": [
+      "Topics",
+      "Ch 16: Financial Economics",
+      "Practice Problems"
+    ]
+  },
+  {
+    "objectID": "lecture/ch17-practice.html",
+    "href": "lecture/ch17-practice.html",
+    "title": "Chapter 17: Extending the Analysis of Aggregate Supply",
+    "section": "",
+    "text": "If real GDP is temporarily above potential GDP, what eventually happens to nominal wages, and which direction does SRAS shift as a result?\nIf real GDP is temporarily below potential GDP, what eventually happens to nominal wages (even though this happens slowly), and which direction does SRAS shift as a result?\nOn the short-run Phillips curve, is the relationship between unemployment and inflation positive or negative?\nIs the long-run Phillips curve upward sloping, downward sloping, or vertical? At what unemployment rate does it sit?\nIf unemployment is temporarily below the natural rate and inflation is rising, is this a short-run or a long-run Phillips curve situation?\nWhy does the short-run unemployment-inflation tradeoff eventually disappear as expected inflation catches up to actual inflation?\n\n\nShow Answer\n\n\nNominal wages eventually rise (firms compete for workers in a tight labor market), which shifts SRAS left.\nNominal wages eventually fall, though slowly since wages are sticky downward, which shifts SRAS right.\nNegative (inverse): lower unemployment tends to come with higher inflation, and vice versa.\nVertical, at the natural rate of unemployment.\nShort-run. The long run is defined by the economy having fully adjusted back to the natural rate of unemployment, regardless of the inflation rate.\nOnce expected inflation rises to match actual inflation, the short-run Phillips curve itself shifts, and the temporary tradeoff vanishes, unemployment drifts back toward the natural rate even if inflation remains elevated.",
+    "crumbs": [
+      "Topics",
+      "Ch 17: Extending Aggregate Supply",
+      "Practice Problems"
+    ]
+  },
+  {
+    "objectID": "lecture/ch17-practice.html#warm-up-quick-concept-and-calculation-checks",
+    "href": "lecture/ch17-practice.html#warm-up-quick-concept-and-calculation-checks",
+    "title": "Chapter 17: Extending the Analysis of Aggregate Supply",
+    "section": "",
+    "text": "If real GDP is temporarily above potential GDP, what eventually happens to nominal wages, and which direction does SRAS shift as a result?\nIf real GDP is temporarily below potential GDP, what eventually happens to nominal wages (even though this happens slowly), and which direction does SRAS shift as a result?\nOn the short-run Phillips curve, is the relationship between unemployment and inflation positive or negative?\nIs the long-run Phillips curve upward sloping, downward sloping, or vertical? At what unemployment rate does it sit?\nIf unemployment is temporarily below the natural rate and inflation is rising, is this a short-run or a long-run Phillips curve situation?\nWhy does the short-run unemployment-inflation tradeoff eventually disappear as expected inflation catches up to actual inflation?\n\n\nShow Answer\n\n\nNominal wages eventually rise (firms compete for workers in a tight labor market), which shifts SRAS left.\nNominal wages eventually fall, though slowly since wages are sticky downward, which shifts SRAS right.\nNegative (inverse): lower unemployment tends to come with higher inflation, and vice versa.\nVertical, at the natural rate of unemployment.\nShort-run. The long run is defined by the economy having fully adjusted back to the natural rate of unemployment, regardless of the inflation rate.\nOnce expected inflation rises to match actual inflation, the short-run Phillips curve itself shifts, and the temporary tradeoff vanishes, unemployment drifts back toward the natural rate even if inflation remains elevated.",
+    "crumbs": [
+      "Topics",
+      "Ch 17: Extending Aggregate Supply",
+      "Practice Problems"
+    ]
+  },
+  {
+    "objectID": "lecture/ch17-practice.html#problem-1-self-correction-after-an-inflationary-gap",
+    "href": "lecture/ch17-practice.html#problem-1-self-correction-after-an-inflationary-gap",
+    "title": "Chapter 17: Extending the Analysis of Aggregate Supply",
+    "section": "Problem 1: Self-Correction After an Inflationary Gap",
+    "text": "Problem 1: Self-Correction After an Inflationary Gap\nAn economy’s potential GDP is 400 (illustrative units). Aggregate demand is fixed, and at any price level \\(P\\) it equals \\(600 - 4(P-90)\\). The original short-run aggregate supply curve, at any price level \\(P\\), equals \\(400 + 4(P-90)\\).\n\nFind the short-run equilibrium price level and real GDP, where aggregate demand equals short-run aggregate supply.\nIs this equilibrium’s real GDP above, below, or equal to potential GDP? What is this gap called?\nOver time, self-correction shifts the supply curve: at any price level \\(P\\), short-run aggregate supply now equals \\(200 + 4(P-90)\\). Find the new equilibrium, where aggregate demand equals this new short-run aggregate supply.\nCompare the new equilibrium’s real GDP to potential GDP. What happened to the price level between the two equilibria?\n\n\nShow Answer\n\n\n\n                            \n                                            \n\n\n\nSetting aggregate demand equal to short-run aggregate supply: \\(600-4(P-90)=400+4(P-90) \\Rightarrow 200=8(P-90) \\Rightarrow P-90=25 \\Rightarrow P=115\\). Real GDP \\(= 400+4(25)=500\\).\nReal GDP (500) is above potential GDP (400). This is an inflationary gap.\nSetting aggregate demand equal to the new short-run aggregate supply: \\(600-4(P-90)=200+4(P-90) \\Rightarrow 400=8(P-90) \\Rightarrow P-90=50 \\Rightarrow P=140\\). Real GDP \\(=200+4(50)=400\\).\nThe new equilibrium’s real GDP (400) now exactly equals potential GDP, the economy has fully self-corrected. The price level rose, from 115 to 140, and settled permanently higher, exactly the pattern predicted: an inflationary gap closes through rising nominal wages, shrinking SRAS, and a higher long-run price level, not through any change in long-run output.",
+    "crumbs": [
+      "Topics",
+      "Ch 17: Extending Aggregate Supply",
+      "Practice Problems"
+    ]
+  },
+  {
+    "objectID": "lecture/ch17-practice.html#problem-2-reading-the-short-run-phillips-curve",
+    "href": "lecture/ch17-practice.html#problem-2-reading-the-short-run-phillips-curve",
+    "title": "Chapter 17: Extending the Analysis of Aggregate Supply",
+    "section": "Problem 2: Reading the Short-Run Phillips Curve",
+    "text": "Problem 2: Reading the Short-Run Phillips Curve\nA short-run Phillips curve is given by the relationship: inflation rate \\(= 10 - u\\), where \\(u\\) is the unemployment rate (in percent). The natural rate of unemployment in this economy is 5 percent.\n\nWhat is the inflation rate when unemployment is 4 percent?\nThe central bank announces an inflation target of 3 percent. According to this curve, what unemployment rate would correspond to that target?\nA favorable supply shock shifts the short-run curve down to inflation rate \\(= 7 - u\\). Compare the inflation rate at the natural rate of unemployment (5 percent) before and after this shift.\nExplain why this same short-run Phillips curve is really just another way of drawing the demand-pull side of the AD/AS model from Chapter 12.\n\n\nShow Answer\n\n\n\n                            \n                                            \n\n\n\nInflation \\(= 10 - 4 = 6\\) percent.\nSetting \\(3 = 10 - u\\) gives \\(u = 7\\) percent.\nBefore the shift, at \\(u=5\\): inflation \\(= 10 - 5 = 5\\) percent. After the shift, at the same \\(u=5\\): inflation \\(= 7 - 5 = 2\\) percent. The favorable supply shock shifts the entire curve down, so the same unemployment rate now comes with lower inflation, a better combination at every point along the curve, not just a movement along the original one.\nHigher AD (demand-pull inflation) both raises the price level and raises real GDP, which means more hiring and lower unemployment. The same underlying demand-pull story that raises the price level and real GDP together in the AD/AS model also raises inflation while lowering unemployment, just plotted on different axes.\n\n\n\n                            \n                                            \n\n\nThe black dot is the original equilibrium, the green dot is after AD rises. On the left, AD shifting right moves the economy up along SRAS: the price level rises and real GDP rises. On the right, that same event shows up as a move up and to the left along the Phillips curve: inflation rises and unemployment falls (since higher real GDP means more hiring). It’s the identical demand-pull event, just read off two different axes.",
+    "crumbs": [
+      "Topics",
+      "Ch 17: Extending Aggregate Supply",
+      "Practice Problems"
+    ]
+  },
+  {
+    "objectID": "lecture/ch17-practice.html#problem-3-when-expected-inflation-rises",
+    "href": "lecture/ch17-practice.html#problem-3-when-expected-inflation-rises",
+    "title": "Chapter 17: Extending the Analysis of Aggregate Supply",
+    "section": "Problem 3: When Expected Inflation Rises",
+    "text": "Problem 3: When Expected Inflation Rises\nA short-run Phillips curve is \\(\\pi = \\pi^e - (u - 5)\\), where \\(\\pi\\) is actual inflation, \\(u\\) is the unemployment rate (in percent), \\(\\pi^e\\) is expected inflation, and 5 percent is the natural rate of unemployment.\n\nIf expected inflation \\(\\pi^e = 3\\) percent, what is actual inflation when unemployment is exactly at the natural rate (5 percent)?\nStill with \\(\\pi^e = 3\\) percent, suppose the economy overheats and unemployment falls to 3 percent. What is actual inflation now?\nNow suppose expected inflation has risen to \\(\\pi^e = 6\\) percent (people have come to expect more inflation, based on recent experience), with unemployment still at 3 percent. What is actual inflation?\nCompare your answers to (b) and (c). What happened to the short-run Phillips curve itself as expected inflation rose? At the natural rate of unemployment, does actual inflation ever differ from expected inflation in this model?\n\n\nShow Answer\n\n\n\\(\\pi = 3 - (5-5) = 3 - 0 = 3\\) percent. At the natural rate, the \\((u-5)\\) term is zero, so actual inflation simply equals expected inflation.\n\\(\\pi = 3 - (3-5) = 3 + 2 = 5\\) percent. With unemployment below the natural rate, actual inflation runs above expected inflation, the short-run tradeoff at work.\n\\(\\pi = 6 - (3-5) = 6 + 2 = 8\\) percent.\nComparing (b) and (c), at the same unemployment rate (3 percent), actual inflation rose from 5 to 8 percent, exactly the 3 percentage point rise in expected inflation. The entire short-run Phillips curve shifted up by that amount. And at the natural rate of unemployment specifically, actual inflation always exactly equals expected inflation, whatever that happens to be, there is no stable, exploitable tradeoff there: unemployment cannot be held permanently below the natural rate just by tolerating ever-higher inflation, once expectations catch up, only inflation ends up permanently higher, not unemployment permanently lower.",
+    "crumbs": [
+      "Topics",
+      "Ch 17: Extending Aggregate Supply",
+      "Practice Problems"
     ]
   },
   {

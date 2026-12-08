@@ -1,6 +1,20 @@
 ---
 title: "Chapter 17: Extending the Analysis of Aggregate Supply"
 subtitle: "Practice Problems"
+format:
+  html: default
+  pdf:
+    documentclass: article
+    pdf-engine: xelatex
+    mainfont: "Avenir Next"
+    fontsize: 11pt
+    geometry: margin=0.75in
+    linestretch: 1.1
+    header-includes: |
+      \usepackage{etoolbox}
+      \apptocmd{\maketitle}{\vspace*{-1.1in}}{}{}
+filters:
+  - practice-filter.lua
 ---
 
 ## Warm-Up: Quick Concept and Calculation Checks
@@ -18,8 +32,7 @@ e. If unemployment is temporarily below the natural rate and inflation is rising
 f. Why does the short-run unemployment-inflation tradeoff eventually disappear as expected
    inflation catches up to actual inflation?
 
-<details>
-<summary>Show Answer</summary>
+::: {.solution-only}
 
 a. Nominal wages eventually *rise* (firms compete for workers in a tight labor market), which
    shifts SRAS *left*.
@@ -33,23 +46,25 @@ f. Once expected inflation rises to match actual inflation, the short-run Philli
    shifts, and the temporary tradeoff vanishes, unemployment drifts back toward the natural rate
    even if inflation remains elevated.
 
-</details>
+:::
 
 ## Problem 1: Self-Correction After an Inflationary Gap
 
-An economy's potential GDP is 400 (illustrative units). AD is fixed at $AD(P) = 600 - 4(P-90)$.
-The original short-run supply curve is $SRAS_0(P) = 400 + 4(P-90)$.
+An economy's potential GDP is 400 (illustrative units). Aggregate demand is fixed, and at any
+price level $P$ it equals $600 - 4(P-90)$. The original short-run aggregate supply curve, at any
+price level $P$, equals $400 + 4(P-90)$.
 
-a. Find the short-run equilibrium price level and real GDP where $AD(P) = SRAS_0(P)$.
+a. Find the short-run equilibrium price level and real GDP, where aggregate demand equals
+   short-run aggregate supply.
 b. Is this equilibrium's real GDP above, below, or equal to potential GDP? What is this gap
    called?
-c. Over time, self-correction shifts the supply curve to $SRAS_1(P) = 200 + 4(P-90)$. Find the new
-   equilibrium where $AD(P) = SRAS_1(P)$.
+c. Over time, self-correction shifts the supply curve: at any price level $P$, short-run
+   aggregate supply now equals $200 + 4(P-90)$. Find the new equilibrium, where aggregate demand
+   equals this new short-run aggregate supply.
 d. Compare the new equilibrium's real GDP to potential GDP. What happened to the price level
    between the two equilibria?
 
-<details>
-<summary>Show Answer</summary>
+::: {.solution-only}
 
 ```{python}
 #| echo: false
@@ -87,17 +102,19 @@ fig.update_yaxes(showgrid=True, gridwidth=1, gridcolor="lightgray")
 fig.show()
 ```
 
-a. Setting $600-4(P-90)=400+4(P-90)$: $200=8(P-90) \Rightarrow P-90=25 \Rightarrow P=115$. Real GDP
-   $= 400+4(25)=500$.
+a. Setting aggregate demand equal to short-run aggregate supply:
+   $600-4(P-90)=400+4(P-90) \Rightarrow 200=8(P-90) \Rightarrow P-90=25 \Rightarrow P=115$.
+   Real GDP $= 400+4(25)=500$.
 b. Real GDP (500) is *above* potential GDP (400). This is an *inflationary gap*.
-c. Setting $600-4(P-90)=200+4(P-90)$: $400=8(P-90) \Rightarrow P-90=50 \Rightarrow P=140$. Real GDP
-   $=200+4(50)=400$.
+c. Setting aggregate demand equal to the new short-run aggregate supply:
+   $600-4(P-90)=200+4(P-90) \Rightarrow 400=8(P-90) \Rightarrow P-90=50 \Rightarrow P=140$.
+   Real GDP $=200+4(50)=400$.
 d. The new equilibrium's real GDP (400) now exactly *equals* potential GDP, the economy has fully
    self-corrected. The price level *rose*, from 115 to 140, and settled permanently higher, exactly
    the pattern predicted: an inflationary gap closes through rising nominal wages, shrinking SRAS,
    and a higher long-run price level, not through any change in long-run output.
 
-</details>
+:::
 
 ## Problem 2: Reading the Short-Run Phillips Curve
 
@@ -105,13 +122,15 @@ A short-run Phillips curve is given by the relationship: inflation rate $= 10 - 
 the unemployment rate (in percent). The natural rate of unemployment in this economy is 5 percent.
 
 a. What is the inflation rate when unemployment is 4 percent?
-b. What is the inflation rate when unemployment is 8 percent?
-c. What is the inflation rate when unemployment is exactly at the natural rate (5 percent)?
+b. The central bank announces an inflation target of 3 percent. According to this curve, what
+   unemployment rate would correspond to that target?
+c. A favorable supply shock shifts the short-run curve down to inflation rate $= 7 - u$. Compare
+   the inflation rate at the natural rate of unemployment (5 percent) *before* and *after* this
+   shift.
 d. Explain why this same short-run Phillips curve is really just another way of drawing the
    demand-pull side of the AD/AS model from Chapter 12.
 
-<details>
-<summary>Show Answer</summary>
+::: {.solution-only}
 
 ```{python}
 #| echo: false
@@ -121,30 +140,87 @@ import plotly.graph_objects as go
 
 BLUE = "#1f4e79"
 
+ORANGE = "#c55a11"
+
 u = list(range(2, 11))
 inflation = [10 - x for x in u]
+inflation_shifted = [7 - x for x in u]
 
 fig = go.Figure()
-fig.add_trace(go.Scatter(x=u, y=inflation, mode="lines", line=dict(color=BLUE, width=3),
+fig.add_trace(go.Scatter(x=u, y=inflation, mode="lines", name="Original curve",
+                          line=dict(color=BLUE, width=3),
+                          hovertemplate="Unemployment %{x}%<br>Inflation %{y}%<extra></extra>"))
+fig.add_trace(go.Scatter(x=u, y=inflation_shifted, mode="lines", name="After supply shock",
+                          line=dict(color=ORANGE, width=3, dash="dot"),
                           hovertemplate="Unemployment %{x}%<br>Inflation %{y}%<extra></extra>"))
 fig.add_trace(go.Scatter(x=[5], y=[5], mode="markers", marker=dict(size=11, color="black"),
                           showlegend=False))
+fig.add_trace(go.Scatter(x=[5], y=[2], mode="markers", marker=dict(size=11, color="black"),
+                          showlegend=False))
 fig.update_layout(xaxis_title="Unemployment rate (percent)", yaxis_title="Inflation rate (percent)",
-                  width=520, height=380, plot_bgcolor="white", showlegend=False)
+                  width=520, height=380, plot_bgcolor="white",
+                  legend=dict(x=0.5, y=1.15, orientation="h", font=dict(size=9)))
 fig.update_xaxes(showgrid=True, gridwidth=1, gridcolor="lightgray")
 fig.update_yaxes(showgrid=True, gridwidth=1, gridcolor="lightgray")
 fig.show()
 ```
 
 a. Inflation $= 10 - 4 = 6$ percent.
-b. Inflation $= 10 - 8 = 2$ percent.
-c. Inflation $= 10 - 5 = 5$ percent.
+b. Setting $3 = 10 - u$ gives $u = 7$ percent.
+c. *Before* the shift, at $u=5$: inflation $= 10 - 5 = 5$ percent. *After* the shift, at the same
+   $u=5$: inflation $= 7 - 5 = 2$ percent. The favorable supply shock shifts the entire curve
+   *down*, so the same unemployment rate now comes with *lower* inflation, a better combination at
+   every point along the curve, not just a movement along the original one.
 d. Higher AD (demand-pull inflation) both raises the price level *and* raises real GDP, which
    means more hiring and *lower* unemployment. The same underlying demand-pull story that raises
    the price level and real GDP together in the AD/AS model also raises inflation while lowering
    unemployment, just plotted on different axes.
 
-</details>
+```{python}
+#| echo: false
+#| fig-align: center
+
+from plotly.subplots import make_subplots
+
+GREEN = "#548235"
+
+Yr = list(range(70, 115, 5))
+SRAS = [90 + 0.5*(y-90) for y in Yr]
+AD0 = [150 - y for y in Yr]
+AD1 = [160 - y for y in Yr]
+
+fig2 = make_subplots(rows=1, cols=2, subplot_titles=("AD/AS Model (Ch. 12)", "Short-Run Phillips Curve"))
+
+fig2.add_trace(go.Scatter(x=Yr, y=SRAS, mode="lines", name="SRAS",
+                           line=dict(color=ORANGE, width=3)), row=1, col=1)
+fig2.add_trace(go.Scatter(x=Yr, y=AD0, mode="lines", name="AD (original)",
+                           line=dict(color=BLUE, width=2, dash="dot")), row=1, col=1)
+fig2.add_trace(go.Scatter(x=Yr, y=AD1, mode="lines", name="AD (higher)",
+                           line=dict(color=BLUE, width=3)), row=1, col=1)
+fig2.add_trace(go.Scatter(x=[70], y=[80], mode="markers", marker=dict(size=10, color="black"),
+                           showlegend=False), row=1, col=1)
+fig2.add_trace(go.Scatter(x=[76.67], y=[83.33], mode="markers", marker=dict(size=10, color=GREEN),
+                           showlegend=False), row=1, col=1)
+
+fig2.add_trace(go.Scatter(x=u, y=inflation, mode="lines", name="Phillips curve",
+                           line=dict(color=BLUE, width=3), showlegend=False), row=1, col=2)
+fig2.add_trace(go.Scatter(x=[5], y=[5], mode="markers", marker=dict(size=10, color="black"),
+                           showlegend=False), row=1, col=2)
+fig2.add_trace(go.Scatter(x=[3], y=[7], mode="markers", marker=dict(size=10, color=GREEN),
+                           showlegend=False), row=1, col=2)
+
+fig2.update_xaxes(title_text="Real GDP", row=1, col=1, showgrid=True, gridcolor="lightgray")
+fig2.update_yaxes(title_text="Price level", row=1, col=1, showgrid=True, gridcolor="lightgray")
+fig2.update_xaxes(title_text="Unemployment (percent)", row=1, col=2, showgrid=True, gridcolor="lightgray")
+fig2.update_yaxes(title_text="Inflation (percent)", row=1, col=2, showgrid=True, gridcolor="lightgray")
+fig2.update_layout(width=720, height=360, plot_bgcolor="white",
+                    legend=dict(x=0.02, y=1.3, orientation="h", font=dict(size=9)))
+fig2.show()
+```
+
+The black dot is the original equilibrium, the green dot is after AD rises. On the left, AD shifting right moves the economy up along SRAS: the price level rises *and* real GDP rises. On the right, that same event shows up as a move up and to the *left* along the Phillips curve: inflation rises *and* unemployment falls (since higher real GDP means more hiring). It's the identical demand-pull event, just read off two different axes.
+
+:::
 
 ## Problem 3: When Expected Inflation Rises
 
@@ -163,8 +239,7 @@ d. Compare your answers to (b) and (c). What happened to the short-run Phillips 
    expected inflation rose? At the natural rate of unemployment, does actual inflation ever differ
    from expected inflation in this model?
 
-<details>
-<summary>Show Answer</summary>
+::: {.solution-only}
 
 a. $\pi = 3 - (5-5) = 3 - 0 = 3$ percent. At the natural rate, the $(u-5)$ term is zero, so actual
    inflation simply equals expected inflation.
@@ -179,4 +254,4 @@ d. Comparing (b) and (c), at the *same* unemployment rate (3 percent), actual in
    rate just by tolerating ever-higher inflation, once expectations catch up, only inflation ends up
    permanently higher, not unemployment permanently lower.
 
-</details>
+:::

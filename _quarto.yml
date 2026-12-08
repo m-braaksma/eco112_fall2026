@@ -183,16 +183,16 @@ website:
                 text: Slides
               - href: lecture/ch16-links.qmd
                 text: Useful Links
-              # - href: lecture/ch16-practice.qmd
-              #   text: Practice Problems
+              - href: lecture/ch16-practice.qmd
+                text: Practice Problems
           - section: "Ch 17: Extending Aggregate Supply"
             contents:
               - href: lecture/ch17.qmd
                 text: Slides
               - href: lecture/ch17-links.qmd
                 text: Useful Links
-              # - href: lecture/ch17-practice.qmd
-              #   text: Practice Problems
+              - href: lecture/ch17-practice.qmd
+                text: Practice Problems
           - section: "Exam 2"
             contents:
               - href: exam/exam2-study-guide.qmd
