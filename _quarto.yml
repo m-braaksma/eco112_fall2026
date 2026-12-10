@@ -197,6 +197,10 @@ website:
             contents:
               - href: exam/exam2-study-guide.qmd
                 text: Study Guide
+              # - href: exam/exam2-review-session.qmd
+              #   text: Review Session
+              - href: exam/exam2-review-practice.qmd
+                text: Review Practice
 
 format:
   html:

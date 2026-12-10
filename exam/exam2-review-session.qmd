@@ -1,0 +1,460 @@
+---
+title: "Exam 2 Review Session"
+format:
+  html: default
+  pdf:
+    documentclass: article
+    pdf-engine: xelatex
+    mainfont: "Avenir Next"
+    fontsize: 11pt
+    geometry: margin=0.75in
+    linestretch: 1.1
+    header-includes: |
+      \usepackage{etoolbox}
+      \apptocmd{\maketitle}{\vspace*{-1.1in}}{}{}
+filters:
+  - practice-filter.lua
+---
+
+## Question 1: Consumption, the Multiplier, and the AE Model (Ch 10-11)
+
+A private, closed economy (no government, no trade) has this consumption data:
+
+| Real GDP | Consumption (C) |
+|---|---:|
+| \$500 billion | \$440 billion |
+| \$600 billion | \$520 billion |
+
+Planned investment is constant at $I_g = \$120$ billion.
+
+**a)** Find the MPC and MPS.
+
+```{=latex}
+\vspace{0.5in}
+```
+
+::: {.solution-only style="color:#1f4e79;"}
+$MPC = \Delta C/\Delta GDP = (520-440)/(600-500) = 80/100 = 0.8$. $MPS = 1-MPC = 0.2$.
+:::
+
+**b)** Find the simple spending multiplier.
+
+```{=latex}
+\vspace{0.4in}
+```
+
+::: {.solution-only style="color:#1f4e79;"}
+Multiplier $= 1/MPS = 1/0.2 = 5$.
+:::
+
+**c)** What is the equation for $C$? Using one of the data points above, solve for the
+intercept $a$.
+
+```{=latex}
+\vspace{0.85in}
+```
+
+::: {.solution-only style="color:#1f4e79;"}
+$C = a + MPC \times GDP$. Using the first data point:
+
+$$
+\begin{aligned}
+440 &= a + 0.8(500) \\
+440 &= a + 400 \\
+a &= 40
+\end{aligned}
+$$
+
+So $C = 40 + 0.8\,GDP$.
+:::
+
+**d)** Using this consumption function, find aggregate expenditures (AE) at a real GDP of
+\$500 billion, where $AE = C + I_g$. Are unplanned inventories rising or falling at this GDP,
+and what will firms do about it?
+
+```{=latex}
+\vspace{0.75in}
+```
+
+::: {.solution-only style="color:#1f4e79;"}
+$AE = (40 + 0.8(500)) + 120 = 440 + 120 = 560$. Since AE (560) $>$ GDP (500), sales exceed
+production, so unplanned inventories are **falling** and firms will **increase** production.
+:::
+
+**e)** Now solve algebraically for equilibrium GDP, where $AE = GDP$ (equivalently,
+$GDP = C + I_g$).
+
+```{=latex}
+\vspace{0.9in}
+```
+
+::: {.solution-only style="color:#1f4e79;"}
+$$
+\begin{aligned}
+GDP &= 40 + 0.8\,GDP + 120 \\
+GDP - 0.8\,GDP &= 160 \\
+0.2\,GDP &= 160 \\
+GDP &= \$800 \text{ billion}
+\end{aligned}
+$$
+:::
+
+**f)** Full-employment GDP is \$750 billion. Compare it to your answer in (e). Is this a
+recessionary or inflationary gap, and how large is it?
+
+```{=latex}
+\vspace{0.5in}
+```
+
+::: {.solution-only style="color:#1f4e79;"}
+Equilibrium GDP (\$800B) is *above* full-employment GDP (\$750B), an **inflationary gap** of
+**\$50 billion**.
+:::
+
+**g)** Why does the economy keep adjusting production until it reaches
+this equilibrium, rather than settling somewhere else?
+
+```{=latex}
+\vspace{0.55in}
+```
+
+::: {.solution-only style="color:#1f4e79;"}
+Away from equilibrium, AE and GDP disagree, firms see unplanned inventory changes and adjust
+output in response. Only where AE $=$ GDP do firms have no reason to change production
+further, that's what makes it an equilibrium.
+:::
+
+## Question 2: An Inflationary Gap (Ch 12, 13, 15, 17)
+
+An economy's potential GDP is 500 (illustrative units). Aggregate demand, at any price level
+$P$, is represented as $AD = 700 - 5(P-100)$. The short-run aggregate supply curve, at any price level $P$, is represented as $SRAS = 500 + 5(P-100)$. The spending multiplier is 5 and the tax multiplier is $-4$ (MPC $=0.8$).
+
+**a)** Find the short-run equilibrium price level and real GDP. Compare real GDP to potential
+GDP, and identify the type and size of the gap.
+
+```{=latex}
+\vspace{1.0in}
+```
+
+::: {.solution-only style="color:#1f4e79;"}
+$$
+\begin{aligned}
+700-5(P-100) &= 500+5(P-100) \\
+200 &= 10(P-100) \\
+P-100 &= 20 \\
+P &= 120
+\end{aligned}
+$$
+
+Real GDP $= 500+5(20)=600$. Since $600 > 500$ (potential), this is an **inflationary gap** of
+100.
+:::
+
+**b)** Was this an example of *demand-pull* or *cost-push* inflation? Then describe what
+*stagflation* is, and explain how it would look different in this model, in terms of which
+curve shifts and what happens to real GDP and the price level together.
+
+```{=latex}
+\vspace{0.85in}
+```
+
+::: {.solution-only style="color:#1f4e79;"}
+This is **demand-pull** inflation: aggregate demand is strong enough to pull both the price
+level and real GDP up together, above potential. **Stagflation** instead comes from
+**cost-push** inflation: a leftward shift of short-run aggregate supply (e.g., rising input
+costs), which pushes the price level *up* while real GDP *falls* at the same time, rather than
+rising together as they did here.
+:::
+
+**c)** Left alone, this gap would eventually close through *self-correction* as nominal wages adjust. Which direction do nominal wages move, and which way does SRAS shift as a result? Use AD and potential GDP to find the new equilibrium price. Then, find the new intercept, $k$, that would shift the SRAS to potential GDP ($SRAS = k + 5(P-100)$)
+
+```{=latex}
+\vspace{1.2in}
+```
+
+::: {.solution-only style="color:#1f4e79;"}
+With real GDP above potential, nominal wages eventually **rise**, which shifts SRAS **left**
+(a smaller intercept). For the new equilibrium to sit exactly at potential GDP (500), we need
+$AD = 500$ at the new equilibrium price:
+
+$$
+\begin{aligned}
+700-5(P-100) &= 500 \\
+5(P-100) &= 200 \\
+P &= 140
+\end{aligned}
+$$
+
+At that price, SRAS must also equal 500: $k + 5(140-100) = 500 \Rightarrow k = 300$. So SRAS
+shifts from an intercept of 500 down to 300, and the price level rises from 120 to 140 in the
+process.
+:::
+
+**d)** Rather than waiting on self-correction, suppose policymakers want to close the
+*original* gap from (a) right away using *fiscal* policy, through a change in government
+spending ($G$). Using the spending multiplier, find the required $\Delta G$. Is this a
+spending increase or a spending cut, and why is a spending cut often seen as more politically
+realistic for fighting inflation than an equivalent tax increase?
+
+```{=latex}
+\vspace{1.0in}
+```
+
+::: {.solution-only style="color:#1f4e79;"}
+Closing the gap requires $\Delta GDP = -100$ (output needs to *fall* back to potential, from
+600 down to 500).
+
+$$
+\begin{aligned}
+-100 &= 5 \times \Delta G \\
+\Delta G &= -20
+\end{aligned}
+$$
+
+A **spending cut** of \$20 billion. Voters tend to notice and resent a direct tax hike, while
+spending cuts, especially spread thin across many programs, can be easier to enact. In
+practice, though, *both* are unpopular enough that governments rarely use contractionary
+fiscal policy to fight inflation at all, which is a big part of why inflation-fighting is
+usually left to the Fed instead (see part (f)).
+:::
+
+**e)** Even without any new legislation, *built-in stabilizers* would already be pushing back
+on this gap. Explain how a progressive income tax does this automatically as nominal incomes
+rise during the boom, and why this effect alone is usually too small to fully close a gap this
+size.
+
+```{=latex}
+\vspace{0.65in}
+```
+
+::: {.solution-only style="color:#1f4e79;"}
+As incomes rise during the boom, a progressive tax system automatically pulls away a *larger
+share* of that income in taxes, without any new law being passed, which slightly slows the
+growth of disposable income and consumption and eases inflationary pressure. But this
+automatic drag is gradual and partial, nowhere near as large as the deliberate \$20 billion
+cut in (d), so it moderates the swing rather than closing a gap of this size on its own.
+:::
+
+**f)** Suppose policymakers instead want to close the original gap using *monetary* policy.
+Money demand (in billions) at interest rate $i$ is represented by $M_D = 400 - 5i$, the money supply is currently \$300 billion, and planned investment (in billions) at interest rate $i$ is represented by $I_g = 150 - 3i$. Work through this in steps: first find the current interest rate, then the investment change
+needed to close the gap, then the interest rate that would produce that change, then the
+money supply that would produce that interest rate.
+
+```{=latex}
+\vspace{1.4in}
+```
+
+::: {.solution-only style="color:#1f4e79;"}
+**Step 1, current interest rate.** Setting money demand equal to the current money supply:
+
+$$
+\begin{aligned}
+400-5i &= 300 \\
+i &= 20 \text{ percent}
+\end{aligned}
+$$
+
+**Step 2, required change in investment.** Closing the \$100 billion gap through the
+multiplier requires $\Delta Ig = -100/5 = -\$20$ billion. At $i=20$, current investment is
+$Ig = 150-3(20) = 90$, so the target is $90-20=70$.
+
+**Step 3, interest rate that produces that investment level.** Solving $150-3i=70$:
+
+$$
+\begin{aligned}
+150-3i &= 70 \\
+3i &= 80 \\
+i &\approx 26.67 \text{ percent}
+\end{aligned}
+$$
+
+**Step 4, money supply that produces that interest rate.** Plugging $i\approx26.67$ back into
+money demand: $400-5(26.67) \approx \$266.67$ billion, a decrease of about \$33 billion from
+an open market **sale** of bonds, **contractionary** monetary policy.
+:::
+
+**g)** Compare the three paths to potential GDP in (c), (d)/(e), and (f). Which one happens
+without any policymaker lifting a finger, and which two require an active decision? What's
+the basic tradeoff between waiting for self-correction versus acting through fiscal or
+monetary policy?
+
+```{=latex}
+\vspace{0.75in}
+```
+
+::: {.solution-only style="color:#1f4e79;"}
+Self-correction in (c) happens automatically, no one has to do anything, but it relies on
+wages actually adjusting, which can take a long time. Fiscal policy (d) and monetary policy
+(f) both get the economy back to potential much faster, but require a deliberate decision,
+carry political costs, and (especially for fiscal policy) can suffer from lags in recognizing
+the problem and passing a response. The built-in stabilizer in (e) sits in between, automatic
+like self-correction, but working through the tax code rather than through wages.
+:::
+
+## Question 3: A Recessionary Gap (Ch 12, 13, 15, 17)
+
+An economy's potential GDP is 480 (illustrative units). Aggregate demand, at any price level
+$P$, is represented by $AD = 280 - 5(P-100)$. The short-run aggregate supply curve, at any price level $P$, is represented by $SRAS = 480 + 5(P-100)$. The spending multiplier is 5 and the tax multiplier is $-4$
+(MPC $=0.8$).
+
+**a)** Find the short-run equilibrium price level and real GDP. Compare real GDP to potential
+GDP, and identify the type and size of the gap.
+
+```{=latex}
+\vspace{1.0in}
+```
+
+::: {.solution-only style="color:#1f4e79;"}
+$$
+\begin{aligned}
+280-5(P-100) &= 480+5(P-100) \\
+-200 &= 10(P-100) \\
+P-100 &= -20 \\
+P &= 80
+\end{aligned}
+$$
+
+Real GDP $= 480+5(-20)=380$. Since $380 < 480$ (potential), this is a **recessionary gap** of
+100.
+:::
+
+**b)** Left alone, this gap would eventually close through *self-correction* as nominal wages adjust. Which direction do nominal wages move, and which way does SRAS shift as a result? Use AD and potential GDP to find the new equilibrium price. Then, find the new intercept, $k$, that would shift the SRAS to potential GDP ($SRAS = k + 5(P-100)$). Why does this direction of self-correction usually take much *longer* in practice than the direction in Question 2?
+
+```{=latex}
+\vspace{1.25in}
+```
+
+::: {.solution-only style="color:#1f4e79;"}
+With real GDP below potential, nominal wages would need to **fall**, shifting SRAS **right**
+(a larger intercept). For the new equilibrium to sit exactly at potential GDP (480), we need
+$AD(P) = 480$ at the new equilibrium price:
+
+$$
+\begin{aligned}
+280-5(P-100) &= 480 \\
+-5(P-100) &= 200 \\
+P &= 60
+\end{aligned}
+$$
+
+At that price, SRAS must also equal 480: $k + 5(60-100) = 480 \Rightarrow k = 680$, a large
+shift from 480 up to 680. In practice, nominal wages are **sticky downward**, workers and
+union contracts strongly resist pay cuts, so this rightward shift tends to happen much more
+slowly than the leftward, wage-rising shift from an inflationary gap.
+:::
+
+**c)** A short-run Phillips curve for this economy is $\pi = 11 - u$, with a natural rate of
+unemployment of 6 percent. Given the recessionary gap in (a), would you expect unemployment to
+be above or below the natural rate, and why? If unemployment is currently 9 percent, what
+inflation rate does this curve predict?
+
+```{=latex}
+\vspace{0.75in}
+```
+
+::: {.solution-only style="color:#1f4e79;"}
+A recessionary gap means firms are producing (and hiring) less than at full employment, so
+unemployment is **above** the natural rate. At $u=9$: $\pi = 11-9=2$ percent.
+:::
+
+**d)** Rather than waiting on self-correction, suppose policymakers want to close the
+*original* gap from (a) right away using *fiscal* policy, through a change in taxes ($T$).
+Using the tax multiplier, find the required $\Delta T$. Is this a tax cut or a tax increase,
+and why is this direction more politically popular than the fiscal response you found in
+Question 2?
+
+```{=latex}
+\vspace{1.0in}
+```
+
+::: {.solution-only style="color:#1f4e79;"}
+Closing the gap requires $\Delta GDP = 100$ (output needs to *rise* back to potential, from
+380 up to 480).
+
+$$
+\begin{aligned}
+100 &= -4 \times \Delta T \\
+\Delta T &= -25
+\end{aligned}
+$$
+
+A **tax cut** of \$25 billion. Unlike raising taxes or cutting spending to fight inflation,
+cutting taxes (or raising spending) during a recession is politically popular, voters feel
+the benefit directly, which is exactly why real-world stimulus packages during recessions
+almost always include tax cuts, rebates, or new spending.
+:::
+
+**e)** Even without any new legislation, *built-in stabilizers* are already cushioning this
+downturn. Explain how a progressive income tax does this automatically as nominal incomes
+fall during the recession, and how this helps support prices and spending even before any
+deliberate policy response.
+
+```{=latex}
+\vspace{0.65in}
+```
+
+::: {.solution-only style="color:#1f4e79;"}
+As incomes fall in a recession, tax revenue falls automatically too, and falls
+*proportionally faster* under a progressive system, without any new law being passed. That
+leaves households with relatively more disposable income than they'd otherwise have, which
+cushions the drop in consumption spending and helps support prices, softening the downturn
+even before policymakers act.
+:::
+
+**f)** Suppose policymakers instead want to close the original gap using *monetary* policy.
+Money demand (in billions) at interest rate $i$ is represented by $M_D = 350 - 4i$, the money supply is currently
+\$250 billion, and planned investment (in billions) at interest rate $i$ is represented by $I_g = 200 - 5i$. Work
+through this the same way as in Question 2(f): current interest rate, required change in
+investment, interest rate that produces it, then money supply that produces that rate.
+
+```{=latex}
+\vspace{1.4in}
+```
+
+::: {.solution-only style="color:#1f4e79;"}
+**Step 1, current interest rate.** Setting money demand equal to the current money supply:
+
+$$
+\begin{aligned}
+350-4i &= 250 \\
+i &= 25 \text{ percent}
+\end{aligned}
+$$
+
+**Step 2, required change in investment.** Closing the \$100 billion gap through the
+multiplier requires $\Delta Ig = 100/5 = \$20$ billion. At $i=25$, current investment is
+$Ig = 200-5(25) = 75$, so the target is $75+20=95$.
+
+**Step 3, interest rate that produces that investment level.** Solving $200-5i=95$:
+
+$$
+\begin{aligned}
+200-5i &= 95 \\
+5i &= 105 \\
+i &= 21 \text{ percent}
+\end{aligned}
+$$
+
+**Step 4, money supply that produces that interest rate.** Plugging $i=21$ back into money
+demand: $350-4(21) = \$266$ billion, an increase of \$16 billion from an open market
+**purchase** of bonds, **expansionary** monetary policy.
+:::
+
+**g)** This time, every tool from Question 2 points the *opposite* direction. Why does the
+right direction for fiscal and monetary policy depend on which kind of gap the economy is in,
+rather than one tool always meaning "increase" and the other always meaning "decrease"? And
+given your answer to (b), why is active policy generally considered *more* important for
+closing a recessionary gap than for closing an inflationary one?
+
+```{=latex}
+\vspace{0.85in}
+```
+
+::: {.solution-only style="color:#1f4e79;"}
+Fiscal and monetary policy are just levers for shifting aggregate demand, the right
+*direction* depends entirely on which way AD needs to move: toward potential from above
+(Question 2) or toward potential from below (here). Since downward wage stickiness makes
+self-correction from a recessionary gap especially slow, and since cutting taxes or raising
+spending is politically easy, there's both a stronger economic case and less political
+resistance to acting quickly here than there was for the inflationary gap in Question 2.
+:::

@@ -1,0 +1,674 @@
+---
+title: "Exam 2 Review Practice"
+---
+
+If you're ready for more practice, click "Generate New Numbers" for a fresh
+version of that problem, work it out on paper, then click "Show solution" to check your
+answer. Topics are in the same order as the [Study Guide](exam2-study-guide.qmd).
+
+```{ojs}
+//| echo: false
+randInt = (min, max) => Math.floor(Math.random() * (max - min + 1)) + min
+randChoice = (arr) => arr[randInt(0, arr.length - 1)]
+```
+
+## Chapter 10: The Multiplier and the Consumption Function
+
+```{ojs}
+//| echo: false
+viewof seedC10 = Inputs.button("Generate New Numbers", {value: 0, reduce: x => x + 1})
+```
+
+```{ojs}
+//| echo: false
+paramsC10 = {
+  seedC10;
+  if (seedC10 === 0) {
+    return { GDP1: 500, C1: 440, GDP2: 600, C2: 520, Ig: 120, FE: 750 };
+  }
+  const mpcPool = [0.5, 0.6, 0.75, 0.8, 0.9];
+  const mpc = randChoice(mpcPool);
+  const GDP1 = randInt(3, 7) * 100;
+  const GDP2 = GDP1 + 100;
+  const C1 = randInt(30, 60) * 10;
+  const C2 = C1 + mpc * 100;
+  const Ig = randInt(8, 20) * 10;
+  const a = C1 - mpc * GDP1;
+  const eqGDP = (a + Ig) / (1 - mpc);
+  const FE = eqGDP + randChoice([-60, -30, 30, 60]);
+  return { GDP1, C1, GDP2, C2, Ig, FE };
+}
+```
+
+```{ojs}
+//| echo: false
+mpcC10 = (paramsC10.C2 - paramsC10.C1) / (paramsC10.GDP2 - paramsC10.GDP1)
+mpsC10 = 1 - mpcC10
+multC10 = 1 / mpsC10
+aC10 = paramsC10.C1 - mpcC10 * paramsC10.GDP1
+eqGDPC10 = (aC10 + paramsC10.Ig) / mpsC10
+gapC10 = eqGDPC10 - paramsC10.FE
+```
+
+```{ojs}
+//| echo: false
+md`A private, closed economy (no government, no trade) has this consumption data:
+
+| Real GDP | Consumption (C) |
+|---|---:|
+| $${paramsC10.GDP1.toLocaleString()} billion | $${paramsC10.C1.toLocaleString()} billion |
+| $${paramsC10.GDP2.toLocaleString()} billion | $${paramsC10.C2.toLocaleString()} billion |
+
+Planned investment is constant at $I_g = \\$${paramsC10.Ig}$ billion.
+
+**a)** Find the MPC and MPS.
+
+<details><summary>Show solution</summary>
+
+$MPC = \\Delta C/\\Delta GDP = ${mpcC10.toFixed(2)}$. $MPS = 1-MPC = ${mpsC10.toFixed(2)}$.
+
+</details>
+
+**b)** Find the simple spending multiplier.
+
+<details><summary>Show solution</summary>
+
+Multiplier $= 1/MPS = ${multC10.toFixed(2)}$.
+
+</details>
+
+**c)** What is the equation for $C$? Using one of the data points above, solve for the
+intercept $a$.
+
+<details><summary>Show solution</summary>
+
+$C = a + MPC \\times GDP$. Using the first data point: $a = C_1 - MPC \\times GDP_1 =
+${paramsC10.C1} - ${mpcC10.toFixed(2)}(${paramsC10.GDP1}) = ${aC10.toFixed(1)}$. So
+$C = ${aC10.toFixed(1)} + ${mpcC10.toFixed(2)}\\,GDP$.
+
+</details>
+
+**d)** Using this consumption function, solve for equilibrium GDP, where $GDP = C + I_g$.
+
+<details><summary>Show solution</summary>
+
+$GDP = ${aC10.toFixed(1)} + ${mpcC10.toFixed(2)}\\,GDP + ${paramsC10.Ig} \\Rightarrow GDP
+\\approx ${eqGDPC10.toFixed(1)}$ billion.
+
+</details>
+
+**e)** Full-employment GDP is $${paramsC10.FE.toLocaleString()} billion. Compare it to your
+answer in (d). Is this a recessionary or inflationary gap, and how large is it?
+
+<details><summary>Show solution</summary>
+
+Equilibrium GDP (${eqGDPC10.toFixed(1)}) is ${gapC10 > 0 ? "*above*" : "*below*"}
+full-employment GDP (${paramsC10.FE}), ${gapC10 > 0
+  ? `an **inflationary gap** of about $${Math.abs(gapC10).toFixed(1)} billion.`
+  : `a **recessionary gap** of about $${Math.abs(gapC10).toFixed(1)} billion.`
+}
+
+</details>`
+```
+
+## Chapter 11: The Aggregate Expenditure Model
+
+```{ojs}
+//| echo: false
+viewof seedC11 = Inputs.button("Generate New Numbers", {value: 0, reduce: x => x + 1})
+```
+
+```{ojs}
+//| echo: false
+paramsC11 = {
+  seedC11;
+  if (seedC11 === 0) {
+    return { Ca: 50, mpc: 0.75, Ig: 100, testGDP: 500, FE: 650 };
+  }
+  const mpc = randChoice([0.5, 0.6, 0.75, 0.8, 0.9]);
+  const Ca = randInt(2, 8) * 10;
+  const Ig = randInt(6, 15) * 10;
+  const eqGDP = (Ca + Ig) / (1 - mpc);
+  const testGDP = Math.round((eqGDP - randChoice([-100, -50, 50, 100])) / 10) * 10;
+  const FE = eqGDP + randChoice([-60, -30, 30, 60]);
+  return { Ca, mpc, Ig, testGDP, FE };
+}
+```
+
+```{ojs}
+//| echo: false
+aeTestC11 = paramsC11.Ca + paramsC11.mpc * paramsC11.testGDP + paramsC11.Ig
+eqGDPC11 = (paramsC11.Ca + paramsC11.Ig) / (1 - paramsC11.mpc)
+gapC11 = eqGDPC11 - paramsC11.FE
+```
+
+```{ojs}
+//| echo: false
+md`In an economy, autonomous consumption is $${paramsC11.Ca} billion, the MPC is
+${paramsC11.mpc}, and planned investment is a constant $${paramsC11.Ig} billion.
+
+**a)** At a real GDP of $${paramsC11.testGDP} billion, find aggregate expenditures (AE). Are
+unplanned inventories rising or falling, and what will firms do about it?
+
+<details><summary>Show solution</summary>
+
+$AE = ${paramsC11.Ca} + ${paramsC11.mpc}(${paramsC11.testGDP}) + ${paramsC11.Ig} =
+${aeTestC11.toFixed(1)}$. Since AE ${aeTestC11 > paramsC11.testGDP ? ">" : "<"} GDP,
+${aeTestC11 > paramsC11.testGDP
+  ? "sales exceed production, so unplanned inventories are **falling** and firms will **increase** production."
+  : "production exceeds sales, so unplanned inventories are **rising** and firms will **decrease** production."}
+
+</details>
+
+**b)** Find equilibrium GDP, where AE $=$ GDP.
+
+<details><summary>Show solution</summary>
+
+$GDP = ${paramsC11.Ca} + ${paramsC11.mpc}\\,GDP + ${paramsC11.Ig} \\Rightarrow GDP \\approx
+${eqGDPC11.toFixed(1)}$ billion.
+
+</details>
+
+**c)** Full-employment GDP is $${paramsC11.FE.toLocaleString()} billion. Compare it to
+equilibrium GDP, and name the type of gap.
+
+<details><summary>Show solution</summary>
+
+Equilibrium GDP (${eqGDPC11.toFixed(1)}) is ${gapC11 > 0 ? "*above*" : "*below*"}
+full-employment GDP (${paramsC11.FE}), ${gapC11 > 0
+  ? `an **inflationary gap** of about $${Math.abs(gapC11).toFixed(1)} billion.`
+  : `a **recessionary gap** of about $${Math.abs(gapC11).toFixed(1)} billion.`}
+
+</details>
+
+**d)** In your own words, why does the economy keep adjusting production until it reaches this
+equilibrium, rather than settling somewhere else?
+
+<details><summary>Show solution</summary>
+
+Away from equilibrium, AE and GDP disagree, firms see unplanned inventory changes and adjust
+output in response. Only where AE $=$ GDP do firms have no reason to change production further,
+that's what makes it an equilibrium.
+
+</details>`
+```
+
+## Chapter 12: Aggregate Demand and Aggregate Supply
+
+```{ojs}
+//| echo: false
+viewof seedC12 = Inputs.button("Generate New Numbers", {value: 0, reduce: x => x + 1})
+```
+
+```{ojs}
+//| echo: false
+dataC12 = {
+  seedC12;
+  if (seedC12 === 0) {
+    return { adInt: 620, srasInt: 460, slope: 5, base: 100, potential: 460, selfCorrectInt: 300 };
+  }
+  const slope = randChoice([4, 5, 8]);
+  const base = randChoice([90, 95, 100]);
+  const potential = randInt(30, 60) * 10;
+  const srasInt = potential;
+  const gapGDP = randInt(2, 8) * 10;
+  const adInt = srasInt + 2 * gapGDP;
+  const selfCorrectInt = potential - 2 * gapGDP;
+  return { adInt, srasInt, slope, base, potential, selfCorrectInt };
+}
+```
+
+```{ojs}
+//| echo: false
+pEqC12 = dataC12.base + (dataC12.adInt - dataC12.srasInt) / (2 * dataC12.slope)
+gdpEqC12 = dataC12.srasInt + dataC12.slope * (pEqC12 - dataC12.base)
+gapC12 = gdpEqC12 - dataC12.potential
+pSelfC12 = dataC12.base + (dataC12.adInt - dataC12.selfCorrectInt) / (2 * dataC12.slope)
+gdpSelfC12 = dataC12.selfCorrectInt + dataC12.slope * (pSelfC12 - dataC12.base)
+```
+
+```{ojs}
+//| echo: false
+md`An economy's potential GDP is ${dataC12.potential} (illustrative units). Aggregate demand,
+at any price level $P$, equals $${dataC12.adInt} - ${dataC12.slope}(P-${dataC12.base})$. The
+short-run aggregate supply curve, at any price level $P$, equals
+$${dataC12.srasInt} + ${dataC12.slope}(P-${dataC12.base})$.
+
+**a)** Find the short-run equilibrium price level and real GDP.
+
+<details><summary>Show solution</summary>
+
+Setting aggregate demand equal to short-run aggregate supply: $P \\approx ${pEqC12.toFixed(1)}$,
+real GDP $\\approx ${gdpEqC12.toFixed(1)}$.
+
+</details>
+
+**b)** Compare this real GDP to potential GDP (${dataC12.potential}). What type of gap is this?
+
+<details><summary>Show solution</summary>
+
+Real GDP (${gdpEqC12.toFixed(1)}) is ${gapC12 > 0 ? "*above*" : "*below*"} potential GDP
+(${dataC12.potential}), ${gapC12 > 0 ? "an **inflationary gap**" : "a **recessionary gap**"} of
+about ${Math.abs(gapC12).toFixed(1)}.
+
+</details>
+
+**c)** Self-correction shifts the short-run aggregate supply curve so that, at any price level
+$P$, it now equals $${dataC12.selfCorrectInt} + ${dataC12.slope}(P-${dataC12.base})$. Find the
+new equilibrium.
+
+<details><summary>Show solution</summary>
+
+New equilibrium: $P \\approx ${pSelfC12.toFixed(1)}$, real GDP $\\approx
+${gdpSelfC12.toFixed(1)}$.
+
+</details>
+
+**d)** Confirm the economy has returned to potential GDP, and say what happened to the price
+level in the process.
+
+<details><summary>Show solution</summary>
+
+Real GDP (${gdpSelfC12.toFixed(1)}) is essentially back at potential GDP
+(${dataC12.potential}), fully self-corrected. The price level moved from
+${pEqC12.toFixed(1)} to ${pSelfC12.toFixed(1)}.
+
+</details>`
+```
+
+## Chapter 13: Fiscal Policy Multipliers
+
+```{ojs}
+//| echo: false
+viewof seedC13 = Inputs.button("Generate New Numbers", {value: 0, reduce: x => x + 1})
+```
+
+```{ojs}
+//| echo: false
+paramsC13 = {
+  seedC13;
+  if (seedC13 === 0) {
+    return { gap: 200, mpc: 0.8, recessionary: true };
+  }
+  const gap = randInt(8, 25) * 10;
+  const mpc = randChoice([0.5, 0.6, 0.75, 0.8, 0.9]);
+  const recessionary = randInt(0, 1) === 0;
+  return { gap, mpc, recessionary };
+}
+```
+
+```{ojs}
+//| echo: false
+mpsC13 = 1 - paramsC13.mpc
+spendMultC13 = 1 / mpsC13
+taxMultC13 = -paramsC13.mpc / mpsC13
+dGC13 = paramsC13.gap / spendMultC13
+dTC13 = -paramsC13.gap / taxMultC13
+```
+
+```{ojs}
+//| echo: false
+md`An economy currently has a ${paramsC13.recessionary ? "recessionary" : "inflationary"} gap
+of $${paramsC13.gap} billion. The MPC in this economy is ${paramsC13.mpc}.
+
+**a)** Find the spending multiplier. Using only a change in government spending, how large a
+change in $G$ is needed to close the entire gap?
+
+<details><summary>Show solution</summary>
+
+$MPS = ${mpsC13.toFixed(2)}$. Spending multiplier $= 1/MPS = ${spendMultC13.toFixed(2)}$.
+Required $\\Delta G = ${paramsC13.gap}/${spendMultC13.toFixed(2)} \\approx
+\\$${dGC13.toFixed(1)}$ billion (a ${paramsC13.recessionary ? "increase" : "decrease"} in
+spending).
+
+</details>
+
+**b)** Find the tax multiplier, and the change in taxes needed to close the same gap.
+
+<details><summary>Show solution</summary>
+
+Tax multiplier $= -MPC/MPS = ${taxMultC13.toFixed(2)}$. Required $\\Delta T \\approx
+\\$${Math.abs(dTC13).toFixed(1)}$ billion (a ${paramsC13.recessionary ? "tax cut" : "tax increase"}).
+
+</details>
+
+**c)** How would progressive income taxes act as a *built-in stabilizer* in this situation,
+without any new legislation?
+
+<details><summary>Show solution</summary>
+
+${paramsC13.recessionary
+  ? "As incomes fall in a recession, tax revenue falls automatically (progressively so), cushioning the drop in disposable income and spending without any new law being passed."
+  : "As incomes rise, tax revenue automatically rises too (progressively so), pulling some spending power out of the economy and helping cool off the expansion without any new law being passed."}
+
+</details>
+
+**d)** If this fiscal policy were financed by government borrowing, how might the
+*crowding-out effect* make the actual impact smaller than your calculation in (a)?
+
+<details><summary>Show solution</summary>
+
+Government borrowing can push up interest rates, which discourages some private investment
+spending. That offsetting decline in private investment means the net increase in GDP ends up
+smaller than the multiplier analysis alone would suggest.
+
+</details>`
+```
+
+## Chapter 14: Money and the Banking Multiplier
+
+```{ojs}
+//| echo: false
+viewof seedC14 = Inputs.button("Generate New Numbers", {value: 0, reduce: x => x + 1})
+```
+
+```{ojs}
+//| echo: false
+paramsC14 = {
+  seedC14;
+  if (seedC14 === 0) {
+    return { deposit: 30000, ratio: 0.25 };
+  }
+  const deposit = randInt(10, 50) * 1000;
+  const ratio = randChoice([0.05, 0.1, 0.125, 0.2, 0.25]);
+  return { deposit, ratio };
+}
+```
+
+```{ojs}
+//| echo: false
+reqResC14 = paramsC14.deposit * paramsC14.ratio
+excessC14 = paramsC14.deposit - reqResC14
+multC14 = 1 / paramsC14.ratio
+totalC14 = excessC14 * multC14
+```
+
+```{ojs}
+//| echo: false
+md`A bank receives a new deposit of $${paramsC14.deposit.toLocaleString()}. The required
+reserve ratio is ${(paramsC14.ratio * 100).toFixed(1)} percent.
+
+**a)** Find the bank's required reserves and excess reserves on this deposit.
+
+<details><summary>Show solution</summary>
+
+Required reserves $= ${(paramsC14.ratio).toFixed(3)} \\times
+\\$${paramsC14.deposit.toLocaleString()} = \\$${reqResC14.toLocaleString()}$. Excess reserves
+$= \\$${excessC14.toLocaleString()}$.
+
+</details>
+
+**b)** What is the maximum amount this single bank can lend out as a result?
+
+<details><summary>Show solution</summary>
+
+A single bank can lend at most its excess reserves: **\\$${excessC14.toLocaleString()}**.
+
+</details>
+
+**c)** Find the monetary (money) multiplier implied by this reserve ratio, and the maximum
+total increase in the money supply for the banking system as a whole.
+
+<details><summary>Show solution</summary>
+
+Monetary multiplier $= 1/${paramsC14.ratio} = ${multC14.toFixed(2)}$. Maximum increase in the
+money supply $= \\$${excessC14.toLocaleString()} \\times ${multC14.toFixed(2)} \\approx
+\\$${totalC14.toLocaleString()}$.
+
+</details>
+
+**d)** If the Fed instead *lowered* the required reserve ratio, what would happen to the
+monetary multiplier, and to this deposit's money-creation potential?
+
+<details><summary>Show solution</summary>
+
+A lower reserve ratio makes the monetary multiplier *larger* ($1/\\text{reserve ratio}$ rises
+as the ratio shrinks), so the same initial deposit could support an *even larger* total
+increase in the money supply.
+
+</details>`
+```
+
+## Chapter 15: Monetary Policy and the Transmission Mechanism
+
+```{ojs}
+//| echo: false
+viewof seedC15 = Inputs.button("Generate New Numbers", {value: 0, reduce: x => x + 1})
+```
+
+```{ojs}
+//| echo: false
+paramsC15 = {
+  seedC15;
+  if (seedC15 === 0) {
+    return { demandInt: 450, demandSlope: 10, Ms0: 350, Ms1: 370, invInt: 180, invSlope: 4, mult: 5 };
+  }
+  const demandSlope = randChoice([5, 10]);
+  const i0 = randInt(6, 14);
+  const demandInt = randInt(30, 60) * 10 + demandSlope * i0;
+  const Ms0 = demandInt - demandSlope * i0;
+  const di = randChoice([1, 2]);
+  const Ms1 = Ms0 + demandSlope * di;
+  const invSlope = randChoice([2, 4, 5]);
+  const invInt = randInt(10, 20) * 10 + invSlope * i0;
+  const mult = randChoice([2, 2.5, 4, 5]);
+  return { demandInt, demandSlope, Ms0, Ms1, invInt, invSlope, mult };
+}
+```
+
+```{ojs}
+//| echo: false
+i0C15 = (paramsC15.demandInt - paramsC15.Ms0) / paramsC15.demandSlope
+i1C15 = (paramsC15.demandInt - paramsC15.Ms1) / paramsC15.demandSlope
+ig0C15 = paramsC15.invInt - paramsC15.invSlope * i0C15
+ig1C15 = paramsC15.invInt - paramsC15.invSlope * i1C15
+dIgC15 = ig1C15 - ig0C15
+dGDPC15 = dIgC15 * paramsC15.mult
+```
+
+```{ojs}
+//| echo: false
+md`In the money market, the quantity of money demanded (in billions) at interest rate $i$
+(in percent) is $${paramsC15.demandInt} - ${paramsC15.demandSlope}i$. The money supply is
+currently $${paramsC15.Ms0.toLocaleString()} billion.
+
+**a)** Find the current equilibrium interest rate.
+
+<details><summary>Show solution</summary>
+
+$${paramsC15.demandInt}-${paramsC15.demandSlope}i=${paramsC15.Ms0} \\Rightarrow i \\approx
+${i0C15.toFixed(2)}$ percent.
+
+</details>
+
+**b)** The Fed raises the money supply to $${paramsC15.Ms1.toLocaleString()} billion through
+open market operations. Was this an expansionary or contractionary action, and what is the new
+equilibrium interest rate?
+
+<details><summary>Show solution</summary>
+
+Raising the money supply is **expansionary** monetary policy. New equilibrium:
+$${paramsC15.demandInt}-${paramsC15.demandSlope}i=${paramsC15.Ms1} \\Rightarrow i \\approx
+${i1C15.toFixed(2)}$ percent. The interest rate **falls**.
+
+</details>
+
+**c)** Planned investment (in billions) at interest rate $i$ is
+$${paramsC15.invInt} - ${paramsC15.invSlope}i$. Find investment at both interest rates from
+(a) and (b).
+
+<details><summary>Show solution</summary>
+
+At $i \\approx ${i0C15.toFixed(2)}$: $Ig \\approx ${ig0C15.toFixed(1)}$. At
+$i \\approx ${i1C15.toFixed(2)}$: $Ig \\approx ${ig1C15.toFixed(1)}$, a change of about
+$${dIgC15.toFixed(1)}$ billion.
+
+</details>
+
+**d)** If the spending multiplier is ${paramsC15.mult}, what is the resulting total change in
+equilibrium GDP?
+
+<details><summary>Show solution</summary>
+
+Total $\\Delta GDP \\approx ${dIgC15.toFixed(1)} \\times ${paramsC15.mult} \\approx
+${dGDPC15.toFixed(1)}$ billion, completing the chain from the Fed's action to a change in real
+GDP.
+
+</details>`
+```
+
+## Chapter 16: Present Value and Bond Pricing
+
+```{ojs}
+//| echo: false
+viewof seedC16 = Inputs.button("Generate New Numbers", {value: 0, reduce: x => x + 1})
+```
+
+```{ojs}
+//| echo: false
+paramsC16 = {
+  seedC16;
+  if (seedC16 === 0) {
+    return { face: 1155, rateHigh: 10, rateLow: 5 };
+  }
+  const rateHigh = randChoice([8, 10, 12]);
+  const rateLow = randChoice([4, 5, 6]);
+  const face = randInt(10, 20) * 100 * (1 + rateHigh / 100);
+  return { face: Math.round(face), rateHigh, rateLow };
+}
+```
+
+```{ojs}
+//| echo: false
+pvHighC16 = paramsC16.face / (1 + paramsC16.rateHigh / 100)
+pvLowC16 = paramsC16.face / (1 + paramsC16.rateLow / 100)
+pv2yrC16 = paramsC16.face / (1 + paramsC16.rateHigh / 100) ** 2
+```
+
+```{ojs}
+//| echo: false
+md`A bond promises a single payment of $${paramsC16.face.toLocaleString()} exactly one year
+from now.
+
+**a)** Find the bond's price (present value) if the interest rate is
+${paramsC16.rateHigh} percent.
+
+<details><summary>Show solution</summary>
+
+Price $= ${paramsC16.face}/(1+${(paramsC16.rateHigh / 100).toFixed(2)}) \\approx
+\\$${pvHighC16.toFixed(2)}$.
+
+</details>
+
+**b)** Find the bond's price if the interest rate is instead ${paramsC16.rateLow} percent.
+
+<details><summary>Show solution</summary>
+
+Price $= ${paramsC16.face}/(1+${(paramsC16.rateLow / 100).toFixed(2)}) \\approx
+\\$${pvLowC16.toFixed(2)}$.
+
+</details>
+
+**c)** Which interest rate gives the higher bond price? What does this illustrate?
+
+<details><summary>Show solution</summary>
+
+The ${paramsC16.rateLow} percent rate gives the higher price
+(\\$${pvLowC16.toFixed(2)} vs. \\$${pvHighC16.toFixed(2)}), illustrating that bond prices and
+interest rates move in **opposite directions**.
+
+</details>
+
+**d)** Now suppose this same $${paramsC16.face.toLocaleString()} payment instead arrives *two*
+years from now, still at a ${paramsC16.rateHigh} percent interest rate. Would its price today
+be higher or lower than your answer in (a)? Confirm with a calculation.
+
+<details><summary>Show solution</summary>
+
+Lower: waiting longer for the same future payment means giving up more potential interest
+earnings along the way. Price $= ${paramsC16.face}/(1+${(paramsC16.rateHigh / 100).toFixed(2)})^2
+\\approx \\$${pv2yrC16.toFixed(2)}$, less than the one-year price of
+\\$${pvHighC16.toFixed(2)}$.
+
+</details>`
+```
+
+## Chapter 17: Self-Correction and the Phillips Curve
+
+```{ojs}
+//| echo: false
+viewof seedC17 = Inputs.button("Generate New Numbers", {value: 0, reduce: x => x + 1})
+```
+
+```{ojs}
+//| echo: false
+paramsC17 = {
+  seedC17;
+  if (seedC17 === 0) {
+    return { intercept: 11, natural: 6, testU: 4, target: 3, shockDrop: 3 };
+  }
+  const intercept = randInt(8, 14);
+  const natural = randInt(4, 7);
+  const testU = randInt(2, natural - 1);
+  const target = randInt(1, 4);
+  const shockDrop = randInt(2, 4);
+  return { intercept, natural, testU, target, shockDrop };
+}
+```
+
+```{ojs}
+//| echo: false
+piTestC17 = paramsC17.intercept - paramsC17.testU
+uTargetC17 = paramsC17.intercept - paramsC17.target
+piNaturalBeforeC17 = paramsC17.intercept - paramsC17.natural
+newInterceptC17 = paramsC17.intercept - paramsC17.shockDrop
+piNaturalAfterC17 = newInterceptC17 - paramsC17.natural
+```
+
+```{ojs}
+//| echo: false
+md`A short-run Phillips curve is given by: inflation rate $= ${paramsC17.intercept} - u$, where
+$u$ is the unemployment rate (in percent). The natural rate of unemployment is
+${paramsC17.natural} percent.
+
+**a)** What is the inflation rate when unemployment is ${paramsC17.testU} percent?
+
+<details><summary>Show solution</summary>
+
+$\\pi = ${paramsC17.intercept} - ${paramsC17.testU} = ${piTestC17}$ percent.
+
+</details>
+
+**b)** The central bank targets ${paramsC17.target} percent inflation. What unemployment rate
+corresponds to that target on this curve?
+
+<details><summary>Show solution</summary>
+
+$${paramsC17.target} = ${paramsC17.intercept} - u \\Rightarrow u = ${uTargetC17}$ percent.
+
+</details>
+
+**c)** A favorable supply shock shifts the curve down to inflation rate $=
+${newInterceptC17} - u$. Compare the inflation rate at the natural rate of unemployment
+(${paramsC17.natural} percent) before and after this shift.
+
+<details><summary>Show solution</summary>
+
+Before: $\\pi = ${paramsC17.intercept}-${paramsC17.natural} = ${piNaturalBeforeC17}$ percent.
+After: $\\pi = ${newInterceptC17}-${paramsC17.natural} = ${piNaturalAfterC17}$ percent. The
+favorable shock lowers inflation at any given unemployment rate.
+
+</details>
+
+**d)** Explain why this kind of shift in the short-run Phillips curve corresponds to a
+*rightward* shift of the short-run aggregate supply curve in the AD/AS model.
+
+<details><summary>Show solution</summary>
+
+A favorable supply shock (e.g., falling input costs) lets firms supply more output at every
+price level, shifting SRAS right, which, in the AD/AS model, raises real GDP and lowers the
+price level. Lower inflationary pressure at every unemployment rate is just the Phillips-curve
+reflection of that same rightward SRAS shift.
+
+</details>`
+```
