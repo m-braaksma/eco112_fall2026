@@ -6,7 +6,7 @@ subtitle: "Chapters 10, 11, 12, 13, 14, 15, 16, 17"
 ## Exam Format
 
 - **120 minutes**, closed-book.
-- You may bring **one side of one handwritten 8.5x11 note sheet**. No photocopies, no printouts, no typed sheets, handwritten only.
+- You may bring **both sides of one handwritten 8.5x11 note sheet**. No photocopies, no printouts, no typed sheets, handwritten only.
 - About 32 **Multiple choice** questions worth about $\frac{1}{3}$ of the total exam score.
 - 3 **multi-part problems** worth about $\frac{2}{3}$ of the total exam score. Show your work on problems for partial credit.
 - Bring a pencil and calculator. **No phones.**

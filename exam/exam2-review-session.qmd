@@ -458,3 +458,64 @@ self-correction from a recessionary gap especially slow, and since cutting taxes
 spending is politically easy, there's both a stronger economic case and less political
 resistance to acting quickly here than there was for the inflationary gap in Question 2.
 :::
+
+## Question 4: Banking Multiplier and Bond Pricing (Ch 14, 16)
+
+A bank receives a new deposit of \$15,000. The required reserve ratio is 25 percent.
+
+**a)** Find the bank's required reserves and excess reserves on this deposit.
+
+```{=latex}
+\vspace{0.5in}
+```
+
+::: {.solution-only style="color:#1f4e79;"}
+Required reserves $= 0.25 \times \$15{,}000 = \$3{,}750$. Excess reserves
+$= \$15{,}000 - \$3{,}750 = \$11{,}250$.
+:::
+
+**b)** What is the maximum amount this single bank can lend out as a result?
+
+```{=latex}
+\vspace{0.35in}
+```
+
+::: {.solution-only style="color:#1f4e79;"}
+A single bank can lend out at most its excess reserves, **\$11,250**.
+:::
+
+**c)** Find the monetary multiplier implied by this reserve ratio, and the maximum total
+increase in the money supply for the banking system as a whole.
+
+```{=latex}
+\vspace{0.55in}
+```
+
+::: {.solution-only style="color:#1f4e79;"}
+Monetary multiplier $= 1/0.25 = 4$. Maximum increase in the money supply
+$= \$11{,}250 \times 4 = \$45{,}000$.
+:::
+
+**d)** Separately, a bond promises a single payment of \$1,100 exactly one year from now. Find
+the price (present value) of this bond if the interest rate is 4 percent.
+
+```{=latex}
+\vspace{0.45in}
+```
+
+::: {.solution-only style="color:#1f4e79;"}
+Price $= 1{,}100/1.04 = \$1{,}057.69$.
+:::
+
+**e)** Find the bond's price if the interest rate is instead 9 percent. What does comparing
+your two answers illustrate about the relationship between interest rates and bond prices?
+
+```{=latex}
+\vspace{0.5in}
+```
+
+::: {.solution-only style="color:#1f4e79;"}
+Price $= 1{,}100/1.09 = \$1{,}009.17$. The higher interest rate (9 percent) gives the *lower*
+price (\$1,009.17 vs. \$1,057.69), illustrating that bond prices and interest rates move in
+**opposite directions**.
+:::
