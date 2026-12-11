@@ -459,63 +459,76 @@ spending is politically easy, there's both a stronger economic case and less pol
 resistance to acting quickly here than there was for the inflationary gap in Question 2.
 :::
 
-## Question 4: Banking Multiplier and Bond Pricing (Ch 14, 16)
+## Question 4: Open Market Operations, Bond Pricing, and the Banking Multiplier (Ch 14, 16)
 
-A bank receives a new deposit of \$15,000. The required reserve ratio is 25 percent.
+The Fed conducts an open market **sale**, selling a bond to a bank that promises a single
+payment of \$1,500 exactly **five years** from now. The current interest rate is 6 percent.
+The required reserve ratio is 25 percent.
 
-**a)** Find the bank's required reserves and excess reserves on this deposit.
+**a)** Find the price (present value) of this bond at 6 percent, using
+$Price = FV/(1+i)^n$. This price is the amount that leaves the bank's reserves when it buys
+the bond from the Fed.
 
 ```{=latex}
 \vspace{0.5in}
 ```
 
 ::: {.solution-only style="color:#1f4e79;"}
-Required reserves $= 0.25 \times \$15{,}000 = \$3{,}750$. Excess reserves
-$= \$15{,}000 - \$3{,}750 = \$11{,}250$.
+Price $= 1{,}500/(1.06)^5 = 1{,}500/1.338226 = \$1{,}120.89$.
 :::
 
-**b)** What is the maximum amount this single bank can lend out as a result?
+**b)** At the 25 percent reserve ratio, find how much of this \$1,120.89 reduction in the
+bank's reserves comes out of required reserves versus excess reserves.
 
 ```{=latex}
-\vspace{0.35in}
+\vspace{0.4in}
 ```
 
 ::: {.solution-only style="color:#1f4e79;"}
-A single bank can lend out at most its excess reserves, **\$11,250**.
+Required portion $= 0.25 \times \$1{,}120.89 = \$280.22$. Excess portion
+$= \$1{,}120.89 - \$280.22 = \$840.67$.
 :::
 
 **c)** Find the monetary multiplier implied by this reserve ratio, and the maximum total
-increase in the money supply for the banking system as a whole.
+*decrease* in the money supply for the banking system as a whole from this one open market
+sale.
 
 ```{=latex}
 \vspace{0.55in}
 ```
 
 ::: {.solution-only style="color:#1f4e79;"}
-Monetary multiplier $= 1/0.25 = 4$. Maximum increase in the money supply
-$= \$11{,}250 \times 4 = \$45{,}000$.
+Monetary multiplier $= 1/0.25 = 4$. Maximum decrease in the money supply
+$= \$840.67 \times 4 = \$3{,}362.68$.
 :::
 
-**d)** Separately, a bond promises a single payment of \$1,100 exactly one year from now. Find
-the price (present value) of this bond if the interest rate is 4 percent.
+**d)** Suppose instead the Fed wanted to loosen the money supply, conducting an open market
+**purchase** instead, and suppose this led interest rates to fall to 3 percent. Find this
+bond's price at 3 percent (same payment and timeline, still using $Price = FV/(1+i)^n$).
 
 ```{=latex}
 \vspace{0.45in}
 ```
 
 ::: {.solution-only style="color:#1f4e79;"}
-Price $= 1{,}100/1.04 = \$1{,}057.69$.
+Price $= 1{,}500/(1.03)^5 = 1{,}500/1.159274 = \$1{,}293.88$.
 :::
 
-**e)** Find the bond's price if the interest rate is instead 9 percent. What does comparing
-your two answers illustrate about the relationship between interest rates and bond prices?
+**e)** Comparing your two bond prices from (a) and (d):
+
+- What does this illustrate about the general relationship between interest rates and bond
+prices?
+- Using this relationship, explain why an open market purchase (which lowers interest rates)
+tends to raise the price of existing bonds.
 
 ```{=latex}
 \vspace{0.5in}
 ```
 
 ::: {.solution-only style="color:#1f4e79;"}
-Price $= 1{,}100/1.09 = \$1{,}009.17$. The higher interest rate (9 percent) gives the *lower*
-price (\$1,009.17 vs. \$1,057.69), illustrating that bond prices and interest rates move in
-**opposite directions**.
+The lower interest rate (3 percent) gives the *higher* bond price (\$1,293.88 vs. \$1,120.89),
+illustrating that bond prices and interest rates move in **opposite directions**. An open
+market purchase pushes interest rates down, and since bond prices move opposite to interest
+rates, this means existing bonds (promising fixed future payments) immediately become *more*
+valuable once rates fall.
 :::
